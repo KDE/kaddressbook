@@ -128,11 +128,8 @@ private:
     KADDRESSBOOK_NO_EXPORT void slotWhatsNew();
     KADDRESSBOOK_NO_EXPORT Akonadi::EntityTreeModel *entityTreeModel() const;
 
-    KADDRESSBOOK_NO_EXPORT QAbstractItemModel *allContactsModel();
-
     ContactEntityMimeTypeFilterModel *mCollectionTree = nullptr;
     Akonadi::EntityMimeTypeFilterModel *mItemTree = nullptr;
-    Akonadi::EntityMimeTypeFilterModel *mAllContactsModel = nullptr;
     Akonadi::ContactsFilterProxyModel *mContactsFilterModel = nullptr;
     CategoryFilterProxyModel *mCategoryFilterModel = nullptr;
 

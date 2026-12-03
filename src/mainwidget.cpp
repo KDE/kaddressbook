@@ -204,8 +204,6 @@ MainWidget::MainWidget(KXMLGUIClient *guiClient, QWidget *parent)
      *                       mItemView:  Shows the items (contacts and contact groups) in a view
      *
      *                descendantsModel:  Flattens the item/collection tree to a list
-     *               mAllContactsModel:  Provides a list of all available contacts from all
-     *                                   address books
      */
 
     mCollectionTree = new ContactEntityMimeTypeFilterModel(this);
@@ -878,21 +876,6 @@ Akonadi::Collection MainWidget::currentAddressBook() const
     }
 
     return {};
-}
-
-QAbstractItemModel *MainWidget::allContactsModel()
-{
-    if (!mAllContactsModel) {
-        auto descendantsModel = new KDescendantsProxyModel(this);
-        descendantsModel->setSourceModel(GlobalContactModel::instance()->model());
-
-        mAllContactsModel = new Akonadi::EntityMimeTypeFilterModel(this);
-        mAllContactsModel->setSourceModel(descendantsModel);
-        mAllContactsModel->addMimeTypeExclusionFilter(Akonadi::Collection::mimeType());
-        mAllContactsModel->setHeaderGroup(Akonadi::EntityTreeModel::ItemListHeaders);
-    }
-
-    return mAllContactsModel;
 }
 
 void MainWidget::setActivateViewMode(QAction *action)
