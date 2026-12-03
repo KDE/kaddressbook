@@ -383,13 +383,14 @@ void MainWidget::configure()
     for (const KPluginMetaData &metaData : availablePlugins) {
         dlg.addModule(metaData);
     }
-    if (dlg.exec()) {
+    connect(&dlg, &ConfigureDialog::configCommitted, this, [this]() {
 #if HAVE_ACTIVITY_SUPPORT
         mCollectionTree->setEnablePlasmaActivities(Settings::self()->enabledActivities());
         ActivitiesManager::self()->setEnabled(Settings::self()->enabledActivities());
         Settings::self()->save();
 #endif
-    }
+    });
+    dlg.exec();
 }
 
 void MainWidget::handleCommandLine(const QStringList &arguments)
