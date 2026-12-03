@@ -175,7 +175,7 @@ target_link_libraries(
     KPim6::LdapWidgets
 )
 
-if(TARGET KPim6::PimCommonActivities)
+if(HAVE_ACTIVITY_SUPPORT)
     target_link_libraries(kaddressbook_config_ldap KPim6::PimCommonActivities)
 endif()
 install(TARGETS kaddressbook_config_ldap DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/kaddressbook)
