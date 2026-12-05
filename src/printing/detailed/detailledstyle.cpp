@@ -18,6 +18,7 @@
 #include <QLocale>
 #include <QPrinter>
 #include <QTextDocument>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace KABPrinting;
@@ -252,7 +253,11 @@ void DetailledPrintStyle::print(const KContacts::Addressee::List &contacts, Prin
     KConfigGroup config(KSharedConfig::openConfig(), QLatin1StringView(ConfigSectionName));
     config.writeEntry(ContactHeaderForeColor, headerForegroundColor);
     config.writeEntry(ContactHeaderBGColor, headerBackgroundColor);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 
     ColorSettings settings;
     settings.headerBackgroundColor = headerBackgroundColor.name();

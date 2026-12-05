@@ -27,6 +27,7 @@
 #include "kaddressbook_debug.h"
 #include <KLocalizedString>
 #include <QApplication>
+#include <kconfig_version.h>
 
 #include <KSharedConfig>
 #include <KWindowConfig>
@@ -85,7 +86,11 @@ void PrintingWizard::writeConfig()
 {
     KConfigGroup grp(KSharedConfig::openStateConfig(), u"PrintingWizard"_s);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 void PrintingWizard::setDefaultAddressBook(const Akonadi::Collection &addressBook)

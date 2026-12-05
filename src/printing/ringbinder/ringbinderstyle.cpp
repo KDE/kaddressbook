@@ -15,6 +15,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <QLocale>
 #include <QPrinter>
@@ -162,7 +163,11 @@ void RingBinderPrintStyle::print(const KContacts::Addressee::List &contacts, Pri
     config.writeEntry(ShowOrganization, mPageAppearance->cbOrganization->isChecked());
     config.writeEntry(ShowBirthday, mPageAppearance->cbBirthday->isChecked());
     config.writeEntry(ShowNote, mPageAppearance->cbNote->isChecked());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 
     QPrinter *printer = wizard()->printer();
     printer->setPageMargins(QMarginsF(50, 20, 0, 50), QPageLayout::Point);

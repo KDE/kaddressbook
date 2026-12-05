@@ -13,6 +13,7 @@
 #include "ui_compactstyle.h"
 
 #include <KContacts/Addressee>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <KLocalizedString>
@@ -158,7 +159,11 @@ void CompactStyle::print(const KContacts::Addressee::List &contacts, PrintProgre
     config.writeEntry(WithBusinessAddress, withBusinessAddress);
     config.writeEntry(WithBirthday, withBirthday);
     config.writeEntry(WithEMail, withEMail);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 
     // print
     QPrinter *printer = wizard()->printer();

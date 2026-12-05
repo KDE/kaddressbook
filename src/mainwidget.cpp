@@ -76,6 +76,7 @@
 #include <KToggleAction>
 #include <KWindowStateSaver>
 #include <KXMLGUIClient>
+#include <kconfig_version.h>
 
 #include <QAbstractProxyModel>
 #include <QAction>
@@ -500,7 +501,11 @@ void MainWidget::saveState()
 
         KConfigGroup group(Settings::self()->config(), u"CollectionViewState"_s);
         saver.saveState(group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 
     // collection view
@@ -510,7 +515,11 @@ void MainWidget::saveState()
 
         KConfigGroup group(Settings::self()->config(), u"CollectionViewCheckState"_s);
         saver.saveState(group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 
     // item view
@@ -521,7 +530,11 @@ void MainWidget::saveState()
 
         KConfigGroup group(Settings::self()->config(), u"ItemViewState"_s);
         saver.saveState(group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 }
 
@@ -841,7 +854,11 @@ void MainWidget::setQRCodeShow(bool on)
     KConfig config(u"akonadi_contactrc"_s);
     KConfigGroup group(&config, u"View"_s);
     group.writeEntry("QRCodes", on);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
     mFormatter->setShowQRCode(on);
     if (mDetailsViewStack->currentWidget() == mContactDetails) {
         mContactDetails->setShowQRCode(on);
