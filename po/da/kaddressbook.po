@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcontactmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2020-07-27 22:06+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -28,7 +28,7 @@ msgid "Your emails"
 msgstr "mschlander@opensuse.org"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "Adressebog"
@@ -101,7 +101,7 @@ msgstr "Blog-feed"
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "KAddressBook"
@@ -775,17 +775,17 @@ msgstr "&Eksportér"
 msgid "Main Toolbar"
 msgstr "Hovedværktøjslinje"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, kde-format
 msgid "Import"
 msgstr "Importér"
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, kde-format
 msgid "Export"
 msgstr "Eksportér"
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, fuzzy, kde-format
 #| msgctxt "@label Search contacts in list"
 #| msgid "Search... <%1>"
@@ -793,78 +793,78 @@ msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "Søg... <%1>"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "Udskriv hele adressebogen eller et udvalgt antal kontakter."
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, kde-format
 msgid "Quick search"
 msgstr "Hurtigsøg"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, kde-format
 msgid "Category filter"
 msgstr "Kategorifilter"
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, kde-format
 msgid "Select All"
 msgstr "Markér alle"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, kde-format
 msgid "Select all contacts in the current address book view."
 msgstr "Markér alle kontakter i den aktuelle adressebogsvisning."
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr "Vis QR-koder"
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
 msgstr "Vis QR-koder i kontakten."
 
-#: src/mainwidget.cpp:679
+#: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Simple (one column)"
 msgstr "Simpel (en kolonne)"
 
-#: src/mainwidget.cpp:683
+#: src/mainwidget.cpp:696
 #, kde-format
 msgid "Show a simple mode of the address book view."
 msgstr "Vis adressebogsvisningen i simpel tilstand."
 
-#: src/mainwidget.cpp:686
+#: src/mainwidget.cpp:699
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Two Columns"
 msgstr "To kolonner"
 
-#: src/mainwidget.cpp:692
+#: src/mainwidget.cpp:705
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Three Columns"
 msgstr "Tre kolonner"
 
-#: src/mainwidget.cpp:705
+#: src/mainwidget.cpp:718
 #, fuzzy, kde-format
 #| msgid "Set Focus to Quick Search"
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr "Sæt kviksøg i fokus"
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr ""
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Contacts"
@@ -917,7 +917,7 @@ msgstr "Efternavn"
 msgid "Given Name"
 msgstr "Fornavn"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "Hjemmeadresse"
@@ -942,40 +942,40 @@ msgstr "Foretrukken e-mail"
 msgid "All EMails"
 msgstr "Alle e-mails"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, kde-format
 msgid "Compact Style"
 msgstr "Kompakt stil"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, kde-format
 msgid "Setting up document"
 msgstr "Sætter dokumentet op"
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "Udskriver"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, kde-format
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "Færdig"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, kde-format
 msgid "Compact Printing Style"
 msgstr "Kompakt udskriftsstil"
@@ -1093,84 +1093,84 @@ msgstr "Skift baggrundsfarve for hver række"
 msgid "Alternating the background color"
 msgstr "Skifevis baggrundsfarve"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, kde-format
 msgid "Organization:"
 msgstr "Organisation:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "E-mailadresse:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "E-mailadresser:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "Telefon:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "Telefoner:"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "Webside:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "Indenrigsadresse"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "International adresse"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "Postadresse"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "Pakkeadresse"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "Arbejdsadresse"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "Foretrukken adresse"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, kde-format
 msgid "Notes:"
 msgstr "Noter:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "Detaljeret udskriftsstil - Udseende"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, kde-format
 msgid "Setting up colors"
 msgstr "Opsætning af farver"
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "Detaljeret stil"
@@ -1236,22 +1236,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "Mikes udskriftsstil"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "Hvilke kontakter vil du udskrive?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "Vælg kontakter der skal udskrives"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "Vælg udskriftsstil"
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "Udskriftsfremgang"
@@ -1371,22 +1371,22 @@ msgstr "Udskriv kontaktnoter"
 msgid "Check this box if you want contact notes to be printed."
 msgstr "Markér dette felt hvis du vil have kontaktnoter udskrevet."
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, kde-format
 msgid "Note: "
 msgstr "Note: "
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, kde-format
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "Udskriftsstil til ringbind - Udseende"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, kde-format
 msgid "Setting up fields"
 msgstr "Sætter felter op"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr "Udskrift til ringbind"

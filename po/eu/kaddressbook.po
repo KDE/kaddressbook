@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-07-01 22:00+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -35,7 +35,7 @@ msgid "Your emails"
 msgstr "xalba@ni.eus"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "Helbide-liburua"
@@ -110,7 +110,7 @@ msgstr "Blog-jarioa"
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "KAddressBook"
@@ -776,93 +776,93 @@ msgstr "&Esportatu"
 msgid "Main Toolbar"
 msgstr "Tresna-barra nagusia"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, kde-format
 msgid "Import"
 msgstr "Inportatu"
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, kde-format
 msgid "Export"
 msgstr "Esportatu"
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, kde-format
 msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "Bilatu… <%1>"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "Inprimatu helbide-liburu osoa edo hautatutako kontaktu multzo bat."
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, kde-format
 msgid "Quick search"
 msgstr "Bilaketa bizkorra"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, kde-format
 msgid "Category filter"
 msgstr "Kategoria iragazkia"
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, kde-format
 msgid "Select All"
 msgstr "Hautatu guztia"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, kde-format
 msgid "Select all contacts in the current address book view."
 msgstr "Hautatu helbide-liburuko uneko ikuspegiko kontaktu guztiak."
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr "Erakutsi QR kodeak"
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
 msgstr "Erakutsi QR kodeak kontaktuan."
 
-#: src/mainwidget.cpp:679
+#: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Simple (one column)"
 msgstr "Sinplea (zutabe bat)"
 
-#: src/mainwidget.cpp:683
+#: src/mainwidget.cpp:696
 #, kde-format
 msgid "Show a simple mode of the address book view."
 msgstr "Erakutsi helbide-liburuko ikuspegiaren modu sinple bat."
 
-#: src/mainwidget.cpp:686
+#: src/mainwidget.cpp:699
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Two Columns"
 msgstr "Bi zutabe"
 
-#: src/mainwidget.cpp:692
+#: src/mainwidget.cpp:705
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Three Columns"
 msgstr "Hiru zutabe"
 
-#: src/mainwidget.cpp:705
+#: src/mainwidget.cpp:718
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr "Eman fokua bilaketa bizkorrean"
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr "Zer berri"
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Contacts"
@@ -914,7 +914,7 @@ msgstr "Abizena"
 msgid "Given Name"
 msgstr "Izena"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "Etxeko helbidea"
@@ -939,40 +939,40 @@ msgstr "Hobetsitako e-posta"
 msgid "All EMails"
 msgstr "E-posta guztiak"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, kde-format
 msgid "Compact Style"
 msgstr "Estilo trinkoa"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, kde-format
 msgid "Setting up document"
 msgstr "Dokumentua ezartzea"
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "Inprimatzea"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, kde-format
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "Eginda"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, kde-format
 msgid "Compact Printing Style"
 msgstr "Inprimatzeko estilo trinkoa"
@@ -1091,84 +1091,84 @@ msgstr "Aldatu errenkada guztietako atzeko planoko kolorea"
 msgid "Alternating the background color"
 msgstr "Atzeko planoko koloreak txandakatzea"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, kde-format
 msgid "Organization:"
 msgstr "Erakundea:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "E-posta helbidea:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "E-posta helbideak:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "Telefonoa:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "Telefonoak:"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "Web orria:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "Etxeko helbidea"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "Nazioarteko helbidea"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "Posta helbidea"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "Pakete helbidea"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "Laneko helbidea"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "Hobetsitako helbidea"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, kde-format
 msgid "Notes:"
 msgstr "Oharrak:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "Inprimaketa estilo xehea - Itxura"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, kde-format
 msgid "Setting up colors"
 msgstr "Koloreak ezartzea"
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "Estilo xehea"
@@ -1234,22 +1234,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "Mike-en imprimaketa estiloa"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "Zein kontaktu imprimatu nahi dituzu?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "Hautatu imprimatuko diren kontaktuak"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "Hautatu imprimaketa estiloa"
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "Imprimaketa aurrerapena"
@@ -1367,22 +1367,22 @@ msgstr "Inprimatu kontaktuen oharrak"
 msgid "Check this box if you want contact notes to be printed."
 msgstr "Markatu lauki hau kontaktuen oharrak inprimatu daitezen."
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, kde-format
 msgid "Note: "
 msgstr "Oharra:"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, kde-format
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "Uztai-artxibategirako inprimatzeko estilo - Itxura"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, kde-format
 msgid "Setting up fields"
 msgstr "Eremuak ezartzea"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr "Uztai-artxibategirako inprimaketa"

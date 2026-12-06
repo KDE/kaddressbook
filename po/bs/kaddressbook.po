@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2014-01-31 19:16+0100\n"
 "Last-Translator: Samir Ribić <megaribi@epn.ba>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -32,7 +32,7 @@ msgstr ""
 "vljubovic@smartnet.ba"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "Adresar"
@@ -112,7 +112,7 @@ msgstr "Dovod blogova"
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "KAddressBook"
@@ -799,19 +799,19 @@ msgstr "&Izvezi"
 msgid "Main Toolbar"
 msgstr "Glavna traka alata"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, fuzzy, kde-format
 #| msgid "&Import"
 msgid "Import"
 msgstr "&Uvezi"
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "&Export"
 msgid "Export"
 msgstr "&Izvezi"
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, fuzzy, kde-format
 #| msgctxt "@label Search contacts in list"
 #| msgid "Search"
@@ -819,77 +819,77 @@ msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "Traži"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "Štampajte cjelokupan adresar ili odabrani broj kontakta."
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, kde-format
 msgid "Quick search"
 msgstr "Brza pretraga"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, kde-format
 msgid "Category filter"
 msgstr ""
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, kde-format
 msgid "Select All"
 msgstr "Izaberi sve"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, kde-format
 msgid "Select all contacts in the current address book view."
 msgstr "Označi sve kontakte u trenutnom prikazu adresara."
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr "Prikaži QR kodove"
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
 msgstr "Prikaži QR kodove u kontaktu."
 
-#: src/mainwidget.cpp:679
+#: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Simple (one column)"
 msgstr "Jedna kolona"
 
-#: src/mainwidget.cpp:683
+#: src/mainwidget.cpp:696
 #, kde-format
 msgid "Show a simple mode of the address book view."
 msgstr "Prikazuje jednostavan režim prikaza adresara."
 
-#: src/mainwidget.cpp:686
+#: src/mainwidget.cpp:699
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Two Columns"
 msgstr "Dvije kolone"
 
-#: src/mainwidget.cpp:692
+#: src/mainwidget.cpp:705
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Three Columns"
 msgstr "Tri kolone"
 
-#: src/mainwidget.cpp:705
+#: src/mainwidget.cpp:718
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr ""
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr ""
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, fuzzy, kde-format
 #| msgid "Print Contacts"
 msgctxt "@title:window"
@@ -940,7 +940,7 @@ msgstr "Prezime"
 msgid "Given Name"
 msgstr "Korišteno Ime"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "Kućna adresa"
@@ -965,40 +965,40 @@ msgstr "Poželjna adresa e-pošte"
 msgid "All EMails"
 msgstr "Sve adrese e-pošte"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, kde-format
 msgid "Compact Style"
 msgstr "Kompaktni stil"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, kde-format
 msgid "Setting up document"
 msgstr "Postavljam dokument"
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "Štampam"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, kde-format
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "Završeno"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, kde-format
 msgid "Compact Printing Style"
 msgstr "Kompaktni stil štampanja"
@@ -1116,84 +1116,84 @@ msgstr "Promjeniti pozadinsku boju za svaki red"
 msgid "Alternating the background color"
 msgstr "Alternirajuća pozadinska boja"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, kde-format
 msgid "Organization:"
 msgstr "Organizacija:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "Email adresa:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "E-adrese:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "Telefon:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "Telefoni:"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "Web stranica:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "Domaća adresa"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "Međunarodna adresa"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "Kućna adresa"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "Adresa za isporuku paketa"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "Adresa na poslu"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "Preferirana adresa"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, kde-format
 msgid "Notes:"
 msgstr "Bilješke:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "Detaljan stil štampanja — izgled"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, kde-format
 msgid "Setting up colors"
 msgstr "Postavljam boje"
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "Detaljan stil"
@@ -1259,22 +1259,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "Majkov stil štampanja"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "Koje kontakte želite da odštampate?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "Izaberite kontakte za štampanje"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "Izaberite stil štampanja"
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "Napredak štampanja"
@@ -1401,23 +1401,23 @@ msgid "Check this box if you want contact notes to be printed."
 msgstr ""
 "Čekirajte ovaj kvadratić ako želite da bilješke kontakta budu isprintene."
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, fuzzy, kde-format
 #| msgid "Notes:"
 msgid "Note: "
 msgstr "Bilješke:"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, kde-format
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "Ring Binder stil štampanja - Izgled"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, kde-format
 msgid "Setting up fields"
 msgstr "Postavljam polja"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr "Odštampavanje za Ring Binders"

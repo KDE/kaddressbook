@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2004-01-07 21:14+0000\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -32,7 +32,7 @@ msgid "Your emails"
 msgstr "kyfieithu@dotmon.com"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "Llyfr Cyfeiriadau"
@@ -116,7 +116,7 @@ msgstr ""
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "KAddressBook/LlyfrKyfeiriadau"
@@ -805,99 +805,99 @@ msgstr "&Allforio"
 msgid "Main Toolbar"
 msgstr "Bar Offer Cysylltiadau"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, fuzzy, kde-format
 msgid "Import"
 msgstr "&Mewnforio"
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "&Export"
 msgid "Export"
 msgstr "&Allforio"
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "Chwiliad:"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, fuzzy, kde-format
 #| msgid "Set the categories for all selected contacts."
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "Gosod categorïau ar gyfer pob cyswllt a ddewiswyd."
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, fuzzy, kde-format
 #| msgid "Recursive search"
 msgid "Quick search"
 msgstr "Chwiliad ymgylchol"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, fuzzy, kde-format
 #| msgid "Category"
 msgid "Category filter"
 msgstr "Categori"
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, fuzzy, kde-format
 msgid "Select All"
 msgstr "Datddewis Popeth"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, fuzzy, kde-format
 #| msgid "Selects all visible contacts from current view."
 msgid "Select all contacts in the current address book view."
 msgstr "Dewis pob cyswllt gweladwy o'r golwg cyfredol "
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr ""
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
-msgstr ""
-
-#: src/mainwidget.cpp:679
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Simple (one column)"
-msgstr ""
-
-#: src/mainwidget.cpp:683
-#, fuzzy, kde-format
-msgid "Show a simple mode of the address book view."
-msgstr "Argraffu'r llyfr cyfeiriadau yn gyfan "
-
-#: src/mainwidget.cpp:686
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Three Columns"
+msgid "Simple (one column)"
+msgstr ""
+
+#: src/mainwidget.cpp:696
+#, fuzzy, kde-format
+msgid "Show a simple mode of the address book view."
+msgstr "Argraffu'r llyfr cyfeiriadau yn gyfan "
+
+#: src/mainwidget.cpp:699
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:705
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Three Columns"
+msgstr ""
+
+#: src/mainwidget.cpp:718
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr ""
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr ""
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, fuzzy, kde-format
 #| msgid "Edit Contact"
 msgctxt "@title:window"
@@ -954,7 +954,7 @@ msgstr "Enwau teulu:"
 msgid "Given Name"
 msgstr "Enw:"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "Cyfeiriad Cartref"
@@ -981,43 +981,43 @@ msgstr "Cyfeiriad Dewisiedig"
 msgid "All EMails"
 msgstr "Ebost"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, fuzzy, kde-format
 #| msgid "Company"
 msgid "Compact Style"
 msgstr "Cwmni"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up document"
 msgstr "Gosod wynebfathau a lliwiau"
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "Argraffu"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, fuzzy, kde-format
 #| msgid "Done"
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "Wedi Gorffen"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, fuzzy, kde-format
 #| msgid "Choose Printing Style"
 msgid "Compact Printing Style"
@@ -1140,87 +1140,87 @@ msgstr "Lliw cefndir y pennawd"
 msgid "Alternating the background color"
 msgstr "Cefndiroedd eiledol"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, fuzzy, kde-format
 #| msgid "Organization"
 msgid "Organization:"
 msgstr "Sefydliad"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "Cyfeiriad Ebost:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "Cyfeiriadau ebost:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "Ffôn:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "Ffônau:"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "Tudalen wê:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "Cyfeiriad Cartrefol"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "Cyfeiriad Rhyngwladol"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "Cyfeiriad Post"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "Cyfeiriad Parsel"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "Cyfeiriad Gwaith"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "Cyfeiriad Dewisedig"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Notes:"
 msgstr "Nodyn:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "Arddull Manwl Argraffu - Ymddanosiad"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up colors"
 msgstr "Gosod wynebfathau a lliwiau"
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "Arddull Manwl"
@@ -1284,22 +1284,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "Arddull Argraffu Meic"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "Pa cysylltiadau rydych eisiau argraffu?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "Dewiswch Cysylltiadau i Argraffu"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "Dewiswch Arddull Argraffu"
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "Cynnydd Argraffu"
@@ -1423,24 +1423,24 @@ msgstr "Golygu Cyswllt"
 msgid "Check this box if you want contact notes to be printed."
 msgstr ""
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Note: "
 msgstr "Nodyn:"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, fuzzy, kde-format
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "Arddull Manwl Argraffu - Ymddanosiad"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up fields"
 msgstr "Gosod wynebfathau a lliwiau"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr ""

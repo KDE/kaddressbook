@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-06-16 20:07+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -41,7 +41,7 @@ msgstr ""
 "shanthacks@zhakanini.org"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "முகவரிபுத்தகம்"
@@ -117,7 +117,7 @@ msgstr "வலைப் பேச்சு உள்ளீடு:"
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "KAddressBook"
@@ -800,100 +800,100 @@ msgstr "&ஏற்றுமதி செய்..."
 msgid "Main Toolbar"
 msgstr "பிரதான கருவிப்பட்டை"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, fuzzy, kde-format
 msgid "Import"
 msgstr "&இறக்குமதி செய்..."
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "&Export"
 msgid "Export"
 msgstr "&ஏற்றுமதி செய்..."
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "தேடு:"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, fuzzy, kde-format
 #| msgid "Set the categories for all selected contacts."
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "தேர்தெடுக்கப்பட்ட எல்லா தொடர்புகளுக்கும் வகையை அமைக்கவும்."
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, fuzzy, kde-format
 #| msgid "Recursive search"
 msgid "Quick search"
 msgstr "பின்னோக்கித் தேடு"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, fuzzy, kde-format
 #| msgid "Category"
 msgid "Category filter"
 msgstr "வகைகள்."
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, fuzzy, kde-format
 msgid "Select All"
 msgstr "எதையும் தேர்ந்தெடுக்கவேண்டாம்"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, fuzzy, kde-format
 #| msgid "Selects all visible contacts from current view."
 msgid "Select all contacts in the current address book view."
 msgstr "நடப்பில் உள்ள காட்சியில் இருந்து தெரியும் எல்லா தொடர்பையும் தேர்ந்தெடு."
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr ""
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
-msgstr ""
-
-#: src/mainwidget.cpp:679
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Simple (one column)"
-msgstr ""
-
-#: src/mainwidget.cpp:683
-#, fuzzy, kde-format
-#| msgid "Please select type of the new address book:"
-msgid "Show a simple mode of the address book view."
-msgstr "புதிய முகவரிப் புத்தகத்தின் வகையைத் தேர்ந்தெடு:"
-
-#: src/mainwidget.cpp:686
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Three Columns"
+msgid "Simple (one column)"
+msgstr ""
+
+#: src/mainwidget.cpp:696
+#, fuzzy, kde-format
+#| msgid "Please select type of the new address book:"
+msgid "Show a simple mode of the address book view."
+msgstr "புதிய முகவரிப் புத்தகத்தின் வகையைத் தேர்ந்தெடு:"
+
+#: src/mainwidget.cpp:699
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:705
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Three Columns"
+msgstr ""
+
+#: src/mainwidget.cpp:718
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr ""
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr ""
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, fuzzy, kde-format
 #| msgid "Edit Contact"
 msgctxt "@title:window"
@@ -949,7 +949,7 @@ msgstr "குடும்பப் பெயர்:"
 msgid "Given Name"
 msgstr "கொடுக்கப்பட்டுள்ள பெயர்:"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "இல்ல முகவரி"
@@ -977,43 +977,43 @@ msgstr "விரும்பிய முகவரி"
 msgid "All EMails"
 msgstr "மின்னஞ்சல்"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, fuzzy, kde-format
 #| msgid "Company"
 msgid "Compact Style"
 msgstr "நிறுவனம்"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up document"
 msgstr "எழுத்துகள் மற்றும் வண்ணம் அமைப்பு "
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "அச்சிடுதல்"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, fuzzy, kde-format
 #| msgid "Done"
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "முடிந்தது"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, fuzzy, kde-format
 #| msgid "Choose Printing Style"
 msgid "Compact Printing Style"
@@ -1138,87 +1138,87 @@ msgstr "தலைப்பின் பின்னணி நிறம்."
 msgid "Alternating the background color"
 msgstr "பின்னணியை மாற்று"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, fuzzy, kde-format
 #| msgid "Organization"
 msgid "Organization:"
 msgstr "நிறுவனம்"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "அஞ்சல் முகவரி:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "மின்கடிதம் பெறுவோர்:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "தொலைபேசி எண்"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "தொலைபேசி"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "வலைப் பக்கம்:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "உள்நாட்டு முகவரி"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "சர்வதேச முகவரி"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "அஞ்சல் முகவரி"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "சரக்கு முகவரி"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "வேலை முகவரி"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "விரும்பிய முகவரி"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Notes:"
 msgstr "குறிப்பு:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "விரிவான அச்சடி பாணி -தோற்றம்"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up colors"
 msgstr "எழுத்துகள் மற்றும் வண்ணம் அமைப்பு "
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "விவரப் பாணி "
@@ -1282,22 +1282,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "மைக் அச்சு பாணி"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "நீங்கள் எந்த இணைப்பை அச்சடிக்க விரும்புகிறீர்கள்.?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "அச்சிட  தொடர்புகளை தேர்வு செய்"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "அச்சு பாணி தேர்ந்தெடுக்கவும் "
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "அச்சு நிகழ்வுப் பட்டை"
@@ -1421,24 +1421,24 @@ msgstr "தொடர்பை திருத்து..."
 msgid "Check this box if you want contact notes to be printed."
 msgstr ""
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Note: "
 msgstr "குறிப்பு:"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, fuzzy, kde-format
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "விரிவான அச்சடி பாணி -தோற்றம்"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up fields"
 msgstr "எழுத்துகள் மற்றும் வண்ணம் அமைப்பு "
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr ""

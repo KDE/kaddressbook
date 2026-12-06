@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2007-09-07 10:35+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -28,7 +28,7 @@ msgid "Your emails"
 msgstr "nabin@mpp.org.np"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "ठेगाना पुस्तिका"
@@ -113,7 +113,7 @@ msgstr "ब्लग फिड:"
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "केडीई ठेगाना पुस्तिका"
@@ -814,100 +814,100 @@ msgstr "निर्यात"
 msgid "Main Toolbar"
 msgstr "मुख्य उपकरणपट्टी"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, kde-format
 msgid "Import"
 msgstr "आयात"
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "&Export"
 msgid "Export"
 msgstr "निर्यात"
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "खोजी:"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, fuzzy, kde-format
 #| msgid "Set the categories for all selected contacts."
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "सबै चयन गरिएका सम्पर्कका लागि कोटि सेट गर्नुहोस् ।"
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, fuzzy, kde-format
 #| msgid "Recursive search"
 msgid "Quick search"
 msgstr "दोहोर्यायर खोजी गर्नुहोस्"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, fuzzy, kde-format
 #| msgid "Category &members"
 msgid "Category filter"
 msgstr "सदस्यता कोटि"
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, kde-format
 msgid "Select All"
 msgstr "सबै चयन गर्नुहोस्"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, fuzzy, kde-format
 #| msgid "Selects all visible contacts from current view."
 msgid "Select all contacts in the current address book view."
 msgstr "हालको दृश्यबाट सबै देखिने सम्पर्क चयन गर्दछ ।"
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr ""
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
-msgstr ""
-
-#: src/mainwidget.cpp:679
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Simple (one column)"
-msgstr ""
-
-#: src/mainwidget.cpp:683
-#, fuzzy, kde-format
-#| msgid "Please select type of the new address book:"
-msgid "Show a simple mode of the address book view."
-msgstr "कृपया नयाँ ठेगाना पुस्तकको प्रकार चयन गर्नुहोस्:"
-
-#: src/mainwidget.cpp:686
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Three Columns"
+msgid "Simple (one column)"
+msgstr ""
+
+#: src/mainwidget.cpp:696
+#, fuzzy, kde-format
+#| msgid "Please select type of the new address book:"
+msgid "Show a simple mode of the address book view."
+msgstr "कृपया नयाँ ठेगाना पुस्तकको प्रकार चयन गर्नुहोस्:"
+
+#: src/mainwidget.cpp:699
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:705
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Three Columns"
+msgstr ""
+
+#: src/mainwidget.cpp:718
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr ""
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr ""
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, fuzzy, kde-format
 #| msgid "Edit Contact"
 msgctxt "@title:window"
@@ -963,7 +963,7 @@ msgstr "परिवार नाम:"
 msgid "Given Name"
 msgstr "दिएको नाम:"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "गृह ठेगाना"
@@ -992,43 +992,43 @@ msgstr "रुचाइएका ठेगाना"
 msgid "All EMails"
 msgstr "इमेल"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, fuzzy, kde-format
 #| msgid "Company"
 msgid "Compact Style"
 msgstr "कम्पनी"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up document"
 msgstr "फन्ट र रङ सेट गर्दछ"
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "मुद्रण गर्दैछ"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, fuzzy, kde-format
 #| msgid "Done"
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "पूरा भयो"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, fuzzy, kde-format
 #| msgid "Choose Printing Style"
 msgid "Compact Printing Style"
@@ -1154,87 +1154,87 @@ msgstr "मूख्य पङ्क्ति पृष्ठभूमि रङ
 msgid "Alternating the background color"
 msgstr "पृष्ठभूमि परिवर्तन"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, fuzzy, kde-format
 #| msgid "Organization"
 msgid "Organization:"
 msgstr "सङ्गठन"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "इमेल ठेगाना:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "इमेल ठेगाना:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "टेलिफोन:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "टेलिफोन:"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "वेब पृष्ठ:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "राष्ट्रिय ठेगाना"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "अन्तराष्ट्रिय ठेगाना"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "हुलाकी ठेगाना"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "पार्सल ठेगाना"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "कार्य ठेगाना"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "रुचाइएका ठेगाना"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Notes:"
 msgstr "द्रष्टव्य:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "विस्तृत वर्णन गरिएको मुद्रण शैली - मोहडा"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up colors"
 msgstr "फन्ट र रङ सेट गर्दछ"
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "विस्तृत विवरण शैली"
@@ -1298,22 +1298,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "माइकको मुद्रण शैली"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "तपाईँ कुन सम्पर्क मुद्रण गर्न चाहनुहुन्छ ?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "मुद्रण गरिने सम्पर्क रोज्नुहोस्"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "मुद्रण शैली रोज्नुहोस्"
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "मुद्रण प्रगति"
@@ -1439,24 +1439,24 @@ msgstr "सम्पर्क सम्पादन गर्नुहोस्"
 msgid "Check this box if you want contact notes to be printed."
 msgstr ""
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Note: "
 msgstr "द्रष्टव्य:"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, kde-format
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "रिङ बाइन्डर मुद्रण शैली - मोहडा"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up fields"
 msgstr "फन्ट र रङ सेट गर्दछ"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr "रिङ बाइन्डरका लागि मुद्रण गर्नुहोस्"

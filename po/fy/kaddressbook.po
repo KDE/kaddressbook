@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2007-04-17 00:46+0200\n"
 "Last-Translator: Rinse de Vries <rinsedevries@kde.nl>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -37,7 +37,7 @@ msgid "Your emails"
 msgstr " "
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
-#: src/mainwidget.cpp:737 src/mainwidget.cpp:764
+#: src/mainwidget.cpp:750 src/mainwidget.cpp:777
 #, kde-format
 msgid "Address Book"
 msgstr "Adresboek"
@@ -123,7 +123,7 @@ msgstr "Blogfeed:"
 
 #: kontactplugin/kaddressbook_plugin.cpp:30 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:30 src/kaddressbookpart.cpp:49
-#: src/mainwidget.cpp:729 src/mainwindow.cpp:95
+#: src/mainwidget.cpp:742 src/mainwindow.cpp:95
 #, kde-format
 msgid "KAddressBook"
 msgstr "KAddressBook"
@@ -831,102 +831,102 @@ msgstr "&Eksportearje"
 msgid "Main Toolbar"
 msgstr "Kontakten-wurkbalke"
 
-#: src/mainwidget.cpp:360
+#: src/mainwidget.cpp:361
 #, fuzzy, kde-format
 #| msgid "&Import"
 msgid "Import"
 msgstr "&Ymportearje"
 
-#: src/mainwidget.cpp:367
+#: src/mainwidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "&Export"
 msgid "Export"
 msgstr "&Eksportearje"
 
-#: src/mainwidget.cpp:420
+#: src/mainwidget.cpp:421
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
 msgstr "Sykje:"
 
-#: src/mainwidget.cpp:652
+#: src/mainwidget.cpp:665
 #, fuzzy, kde-format
 #| msgid "Set the categories for all selected contacts."
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
 msgstr "Kategoryën ynstelle foar alle selektearre kontaktpersoanen."
 
-#: src/mainwidget.cpp:657
+#: src/mainwidget.cpp:670
 #, fuzzy, kde-format
 #| msgid "Recursive search"
 msgid "Quick search"
 msgstr "Rekursive sykaksje"
 
-#: src/mainwidget.cpp:662
+#: src/mainwidget.cpp:675
 #, fuzzy, kde-format
 #| msgid "Category"
 msgid "Category filter"
 msgstr "Kategory"
 
-#: src/mainwidget.cpp:667
+#: src/mainwidget.cpp:680
 #, fuzzy, kde-format
 #| msgid "Unselect All"
 msgid "Select All"
 msgstr "Alles deselektearje"
 
-#: src/mainwidget.cpp:669
+#: src/mainwidget.cpp:682
 #, fuzzy, kde-format
 #| msgid "Selects all visible contacts from current view."
 msgid "Select all contacts in the current address book view."
 msgstr "Selektearret alle sichtbere kontaktpersoanen yn de besteande werjefte."
 
-#: src/mainwidget.cpp:673
+#: src/mainwidget.cpp:686
 #, kde-format
 msgid "Show QR Codes"
 msgstr ""
 
-#: src/mainwidget.cpp:674
+#: src/mainwidget.cpp:687
 #, kde-format
 msgid "Show QR Codes in the contact."
-msgstr ""
-
-#: src/mainwidget.cpp:679
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Simple (one column)"
-msgstr ""
-
-#: src/mainwidget.cpp:683
-#, fuzzy, kde-format
-#| msgid "Please select type of the new address book:"
-msgid "Show a simple mode of the address book view."
-msgstr "Selektearje it type fan it nije adresboek:"
-
-#: src/mainwidget.cpp:686
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:692
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Three Columns"
+msgid "Simple (one column)"
+msgstr ""
+
+#: src/mainwidget.cpp:696
+#, fuzzy, kde-format
+#| msgid "Please select type of the new address book:"
+msgid "Show a simple mode of the address book view."
+msgstr "Selektearje it type fan it nije adresboek:"
+
+#: src/mainwidget.cpp:699
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Two Columns"
 msgstr ""
 
 #: src/mainwidget.cpp:705
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Three Columns"
+msgstr ""
+
+#: src/mainwidget.cpp:718
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr ""
 
-#: src/mainwidget.cpp:722
+#: src/mainwidget.cpp:735
 #, kde-format
 msgid "What's new"
 msgstr ""
 
-#: src/mainwidget.cpp:770 src/printing/printingwizard.cpp:46
+#: src/mainwidget.cpp:783 src/printing/printingwizard.cpp:47
 #, fuzzy, kde-format
 #| msgid "Edit Contact"
 msgctxt "@title:window"
@@ -985,7 +985,7 @@ msgstr "Efternammen:"
 msgid "Given Name"
 msgstr "Foarnamme:"
 
-#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:130
+#: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:131
 #, kde-format
 msgid "Home Address"
 msgstr "Adres thús"
@@ -1014,43 +1014,43 @@ msgstr "Foarkaradres"
 msgid "All EMails"
 msgstr "Alle fjilden"
 
-#: src/printing/compact/compactstyle.cpp:113
+#: src/printing/compact/compactstyle.cpp:114
 #, fuzzy, kde-format
 #| msgid "Company"
 msgid "Compact Style"
 msgstr "Bedriuw"
 
-#: src/printing/compact/compactstyle.cpp:167
-#: src/printing/detailed/detailledstyle.cpp:263
+#: src/printing/compact/compactstyle.cpp:172
+#: src/printing/detailed/detailledstyle.cpp:268
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
-#: src/printing/ringbinder/ringbinderstyle.cpp:170
+#: src/printing/ringbinder/ringbinderstyle.cpp:175
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up document"
 msgstr "Lettertypen en kleuren ynstelle"
 
-#: src/printing/compact/compactstyle.cpp:174
-#: src/printing/detailed/detailledstyle.cpp:270
+#: src/printing/compact/compactstyle.cpp:179
+#: src/printing/detailed/detailledstyle.cpp:275
 #: src/printing/grantlee/grantleeprintstyle.cpp:52
 #: src/printing/mike/mikesstyle.cpp:124
-#: src/printing/ringbinder/ringbinderstyle.cpp:203
+#: src/printing/ringbinder/ringbinderstyle.cpp:208
 #, kde-format
 msgid "Printing"
 msgstr "Utprintsje"
 
-#: src/printing/compact/compactstyle.cpp:178
-#: src/printing/detailed/detailledstyle.cpp:274
+#: src/printing/compact/compactstyle.cpp:183
+#: src/printing/detailed/detailledstyle.cpp:279
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
-#: src/printing/ringbinder/ringbinderstyle.cpp:207
+#: src/printing/ringbinder/ringbinderstyle.cpp:212
 #, fuzzy, kde-format
 #| msgid "Done"
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "Klear"
 
-#: src/printing/compact/compactstyle.cpp:201
+#: src/printing/compact/compactstyle.cpp:206
 #, fuzzy, kde-format
 #| msgid "Choose Printing Style"
 msgid "Compact Printing Style"
@@ -1177,87 +1177,87 @@ msgstr "Eftergrûnkleur foar kopteksten:"
 msgid "Alternating the background color"
 msgstr "Feroarjende eftergrûnen"
 
-#: src/printing/detailed/detailledstyle.cpp:72
+#: src/printing/detailed/detailledstyle.cpp:73
 #, fuzzy, kde-format
 #| msgid "Organization"
 msgid "Organization:"
 msgstr "Organisaasje"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email address:"
 msgstr "E-mailadres:"
 
-#: src/printing/detailed/detailledstyle.cpp:81
+#: src/printing/detailed/detailledstyle.cpp:82
 #, kde-format
 msgid "Email addresses:"
 msgstr "E-mailadressen:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephone:"
 msgstr "Telefoannûmer:"
 
-#: src/printing/detailed/detailledstyle.cpp:93
+#: src/printing/detailed/detailledstyle.cpp:94
 #, kde-format
 msgid "Telephones:"
 msgstr "Telefoannûmers:"
 
-#: src/printing/detailed/detailledstyle.cpp:105
+#: src/printing/detailed/detailledstyle.cpp:106
 #, kde-format
 msgid "Web page:"
 msgstr "Webstee:"
 
-#: src/printing/detailed/detailledstyle.cpp:118
+#: src/printing/detailed/detailledstyle.cpp:119
 #, kde-format
 msgid "Domestic Address"
 msgstr "Adres thús"
 
-#: src/printing/detailed/detailledstyle.cpp:121
+#: src/printing/detailed/detailledstyle.cpp:122
 #, kde-format
 msgid "International Address"
 msgstr "Ynternasjonaal adres"
 
-#: src/printing/detailed/detailledstyle.cpp:124
+#: src/printing/detailed/detailledstyle.cpp:125
 #, kde-format
 msgid "Postal Address"
 msgstr "Postadres"
 
-#: src/printing/detailed/detailledstyle.cpp:127
+#: src/printing/detailed/detailledstyle.cpp:128
 #, kde-format
 msgid "Parcel Address"
 msgstr "Perseeladres"
 
-#: src/printing/detailed/detailledstyle.cpp:133
+#: src/printing/detailed/detailledstyle.cpp:134
 #, kde-format
 msgid "Work Address"
 msgstr "Adres wurk"
 
-#: src/printing/detailed/detailledstyle.cpp:137
+#: src/printing/detailed/detailledstyle.cpp:138
 #, kde-format
 msgid "Preferred Address"
 msgstr "Foarkar-adres"
 
-#: src/printing/detailed/detailledstyle.cpp:149
+#: src/printing/detailed/detailledstyle.cpp:150
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Notes:"
 msgstr "Notysjes:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
-#: src/printing/detailed/detailledstyle.cpp:233
+#: src/printing/detailed/detailledstyle.cpp:234
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
 msgstr "Detaillearre útprintstyl - uterlik"
 
-#: src/printing/detailed/detailledstyle.cpp:246
+#: src/printing/detailed/detailledstyle.cpp:247
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up colors"
 msgstr "Lettertypen en kleuren ynstelle"
 
-#: src/printing/detailed/detailledstyle.cpp:289
+#: src/printing/detailed/detailledstyle.cpp:294
 #, kde-format
 msgid "Detailed Style"
 msgstr "Detaillearre styl"
@@ -1322,22 +1322,22 @@ msgstr ""
 msgid "Mike's Printing Style"
 msgstr "Mike syn printstyl"
 
-#: src/printing/printingwizard.cpp:49
+#: src/printing/printingwizard.cpp:50
 #, kde-format
 msgid "Which contacts do you want to print?"
 msgstr "Hokker kontaktpersoanen wolle jo útprintsje?"
 
-#: src/printing/printingwizard.cpp:51
+#: src/printing/printingwizard.cpp:52
 #, kde-format
 msgid "Choose Contacts to Print"
 msgstr "Kontaktpersoanen kieze om út te printsjen"
 
-#: src/printing/printingwizard.cpp:57
+#: src/printing/printingwizard.cpp:58
 #, kde-format
 msgid "Choose Printing Style"
 msgstr "Printstyl kieze"
 
-#: src/printing/printingwizard.cpp:204
+#: src/printing/printingwizard.cpp:209
 #, kde-format
 msgid "Print Progress"
 msgstr "Avensearjen fan it printsjen"
@@ -1465,25 +1465,25 @@ msgstr "Kontaktpersoan bewurkje"
 msgid "Check this box if you want contact notes to be printed."
 msgstr ""
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:81
+#: src/printing/ringbinder/ringbinderstyle.cpp:82
 #, fuzzy, kde-format
 #| msgid "Note:"
 msgid "Note: "
 msgstr "Notysjes:"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:138
+#: src/printing/ringbinder/ringbinderstyle.cpp:139
 #, fuzzy, kde-format
 #| msgid "Detailed Print Style - Appearance"
 msgid "Ring Binder Printing Style - Appearance"
 msgstr "Detaillearre útprintstyl - uterlik"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:154
+#: src/printing/ringbinder/ringbinderstyle.cpp:155
 #, fuzzy, kde-format
 #| msgid "Setting up fonts and colors"
 msgid "Setting up fields"
 msgstr "Lettertypen en kleuren ynstelle"
 
-#: src/printing/ringbinder/ringbinderstyle.cpp:222
+#: src/printing/ringbinder/ringbinderstyle.cpp:227
 #, kde-format
 msgid "Printout for Ring Binders"
 msgstr ""
