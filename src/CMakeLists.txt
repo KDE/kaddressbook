@@ -161,10 +161,7 @@ target_link_libraries(
         KPim6::AkonadiContactWidgets
         KF6::KCMUtils
         KPim6::GrantleeTheme
-        KF6::Completion
         KF6::XmlGui
-        KF6::JobWidgets
-        KF6::KIOWidgets
         Qt::PrintSupport
         KF6::I18n
         KF6::ColorScheme
