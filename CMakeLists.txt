@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 # SPDX-FileCopyrightText: none
 cmake_minimum_required(VERSION 3.29)
-set(PIM_VERSION "6.9.0")
+set(PIM_VERSION "6.9.1")
 project(kaddressbook VERSION ${PIM_VERSION})
 
 option(USE_MOLD_LINKER "Use the mold linker when available (much faster link times)" ON)
@@ -12,9 +12,9 @@ if(USE_MOLD_LINKER AND NOT DEFINED CMAKE_LINKER_TYPE)
     endif()
 endif()
 # Update it for each release
-set(KADDRESSBOOK_RELEASE_VERSION_DATE "26.12.10") # yy.MM.dd
+set(KADDRESSBOOK_RELEASE_VERSION_DATE "27.01.10") # yy.MM.dd
 
-set(RELEASE_SERVICE_VERSION "26.12.0")
+set(RELEASE_SERVICE_VERSION "26.12.1")
 set(KF_MIN_VERSION "6.30.0")
 set(QT_REQUIRED_VERSION "6.9.0")
 find_package(ECM ${KF_MIN_VERSION} CONFIG REQUIRED)
