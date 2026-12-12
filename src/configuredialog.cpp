@@ -11,10 +11,11 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <kconfig_version.h>
+using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigureDialogConfigGroupName[] = "ConfigureDialog";
+constexpr auto myConfigureDialogConfigGroupName = "ConfigureDialog"_L1;
 }
 
 ConfigureDialog::ConfigureDialog(QWidget *parent)
@@ -35,7 +36,7 @@ void ConfigureDialog::showEvent(QShowEvent *ev)
 
 void ConfigureDialog::readConfig()
 {
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigureDialogConfigGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myConfigureDialogConfigGroupName);
     const QSize size = group.readEntry("Size", QSize(600, 400));
     if (size.isValid()) {
         resize(size);
@@ -44,7 +45,7 @@ void ConfigureDialog::readConfig()
 
 void ConfigureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigureDialogConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigureDialogConfigGroupName);
     group.writeEntry("Size", size());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

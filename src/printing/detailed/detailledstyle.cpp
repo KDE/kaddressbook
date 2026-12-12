@@ -23,7 +23,7 @@
 using namespace Qt::Literals::StringLiterals;
 using namespace KABPrinting;
 
-static const char ConfigSectionName[] = "DetailedPrintStyle";
+static constexpr auto ConfigSectionName = "DetailedPrintStyle"_L1;
 static const char ContactHeaderForeColor[] = "ContactHeaderForeColor";
 static const char ContactHeaderBGColor[] = "ContactHeaderBGColor";
 
@@ -233,7 +233,7 @@ DetailledPrintStyle::DetailledPrintStyle(PrintingWizard *parent)
 
     addPage(mPageAppearance, i18n("Detailed Print Style - Appearance"));
 
-    KConfigGroup config(KSharedConfig::openConfig(), QLatin1StringView(ConfigSectionName));
+    KConfigGroup config(KSharedConfig::openConfig(), ConfigSectionName);
 
     mPageAppearance->kcbHeaderBGColor->setColor(config.readEntry(ContactHeaderBGColor, QColor(Qt::black)));
 
@@ -250,7 +250,7 @@ void DetailledPrintStyle::print(const KContacts::Addressee::List &contacts, Prin
     const QColor headerBackgroundColor = mPageAppearance->kcbHeaderBGColor->color();
     const QColor headerForegroundColor = mPageAppearance->kcbHeaderTextColor->color();
 
-    KConfigGroup config(KSharedConfig::openConfig(), QLatin1StringView(ConfigSectionName));
+    KConfigGroup config(KSharedConfig::openConfig(), ConfigSectionName);
     config.writeEntry(ContactHeaderForeColor, headerForegroundColor);
     config.writeEntry(ContactHeaderBGColor, headerBackgroundColor);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
