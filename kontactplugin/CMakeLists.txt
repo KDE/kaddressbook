@@ -32,6 +32,14 @@ set(kontact_kaddressbook_interface_SRCS)
 qt_add_dbus_interfaces(kontact_kaddressbook_interface_SRCS ../src/org.kde.kaddressbook.xml)
 target_sources(kontact_kaddressbookplugin PRIVATE ${kontact_kaddressbook_interface_SRCS})
 
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kontact_kaddressbookplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_link_libraries(
     kontact_kaddressbookplugin
     KF6::I18n

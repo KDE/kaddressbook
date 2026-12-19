@@ -302,6 +302,14 @@ target_sources(
         kaddressbook_debug.cpp
         kaddressbook.qrc
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kaddressbookpart
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_link_libraries(
     kaddressbookpart
     kaddressbookprivate
