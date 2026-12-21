@@ -3,14 +3,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2005, 2006.
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 03:11+0000\n"
 "PO-Revision-Date: 2006-12-17 13:24+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,12 +22,12 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: src/printing/grantlee/themes/big-theme-example/theme.html:3
 #: src/mainwidget.cpp:741 src/mainwidget.cpp:768
@@ -35,17 +36,13 @@ msgid "Address Book"
 msgstr "Manzillar daftari"
 
 #: src/printing/grantlee/themes/default/theme.html:35
-#, fuzzy
-#| msgid "Contains"
 msgid "Contact"
-msgstr "Bor"
+msgstr "Aloqa"
 
 #: src/printing/grantlee/themes/default/theme.html:42
 #: src/printing/grantlee/themes/full/theme.html:42
-#, fuzzy
-#| msgid "Email"
 msgid "Emails"
-msgstr "Elektron pochta"
+msgstr "Elektron poçtalar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbOrganization)
 #: src/printing/grantlee/themes/default/theme.html:52
@@ -53,62 +50,56 @@ msgstr "Elektron pochta"
 #: src/printing/ringbinder/rbs_appearance.ui:95
 #, kde-format
 msgid "Organization"
-msgstr "Tashkilot"
+msgstr "Taşkilot"
 
 #: src/printing/grantlee/themes/default/theme.html:58
 #: src/printing/grantlee/themes/full/theme.html:58
 #: src/viewertemplates/contact_embedded.html:71
 #: src/viewertemplates/contact_embedded.html:88
 msgid "Website"
-msgstr ""
+msgstr "Veb-sayt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbBirthday)
 #: src/printing/grantlee/themes/default/theme.html:64
 #: src/printing/grantlee/themes/full/theme.html:64
 #: src/viewertemplates/contact_embedded.html:33
 #: src/printing/ringbinder/rbs_appearance.ui:108
-#, fuzzy, kde-format
+#, kde-format
 msgid "Birthday"
-msgstr "Tugʻilgan kuni:"
+msgstr "Tuğilgan kun"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbNote)
 #: src/printing/grantlee/themes/default/theme.html:70
 #: src/printing/grantlee/themes/full/theme.html:70
 #: src/printing/ringbinder/rbs_appearance.ui:121
-#, fuzzy, kde-format
-#| msgid "Note:"
+#, kde-format
 msgid "Note"
-msgstr "Izoh:"
+msgstr "Eslatma"
 
 #: src/printing/grantlee/themes/full/theme.html:76
-#, fuzzy
-#| msgid "Time"
 msgid "Title"
-msgstr "Vaqt"
+msgstr "Sarlavha"
 
 #: src/viewertemplates/contact_embedded.html:26
-#, fuzzy
-#| msgid "Nickname:"
 msgid "Nickname"
-msgstr "Taxallusi:"
+msgstr "Laqab"
 
 #: src/viewertemplates/contact_embedded.html:35
 #, kde-format
 msgid "(One year old)"
 msgid_plural "(%1 years old)"
-msgstr[0] ""
+msgstr[0] "(Bir yoş)"
+msgstr[1] "(%1 yoş)"
 
 #: src/viewertemplates/contact_embedded.html:54
-#, fuzzy
-#| msgid "Email"
 msgid "Email"
-msgstr "Elektron pochta"
+msgstr "Elektron poçta"
 
 #: src/viewertemplates/contact_embedded.html:104
 #: src/importexport/contactfields.cpp:106
 #, kde-format
 msgid "Blog Feed"
-msgstr ""
+msgstr "Blog tasmasi"
 
 #: kontactplugin/kaddressbook_plugin.cpp:31 src/aboutdata.cpp:19
 #: src/kaddressbookpart.cpp:28 src/kaddressbookpart.cpp:47
@@ -118,24 +109,23 @@ msgid "KAddressBook"
 msgstr "KAddressBook"
 
 #: kontactplugin/kaddressbook_plugin.cpp:33
-#, fuzzy, kde-format
-#| msgid "&New Contact..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "New Contact..."
-msgstr "&Yangi aloqa"
+msgstr "Yangi kontakt..."
 
 #. i18nc( "@info:status", "Create a new contact" ) );
 #: kontactplugin/kaddressbook_plugin.cpp:39
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "You will be presented with a dialog where you can create a new contact."
-msgstr ""
+msgstr "Yangi kontakt yaratişingiz mumkin bölgan muloqot oynasi oçiladi."
 
 #: kontactplugin/kaddressbook_plugin.cpp:42
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "New Contact Group..."
-msgstr "Yangi aloqa"
+msgstr "Yangi kontaktlar guruhi..."
 
 #. i18nc( "@info:status", "Create a new contact group" ) );
 #: kontactplugin/kaddressbook_plugin.cpp:48
@@ -144,244 +134,227 @@ msgctxt "@info:whatsthis"
 msgid ""
 "You will be presented with a dialog where you can create a new contact group."
 msgstr ""
+"Yangi kontaktlar guruhini yaratişingiz mumkin bölgan muloqot oynasi oçiladi."
 
 #: src/aboutdata.cpp:21
-#, fuzzy, kde-format
-#| msgid "The KDE Address Book"
+#, kde-format
 msgid "The KDE Address Book Application"
-msgstr "KDE manzillar daftari"
+msgstr "KDE manzil kitobi ilovasi"
 
 #: src/aboutdata.cpp:23
 #, kde-format
 msgid "Copyright © 2007–%1 KAddressBook authors"
-msgstr ""
+msgstr "Mualliflik huquqi © 2007–%1 KAddressBook mualliflari"
 
 #: src/aboutdata.cpp:25
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: src/aboutdata.cpp:25
 #, kde-format
 msgid "Current maintainer"
-msgstr "Joriy taʼminlovchi"
+msgstr "Joriy taʼminlovçi"
 
 #: src/aboutdata.cpp:26
 #, kde-format
 msgctxt "@info:credit"
 msgid "Tobias König"
-msgstr ""
+msgstr "Tobias König"
 
 #: src/aboutdata.cpp:26
-#, fuzzy, kde-format
-#| msgid "Current maintainer"
+#, kde-format
 msgid "Previous maintainer"
-msgstr "Joriy taʼminlovchi"
+msgstr "Oldingi taʼminotçi"
 
 #: src/aboutdata.cpp:27
 #, kde-format
 msgctxt "@info:credit"
 msgid "Stefan Taferner"
-msgstr ""
+msgstr "Stefan Taferner"
 
 #: src/aboutdata.cpp:27
-#, fuzzy, kde-format
-#| msgid "Original author"
+#, kde-format
 msgid "Original Author (1998)"
-msgstr "Birinchi muallif"
+msgstr "Dastlabki muallif (1998)"
 
 #: src/aboutdata.cpp:28
 #, kde-format
 msgctxt "@info:credit"
 msgid "David Bryant"
-msgstr ""
+msgstr "David Bryant"
 
 #: src/aboutdata.cpp:28
 #, kde-format
 msgid "Documentation (2019)"
-msgstr ""
+msgstr "Hujjatlar (2019)"
 
 #: src/categoryselectwidget.cpp:94
-#, fuzzy, kde-format
-#| msgid "Use last active filter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Reset category filter"
-msgstr "Oxirgi aktiv filterni qoʻllash"
+msgstr "Toifa filtrini tiklaş"
 
 #: src/categoryselectwidget.cpp:101
-#, fuzzy, kde-format
-#| msgid "Use last active filter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clear category filter"
-msgstr "Oxirgi aktiv filterni qoʻllash"
+msgstr "Toifa filtrini tozalaş"
 
 #: src/categoryselectwidget.cpp:105
 #, kde-format
 msgid "(Untagged)"
-msgstr ""
+msgstr "(Tegsiz)"
 
 #: src/categoryselectwidget.cpp:110
 #, kde-format
 msgid "(Groups)"
-msgstr ""
+msgstr "(Guruhlar)"
 
 #: src/categoryselectwidget.cpp:116 src/categoryselectwidget.cpp:221
 #, kde-format
 msgid "(All)"
-msgstr ""
+msgstr "(Barçasi)"
 
 #: src/categoryselectwidget.cpp:224
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgid "(None)"
-msgstr "Yoʻq"
+msgstr "(Yöq)"
 
 #: src/categoryselectwidget.cpp:229
 #, kde-format
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: src/categoryselectwidget.cpp:229
-#, fuzzy, kde-format
-#| msgid "Category"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "<qt>Category filter: %1</qt>"
-msgstr "Turkum"
+msgstr "<qt>Toifa filtri: %1</qt>"
 
 #: src/configuration/kaddressbook_config_activities.cpp:20
-#, fuzzy, kde-format
-#| msgid "Table"
+#, kde-format
 msgid "Enabled"
-msgstr "Jadval"
+msgstr "Yoqilgan"
 
 #: src/configuration/kaddressbookconfigpluginlistwidget.cpp:72
 #, kde-format
 msgid "Tools Plugins"
-msgstr ""
+msgstr "Vosita plaginlari"
 
 #: src/configuration/kaddressbookconfigpluginlistwidget.cpp:81
 #, kde-format
 msgid "Import/Export Plugins"
-msgstr ""
+msgstr "Import/eksport plaginlari"
 
 #: src/contactinfoproxymodel.cpp:69
-#, fuzzy, kde-format
-#| msgid "Add..."
+#, kde-format
 msgid "..."
-msgstr "Qoʻshish"
+msgstr "Tanlaş"
 
 #: src/contactinfoproxymodel.cpp:71
 #, kde-format
 msgid "Loading contacts details ..."
-msgstr ""
+msgstr "Kontakt tafsilotlari yuklanmoqda ..."
 
 #: src/contactinfoproxymodel.cpp:124
-#, fuzzy, kde-format
-#| msgid "Email:"
+#, kde-format
 msgid "Email: %1"
-msgstr "Elektron pochta:"
+msgstr "E-poçta: %1"
 
 #: src/contactinfoproxymodel.cpp:132
-#, fuzzy, kde-format
-#| msgid "Phone"
+#, kde-format
 msgid "Phone: %1"
-msgstr "Telefon"
+msgstr "Telefon: %1"
 
 #: src/contactinfoproxymodel.cpp:138
 #, kde-format
 msgid "%1%2 %3"
-msgstr ""
+msgstr "%1%2 %3"
 
 #: src/contactinfoproxymodel.cpp:151 src/contactinfoproxymodel.cpp:168
 #, kde-format
 msgid "%1 %2 %3"
-msgstr ""
+msgstr "%1 %2 %3"
 
 #: src/contactswitcher.cpp:18
-#, fuzzy, kde-format
-#| msgid "Text"
+#, kde-format
 msgctxt "@action:button Next contact"
 msgid "Next"
-msgstr "Matn"
+msgstr "Keyingi"
 
 #: src/contactswitcher.cpp:19
 #, kde-format
 msgctxt "@action:button Previous contact"
 msgid "Previous"
-msgstr ""
+msgstr "Oldingi"
 
 #: src/contactswitcher.cpp:24
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move to the previous contact in the list"
-msgstr ""
+msgstr "Röyxatdagi oldingi kontaktga ötiş"
 
 #: src/contactswitcher.cpp:25
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press this button to move to the previous contact in the list."
-msgstr ""
+msgstr "Röyxatdagi oldingi kontaktga ötiş uçun uşbu tugmani bosing."
 
 #: src/contactswitcher.cpp:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move to the next contact in the list"
-msgstr ""
+msgstr "Röyxatdagi keyingi kontaktga ötiş"
 
 #: src/contactswitcher.cpp:28
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press this button to move to the next contact in the list."
-msgstr ""
+msgstr "Röyxatdagi keyingi kontaktga ötiş uçun uşbu tugmani bosing."
 
 #: src/contactswitcher.cpp:106
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 out of %2"
-msgstr ""
+msgstr "%2 tadan %1"
 
 #: src/importexport/contactfields.cpp:21
-#, fuzzy, kde-format
-#| msgid "Undefined"
+#, kde-format
 msgctxt "@item Undefined import field type"
 msgid "Undefined"
 msgstr "Noaniq"
 
 #: src/importexport/contactfields.cpp:40
-#, fuzzy, kde-format
-#| msgid "Anniversary"
+#, kde-format
 msgctxt "The wedding anniversary of a contact"
 msgid "Anniversary"
-msgstr "Yillik"
+msgstr "Yubiley"
 
 #: src/importexport/contactfields.cpp:86
-#, fuzzy, kde-format
-#| msgid "Use Preferred"
+#, kde-format
 msgctxt "Preferred email address"
 msgid "EMail (preferred)"
-msgstr "Eng afzaldan foydalanish"
+msgstr "E-poçta (afzal körilgan)"
 
 #: src/importexport/contactfields.cpp:88
-#, fuzzy, kde-format
-#| msgid "Email"
+#, kde-format
 msgctxt "Second email address"
 msgid "EMail (2)"
-msgstr "Elektron pochta"
+msgstr "E-poçta (2)"
 
 #: src/importexport/contactfields.cpp:90
-#, fuzzy, kde-format
-#| msgid "Email"
+#, kde-format
 msgctxt "Third email address"
 msgid "EMail (3)"
-msgstr "Elektron pochta"
+msgstr "E-poçta (3)"
 
 #: src/importexport/contactfields.cpp:92
-#, fuzzy, kde-format
-#| msgid "Email"
+#, kde-format
 msgctxt "Fourth email address"
 msgid "EMail (4)"
-msgstr "Elektron pochta"
+msgstr "E-poçta (4)"
 
 #: src/importexport/contactfields.cpp:108
 #, kde-format
@@ -394,64 +367,59 @@ msgid "Office"
 msgstr "Idora"
 
 #: src/importexport/contactfields.cpp:112
-#, fuzzy, kde-format
-#| msgid "Myanmar"
+#, kde-format
 msgid "Manager"
-msgstr "Myanmar"
+msgstr "Menejer"
 
 #: src/importexport/contactfields.cpp:114
-#, fuzzy, kde-format
-#| msgid "Assistant's Name"
+#, kde-format
 msgid "Assistant"
-msgstr "Yordamchisining ismi"
+msgstr "Yordamçi"
 
 #: src/importexport/contactfields.cpp:116
 #, kde-format
 msgid "Spouse"
-msgstr ""
+msgstr "Turmuş örtoği"
 
 #: src/importexport/contactselectiondialog.cpp:22
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Contacts"
-msgstr "&Tanlangan aloqalar"
+msgstr "Kontaktlarni tanlaş"
 
 #: src/importexport/contactselectionwidget.cpp:115
-#, fuzzy, kde-format
-#| msgid "&All contacts"
+#, kde-format
 msgctxt "@option:radio"
 msgid "All contacts"
-msgstr "&Hamma aloqalar"
+msgstr "Barça kontaktlar"
 
 #: src/importexport/contactselectionwidget.cpp:116
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "All contacts from all your address books"
-msgstr "%1 manzillar daftari"
+msgstr "Barça manzil kitoblaringizdagi barça kontaktlar"
 
 #: src/importexport/contactselectionwidget.cpp:118
-#, fuzzy, kde-format
-#| msgid "Please select type of the new address book:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Choose this option you want to select all your contacts from all your "
 "address books."
-msgstr "Manzillar daftarining turini tanlang:"
+msgstr ""
+"Barça manzil kitoblaringizdagi barça kontaktlarni tanlaşni istasangiz, uşbu "
+"parametrni tanlang."
 
 #: src/importexport/contactselectionwidget.cpp:121
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Selected contacts"
-msgstr "&Tanlangan aloqalar"
+msgstr "Tanlangan kontaktlar"
 
 #: src/importexport/contactselectionwidget.cpp:122
-#, fuzzy, kde-format
-#| msgid "&All contacts"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Only the contacts currently selected"
-msgstr "&Hamma aloqalar"
+msgstr "Faqat hozirda tanlangan kontaktlar"
 
 #: src/importexport/contactselectionwidget.cpp:124
 #, kde-format
@@ -460,19 +428,20 @@ msgid ""
 "Choose this option if you want only the contacts you have already selected "
 "in the graphical interface."
 msgstr ""
+"Faqat grafik interfeysda allaqaçon tanlagan kontaktlaringizni istasangiz, "
+"uşbu parametrni tanlang."
 
 #: src/importexport/contactselectionwidget.cpp:127
-#, fuzzy, kde-format
-#| msgid "&All contacts"
+#, kde-format
 msgctxt "@option:radio"
 msgid "All contacts from:"
-msgstr "&Hamma aloqalar"
+msgstr "Quyidagidan barça kontaktlar:"
 
 #: src/importexport/contactselectionwidget.cpp:128
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "All contacts from a chosen address book"
-msgstr "%1 manzillar daftari"
+msgstr "Tanlangan manzil kitobidagi barça kontaktlar"
 
 #: src/importexport/contactselectionwidget.cpp:130
 #, kde-format
@@ -483,18 +452,22 @@ msgid ""
 "down box listing all those address books and permitted to select the one you "
 "want."
 msgstr ""
+"Manzil kitoblaringizdan faqat bittasidagi barça kontaktlarni tanlaşni "
+"istasangiz, uşbu parametrni tanlang. Bu parametr bosilgandan söng, barça "
+"manzil kitoblari röyxati tuşadigan oyna paydo böladi va keraklisini tanlaş "
+"imkonini beradi."
 
 #: src/importexport/contactselectionwidget.cpp:139
 #, kde-format
 msgctxt "@option:check"
 msgid "Include Subfolders"
-msgstr ""
+msgstr "Içki jildlarni qöşiş"
 
 #: src/importexport/contactselectionwidget.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select all subfolders including the top-level folder"
-msgstr ""
+msgstr "Yuqori darajadagi jildni ham qöşib, barça içki jildlarni tanlaş"
 
 #: src/importexport/contactselectionwidget.cpp:142
 #, kde-format
@@ -504,74 +477,68 @@ msgid ""
 "including all subfolders.  If you only want the contacts from the top-level "
 "folder then leave this box unchecked."
 msgstr ""
+"Agar bu jilddagi, jumladan barça içki jildlardagi barça kontaktlarni "
+"tanlaşni istasangiz, uşbu katakçani belgilang. Agar faqat yuqori darajadagi "
+"jilddagi kontaktlarni istasangiz, katakçani belgilamasdan qoldiring."
 
 #: src/importexport/contactselectionwidget.cpp:170
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgctxt "@title:window"
 msgid "Collect Contacts"
-msgstr "&Tanlangan aloqalar"
+msgstr "Kontaktlarni yiğiş"
 
 #: src/importexport/contactselectionwidget.cpp:173
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgid "Fetch Contacts"
-msgstr "&Tanlangan aloqalar"
+msgstr "Kontaktlarni oliş"
 
 #: src/importexport/exportselectionwidget.cpp:22
-#, fuzzy, kde-format
-#| msgid "Private fields"
+#, kde-format
 msgctxt "@option:check"
 msgid "Private fields"
-msgstr "Shaxsiy maydonlar"
+msgstr "Şaxsiy maydonlar"
 
 #: src/importexport/exportselectionwidget.cpp:23
-#, fuzzy, kde-format
-#| msgid "Business fields"
+#, kde-format
 msgctxt "@option:check"
 msgid "Business fields"
-msgstr "Ish maydonlari"
+msgstr "Iş maydonlari"
 
 #: src/importexport/exportselectionwidget.cpp:24
-#, fuzzy, kde-format
-#| msgid "Other fields"
+#, kde-format
 msgctxt "@option:check"
 msgid "Other fields"
-msgstr "Boshqa maydonlar"
+msgstr "Boşqa maydonlar"
 
 #: src/importexport/exportselectionwidget.cpp:25
-#, fuzzy, kde-format
-#| msgid "Export to One File"
+#, kde-format
 msgctxt "@option:check"
 msgid "Encryption keys"
-msgstr "Bitta faylga eksport qilish"
+msgstr "Şifrlaş kalitlari"
 
 #: src/importexport/exportselectionwidget.cpp:26
-#, fuzzy, kde-format
-#| msgid "Picture"
+#, kde-format
 msgctxt "@option:check"
 msgid "Pictures"
-msgstr "Rasm"
+msgstr "Rasmlar"
 
 #: src/importexport/exportselectionwidget.cpp:27
 #, kde-format
 msgctxt "@option:check"
 msgid "Display name as full name"
-msgstr ""
+msgstr "Körsatiladigan nomni töliq ism sifatida"
 
 #: src/importexport/exportselectionwidget.cpp:31
-#, fuzzy, kde-format
-#| msgid "File to import:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Fields to be exported"
-msgstr "Import qilish uchun fayl:"
+msgstr "Eksport qilinadigan maydonlar"
 
 #: src/importexport/exportselectionwidget.cpp:37
-#, fuzzy, kde-format
-#| msgid "Private fields"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export private fields"
-msgstr "Shaxsiy maydonlar"
+msgstr "Şaxsiy maydonlarni eksport qiliş"
 
 #: src/importexport/exportselectionwidget.cpp:39
 #, kde-format
@@ -580,13 +547,14 @@ msgid ""
 "Check this box if you want to export the contact's private fields to the "
 "vCard output file."
 msgstr ""
+"Kontaktning şaxsiy maydonlarini vCard çiqiş fayliga eksport qilişni "
+"istasangiz, uşbu katakçani belgilang."
 
 #: src/importexport/exportselectionwidget.cpp:43
-#, fuzzy, kde-format
-#| msgid "Business fields"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export business fields"
-msgstr "Ish maydonlari"
+msgstr "Iş maydonlarini eksport qiliş"
 
 #: src/importexport/exportselectionwidget.cpp:45
 #, kde-format
@@ -595,13 +563,14 @@ msgid ""
 "Check this box if you want to export the contact's business fields to the "
 "vCard output file."
 msgstr ""
+"Kontaktning iş maydonlarini vCard çiqiş fayliga eksport qilişni istasangiz, "
+"uşbu katakçani belgilang."
 
 #: src/importexport/exportselectionwidget.cpp:49
-#, fuzzy, kde-format
-#| msgid "Other fields"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export other fields"
-msgstr "Boshqa maydonlar"
+msgstr "Boşqa maydonlarni eksport qiliş"
 
 #: src/importexport/exportselectionwidget.cpp:51
 #, kde-format
@@ -610,13 +579,14 @@ msgid ""
 "Check this box if you want to export the contact's other fields to the vCard "
 "output file."
 msgstr ""
+"Kontaktning boşqa maydonlarini vCard çiqiş fayliga eksport qilişni "
+"istasangiz, uşbu katakçani belgilang."
 
 #: src/importexport/exportselectionwidget.cpp:55
-#, fuzzy, kde-format
-#| msgid "Export to One File"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export encryption keys"
-msgstr "Bitta faylga eksport qilish"
+msgstr "Şifrlaş kalitlarini eksport qiliş"
 
 #: src/importexport/exportselectionwidget.cpp:57
 #, kde-format
@@ -625,13 +595,14 @@ msgid ""
 "Check this box if you want to export the contact's encryption keys to the "
 "vCard output file."
 msgstr ""
+"Kontaktning şifrlaş kalitlarini vCard çiqiş fayliga eksport qilişni "
+"istasangiz, uşbu katakçani belgilang."
 
 #: src/importexport/exportselectionwidget.cpp:61
-#, fuzzy, kde-format
-#| msgid "Picture"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export pictures"
-msgstr "Rasm"
+msgstr "Rasmlarni eksport qiliş"
 
 #: src/importexport/exportselectionwidget.cpp:63
 #, kde-format
@@ -640,19 +611,20 @@ msgid ""
 "Check this box if you want to export the contact's picture to the vCard "
 "output file."
 msgstr ""
+"Kontaktning rasmini vCard çiqiş fayliga eksport qilişni istasangiz, uşbu "
+"katakçani belgilang."
 
 #: src/importexport/exportselectionwidget.cpp:67
-#, fuzzy, kde-format
-#| msgid "Export to One File"
+#, kde-format
 msgctxt "@title:group"
 msgid "Export options"
-msgstr "Bitta faylga eksport qilish"
+msgstr "Eksport parametrlari"
 
 #: src/importexport/exportselectionwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export display name as full name"
-msgstr ""
+msgstr "Körsatiladigan nomni töliq ism sifatida eksport qiliş"
 
 #: src/importexport/exportselectionwidget.cpp:75
 #, kde-format
@@ -662,236 +634,225 @@ msgid ""
 "vCard's full name field.  This may be required to get the name shown "
 "correctly in GMail or Android."
 msgstr ""
+"Kontaktning körsatiladigan nomini vCard ning töliq ism maydoniga eksport "
+"qilişni istasangiz, uşbu katakçani belgilang. Bu nomning GMail yoki Android "
+"da töğri körsatilişi uçun talab qilinişi mumkin."
 
 #: src/importexport/importexportengine.cpp:58
-#, fuzzy, kde-format
-#| msgid "Address Book"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Address Book"
-msgstr "Manzillar daftari"
+msgstr "Manzil daftarini tanlang"
 
 #: src/importexport/importexportengine.cpp:59
-#, fuzzy, kde-format
-#| msgid "Set the categories for all selected contacts."
+#, kde-format
 msgid "Select the address book the imported contact(s) shall be saved in:"
-msgstr "Tanlangan aloqalar uchun turkumni koʻrsatish."
+msgstr "Import qilingan kontakt(lar) saqlanadigan manzil kitobini tanlang:"
 
 #: src/importexport/importexportengine.cpp:74
-#, fuzzy, kde-format
-#| msgid "Importing contacts"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Contacts"
-msgstr "Aloqalar import qilinmoqda"
+msgstr "Kontaktlarni import qiliş"
 
 #: src/importexport/importexportengine.cpp:75
-#, fuzzy, kde-format
-#| msgid "Importing contacts"
+#, kde-format
 msgid "Importing one contact to %2"
 msgid_plural "Importing %1 contacts to %2"
-msgstr[0] "Aloqalar import qilinmoqda"
+msgstr[0] "Bitta kontakt %2 ga import qilinmoqda"
+msgstr[1] "%1 ta kontakt %2 ga import qilinmoqda"
 
 #: src/kaddressbook_options.h:17
-#, fuzzy, kde-format
-#| msgid "Import the given vCard"
+#, kde-format
 msgctxt "@info:shell"
 msgid "Import the given file"
-msgstr "Koʻrsatilgan vCard'ni import qilish"
+msgstr "Berilgan faylni import qiliş"
 
 #: src/kaddressbook_options.h:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Open the 'New Contact' dialog"
-msgstr ""
+msgstr "'Yangi kontakt' muloqot oynasini oçiş"
 
 #: src/kaddressbook_options.h:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Display the specified contact (by URL)"
-msgstr ""
+msgstr "Körsatilgan kontaktni (URL böyiça) körsatiş"
 
 #: src/kaddressbook_options.h:21
 #, kde-format
 msgid "Url"
-msgstr ""
+msgstr "Url"
 
 #: src/kaddressbook_options.h:23
 #, kde-format
 msgctxt "@info:shell"
 msgid "Files or URLs. The user will be asked whether to import."
-msgstr ""
+msgstr "Fayllar yoki URL lar. Foydalanuvçidan import qiliş-qilmaslik söraladi."
 
 #: src/kaddressbook_options.h:26
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr ""
+msgstr "Foydalanuvçi fikr-mulohazasi uçun mavjud parametrlarni röyxatlaydi"
 
 #: src/kaddressbookpart.cpp:75
-#, fuzzy, kde-format
-#| msgid "Import KDE 2 Addressbook..."
+#, kde-format
 msgid "&Configure KAddressBook…"
-msgstr "KDE 2 manzillar daftarini import qilish"
+msgstr "KAddressBook ni &sozlaş…"
 
 #. i18n: ectx: Menu (file)
 #: src/kaddressbookui.rc:5 src/kaddressbookui_part.rc:5
-#, fuzzy, kde-format
+#, kde-format
 msgid "&File"
-msgstr "Filter:"
+msgstr "&Fayl"
 
 #. i18n: ectx: Menu (file_new)
 #: src/kaddressbookui.rc:7 src/kaddressbookui_part.rc:7
-#, fuzzy, kde-format
-#| msgid "New..."
+#, kde-format
 msgid "&New"
-msgstr "Yangi"
+msgstr "&Yangi"
 
 #. i18n: ectx: Menu (edit)
 #: src/kaddressbookui.rc:25 src/kaddressbookui_part.rc:25
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Edit"
-msgstr "&Tahrirlash"
+msgstr "&Tahrirlaş"
 
 #. i18n: ectx: Menu (view)
 #: src/kaddressbookui.rc:41 src/kaddressbookui_part.rc:41
-#, fuzzy, kde-format
+#, kde-format
 msgid "&View"
-msgstr "Koʻrinishni qoʻshish"
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (action)
 #: src/kaddressbookui.rc:54 src/kaddressbookui_part.rc:54
-#, fuzzy, kde-format
-#| msgid "Latin1"
+#, kde-format
 msgid "&Action"
-msgstr "Latin1"
+msgstr "&Amal"
 
 #. i18n: ectx: Menu (tools)
 #: src/kaddressbookui.rc:58 src/kaddressbookui_part.rc:58
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Tools"
-msgstr "Xizmatlar"
+msgstr "&Asboblar"
 
 #. i18n: ectx: Menu (settings)
 #: src/kaddressbookui.rc:62 src/kaddressbookui_part.rc:62
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Settings"
-msgstr "Shrift moslamalari"
+msgstr "&Moslamalar"
 
 #. i18n: ectx: Menu (help)
 #: src/kaddressbookui.rc:68 src/kaddressbookui_part.rc:66
 #, kde-format
 msgid "&Help"
-msgstr ""
+msgstr "&Yordam"
 
 #. i18n: ectx: Menu (file_export)
 #: src/kaddressbookui.rc:97 src/kaddressbookui_part.rc:95
 #, kde-format
 msgid "&Export"
-msgstr "&Eksport qilish"
+msgstr "&Eksport qiliş"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: src/kaddressbookui.rc:121 src/kaddressbookui_part.rc:119
-#, fuzzy, kde-format
+#, kde-format
 msgid "Main Toolbar"
-msgstr "Aloqa asboblar paneli"
+msgstr "Asosiy asboblar paneli"
 
 #: src/mainwidget.cpp:364
-#, fuzzy, kde-format
+#, kde-format
 msgid "Import"
-msgstr "&Import qilish"
+msgstr "Import qiliş"
 
 #: src/mainwidget.cpp:371
-#, fuzzy, kde-format
-#| msgid "&Export"
+#, kde-format
 msgid "Export"
-msgstr "&Eksport qilish"
+msgstr "Eksport qiliş"
 
 #: src/mainwidget.cpp:424
-#, fuzzy, kde-format
-#| msgid "Search:"
+#, kde-format
 msgctxt "@label Search contacts in list"
 msgid "Search… <%1>"
-msgstr "Qidirish:"
+msgstr "Qidiriş… <%1>"
 
 #: src/mainwidget.cpp:656
-#, fuzzy, kde-format
-#| msgid "Set the categories for all selected contacts."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Print the complete address book or a selected number of contacts."
-msgstr "Tanlangan aloqalar uchun turkumni koʻrsatish."
+msgstr "Töliq manzil kitobini yoki tanlangan kontaktlarni çop etiş."
 
 #: src/mainwidget.cpp:661
-#, fuzzy, kde-format
-#| msgid "Recursive search"
+#, kde-format
 msgid "Quick search"
-msgstr "Rekursiv qidirish"
+msgstr "Tezkor qidiriş"
 
 #: src/mainwidget.cpp:666
-#, fuzzy, kde-format
-#| msgid "Category"
+#, kde-format
 msgid "Category filter"
-msgstr "Turkum"
+msgstr "Toifa filtri"
 
 #: src/mainwidget.cpp:671
-#, fuzzy, kde-format
+#, kde-format
 msgid "Select All"
-msgstr "Hammasini tanlashni bekor qilish"
+msgstr "Yangi jild"
 
 #: src/mainwidget.cpp:673
-#, fuzzy, kde-format
+#, kde-format
 msgid "Select all contacts in the current address book view."
-msgstr "Manzillar daftariga bitta aloqa import qilinsinmi?"
+msgstr "Joriy manzil kitobi körinişidagi barça kontaktlarni tanlaş."
 
 #: src/mainwidget.cpp:677
 #, kde-format
 msgid "Show QR Codes"
-msgstr ""
+msgstr "QR kodlarni körsatiş"
 
 #: src/mainwidget.cpp:678
 #, kde-format
 msgid "Show QR Codes in the contact."
-msgstr ""
+msgstr "Kontaktda QR kodlarni körsatiş."
 
 #: src/mainwidget.cpp:683
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Simple (one column)"
-msgstr ""
+msgstr "Oddiy (bitta ustun)"
 
 #: src/mainwidget.cpp:687
-#, fuzzy, kde-format
-#| msgid "Please select type of the new address book:"
+#, kde-format
 msgid "Show a simple mode of the address book view."
-msgstr "Manzillar daftarining turini tanlang:"
+msgstr "Manzil kitobi körinişining oddiy rejimini körsatiş."
 
 #: src/mainwidget.cpp:690
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Two Columns"
-msgstr ""
+msgstr "Ikkita ustun"
 
 #: src/mainwidget.cpp:696
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Three Columns"
-msgstr ""
+msgstr "Uçta ustun"
 
 #: src/mainwidget.cpp:709
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
-msgstr ""
+msgstr "Fokusni tezkor qidirişga ötkaziş"
 
 #: src/mainwidget.cpp:726
 #, kde-format
 msgid "What's new"
-msgstr ""
+msgstr "Yangiliklar"
 
 #: src/mainwidget.cpp:774 src/printing/printingwizard.cpp:46
-#, fuzzy, kde-format
-#| msgid "Edit Contact"
+#, kde-format
 msgctxt "@title:window"
 msgid "Print Contacts"
-msgstr "Aloqani tahrirlash"
+msgstr "Kontaktlarni çop etiş"
 
 #: src/mainwindow.cpp:141
 #, kde-format
@@ -900,6 +861,8 @@ msgid ""
 "You will be presented with a dialog where you can configure the application-"
 "wide shortcuts."
 msgstr ""
+"Ilova böyiça tezkor tugmalarni sozlaşingiz mumkin bölgan muloqot oynasi "
+"oçiladi."
 
 #: src/mainwindow.cpp:242
 #, kde-format
@@ -907,37 +870,35 @@ msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr ""
+"<qt>Bu menyu panelini butunlay yaşiradi. Uni %1 ni teriş orqali yana "
+"körsatişingiz mumkin.</qt>"
 
 #: src/mainwindow.cpp:245
-#, fuzzy, kde-format
-#| msgid "Hide Jump Bar"
+#, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
-msgstr "Tez oʻtish panelini bekitish"
+msgstr "Menyu panelini yaşiriş"
 
 #: src/manageshowcollectionproperties.cpp:86
-#, fuzzy, kde-format
-#| msgid "Edit Address Book Filter"
+#, kde-format
 msgctxt "@title:window"
 msgid "Properties of Address Book Folder %1"
-msgstr "Manzillar daftari filtrini tahrirlash"
+msgstr "%1 manzil kitobi jildining xossalari"
 
 #: src/modelcolumnmanager.cpp:69
 #, kde-format
 msgid "Full Name"
-msgstr "Toʻliq ismi"
+msgstr "Töliq ismi"
 
 #: src/modelcolumnmanager.cpp:74
-#, fuzzy, kde-format
-#| msgid "Family names:"
+#, kde-format
 msgid "Family Name"
-msgstr "Otasini ismi:"
+msgstr "Familiya"
 
 #: src/modelcolumnmanager.cpp:78
-#, fuzzy, kde-format
-#| msgid "Given name:"
+#, kde-format
 msgid "Given Name"
-msgstr "Ismi:"
+msgstr "Ism"
 
 #: src/modelcolumnmanager.cpp:86 src/printing/detailed/detailledstyle.cpp:133
 #, kde-format
@@ -945,43 +906,38 @@ msgid "Home Address"
 msgstr "Uy manzilgoh"
 
 #: src/modelcolumnmanager.cpp:90
-#, fuzzy, kde-format
-#| msgid "Business fields"
+#, kde-format
 msgid "Business Address"
-msgstr "Ish maydonlari"
+msgstr "Iş manzili"
 
 #: src/modelcolumnmanager.cpp:94
-#, fuzzy, kde-format
+#, kde-format
 msgid "Phone Numbers"
-msgstr "Telefon raqamni tahrirlash"
+msgstr "Telefon raqamlari"
 
 #: src/modelcolumnmanager.cpp:98
-#, fuzzy, kde-format
-#| msgid "Preferred address"
+#, kde-format
 msgid "Preferred EMail"
-msgstr "Eng afzal manzilgoh"
+msgstr "Afzal körilgan e-poçta"
 
 #: src/modelcolumnmanager.cpp:102
-#, fuzzy, kde-format
-#| msgid "Email"
+#, kde-format
 msgid "All EMails"
-msgstr "Elektron pochta"
+msgstr "Barça e-poçtalar"
 
 #: src/printing/compact/compactstyle.cpp:113
-#, fuzzy, kde-format
-#| msgid "Company"
+#, kde-format
 msgid "Compact Style"
-msgstr "Tashkilot"
+msgstr "Ixçam uslub"
 
 #: src/printing/compact/compactstyle.cpp:167
 #: src/printing/detailed/detailledstyle.cpp:266
 #: src/printing/grantlee/grantleeprintstyle.cpp:43
 #: src/printing/mike/mikesstyle.cpp:117
 #: src/printing/ringbinder/ringbinderstyle.cpp:170
-#, fuzzy, kde-format
-#| msgid "Setting up fonts and colors"
+#, kde-format
 msgid "Setting up document"
-msgstr "Shrift va ranglarni moslash"
+msgstr "Hujjat sozlanmoqda"
 
 #: src/printing/compact/compactstyle.cpp:174
 #: src/printing/detailed/detailledstyle.cpp:273
@@ -990,32 +946,30 @@ msgstr "Shrift va ranglarni moslash"
 #: src/printing/ringbinder/ringbinderstyle.cpp:203
 #, kde-format
 msgid "Printing"
-msgstr "Bosib chiqarish"
+msgstr "Bosib çiqariş"
 
 #: src/printing/compact/compactstyle.cpp:178
 #: src/printing/detailed/detailledstyle.cpp:277
 #: src/printing/grantlee/grantleeprintstyle.cpp:56
 #: src/printing/mike/mikesstyle.cpp:128
 #: src/printing/ringbinder/ringbinderstyle.cpp:207
-#, fuzzy, kde-format
-#| msgid "Done"
+#, kde-format
 msgctxt "Finished printing"
 msgid "Done"
 msgstr "Tayyor"
 
 #: src/printing/compact/compactstyle.cpp:201
-#, fuzzy, kde-format
-#| msgid "Choose Printing Style"
+#, kde-format
 msgid "Compact Printing Style"
-msgstr "Bosib chiqarish uslubini tanlash"
+msgstr "Ixçam çop etiş uslubi"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, CompactStyleForm_Base)
 #. i18n: ectx: property (windowTitle), widget (QWidget, RingBinderStyleAppearanceForm_Base)
 #: src/printing/compact/compactstyle.ui:14
 #: src/printing/ringbinder/rbs_appearance.ui:14
-#, fuzzy, kde-format
+#, kde-format
 msgid "Appearance"
-msgstr "Fransiya"
+msgstr "Taşqi köriniş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbFields)
 #: src/printing/compact/compactstyle.ui:35
@@ -1029,14 +983,13 @@ msgstr "Maydonlar"
 #: src/printing/compact/compactstyle.ui:46
 #, kde-format
 msgid "Print the home address, with home phone number and mobile phone number"
-msgstr ""
+msgstr "Uy manzilini uy telefoni va mobil telefon raqami bilan çop etiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbWithHomeAddress)
 #: src/printing/compact/compactstyle.ui:49
-#, fuzzy, kde-format
-#| msgid "Home Address"
+#, kde-format
 msgid "with home address"
-msgstr "Uy manzilgoh"
+msgstr "uy manzili bilan"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbWithBusinessAddress)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbWithBusinessAddress)
@@ -1044,29 +997,27 @@ msgstr "Uy manzilgoh"
 #: src/printing/compact/compactstyle.ui:59
 #, kde-format
 msgid "print the business address, with business phone number"
-msgstr ""
+msgstr "iş manzilini iş telefoni raqami bilan çop etiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbWithBusinessAddress)
 #: src/printing/compact/compactstyle.ui:62
-#, fuzzy, kde-format
-#| msgid "Business fields"
+#, kde-format
 msgid "with business address"
-msgstr "Ish maydonlari"
+msgstr "iş manzili bilan"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbWithBirthday)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbWithBirthday)
 #: src/printing/compact/compactstyle.ui:69
 #: src/printing/compact/compactstyle.ui:72
-#, fuzzy, kde-format
-#| msgid "Edit Contact"
+#, kde-format
 msgid "Print the birthday"
-msgstr "Aloqani tahrirlash"
+msgstr "Tuğilgan kunni çop etiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbWithBirthday)
 #: src/printing/compact/compactstyle.ui:75
-#, fuzzy, kde-format
+#, kde-format
 msgid "with birthday"
-msgstr "Tugʻilgan kuni:"
+msgstr "tuğilgan kun bilan"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbWithEMail)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbWithEMail)
@@ -1074,14 +1025,13 @@ msgstr "Tugʻilgan kuni:"
 #: src/printing/compact/compactstyle.ui:85
 #, kde-format
 msgid "Print the preferred and the secondary e-mail fields"
-msgstr ""
+msgstr "Afzal körilgan va ikkinçi e-poçta maydonlarini çop etiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbWithEMail)
 #: src/printing/compact/compactstyle.ui:88
-#, fuzzy, kde-format
-#| msgid "Edit Email"
+#, kde-format
 msgid "with e-mail"
-msgstr "Elektron pochtani tahrirlash"
+msgstr "e-poçta bilan"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lbCbFirst)
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbCbFirst)
@@ -1089,13 +1039,13 @@ msgstr "Elektron pochtani tahrirlash"
 #: src/printing/compact/compactstyle.ui:115
 #, kde-format
 msgid "the first color, if alternating color is checked"
-msgstr ""
+msgstr "agar ranglarni almaştiriş belgilangan bölsa, birinçi rang"
 
 #. i18n: ectx: property (text), widget (QLabel, lbCbFirst)
 #: src/printing/compact/compactstyle.ui:118
 #, kde-format
 msgid "first color"
-msgstr ""
+msgstr "birinçi rang"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lbCbSecond)
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbCbSecond)
@@ -1103,14 +1053,13 @@ msgstr ""
 #: src/printing/compact/compactstyle.ui:128
 #, kde-format
 msgid "the second color, if alternating color is checked"
-msgstr ""
+msgstr "agar ranglarni almaştiriş belgilangan bölsa, ikkinçi rang"
 
 #. i18n: ectx: property (text), widget (QLabel, lbCbSecond)
 #: src/printing/compact/compactstyle.ui:131
-#, fuzzy, kde-format
-#| msgid "Background Color"
+#, kde-format
 msgid "second color"
-msgstr "Orqa fon rangi"
+msgstr "ikkinçi rang"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbAlternating)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbAlternating)
@@ -1118,29 +1067,28 @@ msgstr "Orqa fon rangi"
 #: src/printing/compact/compactstyle.ui:141
 #, kde-format
 msgid "Change the background color of every row"
-msgstr ""
+msgstr "Har bir qatorning fon rangini özgartiriş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbAlternating)
 #: src/printing/compact/compactstyle.ui:144
 #, kde-format
 msgid "Alternating the background color"
-msgstr ""
+msgstr "Fon rangini almaştiriş"
 
 #: src/printing/detailed/detailledstyle.cpp:75
-#, fuzzy, kde-format
-#| msgid "Organization"
+#, kde-format
 msgid "Organization:"
-msgstr "Tashkilot"
+msgstr "Taşkilot:"
 
 #: src/printing/detailed/detailledstyle.cpp:84
 #, kde-format
 msgid "Email address:"
-msgstr "Elektron pochta:"
+msgstr "Elektron poçta:"
 
 #: src/printing/detailed/detailledstyle.cpp:84
 #, kde-format
 msgid "Email addresses:"
-msgstr "Elektron pochtalar:"
+msgstr "Elektron poçtalar:"
 
 #: src/printing/detailed/detailledstyle.cpp:96
 #, kde-format
@@ -1175,12 +1123,12 @@ msgstr "Manzilgoh"
 #: src/printing/detailed/detailledstyle.cpp:130
 #, kde-format
 msgid "Parcel Address"
-msgstr ""
+msgstr "Posilka manzili"
 
 #: src/printing/detailed/detailledstyle.cpp:136
 #, kde-format
 msgid "Work Address"
-msgstr "Ish manzilgoh"
+msgstr "Iş manzilgoh"
 
 #: src/printing/detailed/detailledstyle.cpp:140
 #, kde-format
@@ -1188,23 +1136,21 @@ msgid "Preferred Address"
 msgstr "Eng afzal manzilgoh"
 
 #: src/printing/detailed/detailledstyle.cpp:152
-#, fuzzy, kde-format
-#| msgid "Note:"
+#, kde-format
 msgid "Notes:"
-msgstr "Izoh:"
+msgstr "Eslatmalar:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelHeader)
 #: src/printing/detailed/detailledstyle.cpp:236
 #: src/printing/detailed/ds_appearance.ui:58
 #, kde-format
 msgid "Detailed Print Style - Appearance"
-msgstr ""
+msgstr "Batafsil çop etiş uslubi - Köriniş"
 
 #: src/printing/detailed/detailledstyle.cpp:249
-#, fuzzy, kde-format
-#| msgid "Setting up fonts and colors"
+#, kde-format
 msgid "Setting up colors"
-msgstr "Shrift va ranglarni moslash"
+msgstr "Ranglar sozlanmoqda"
 
 #: src/printing/detailed/detailledstyle.cpp:292
 #, kde-format
@@ -1215,19 +1161,19 @@ msgstr "Batafsil usul"
 #: src/printing/detailed/ds_appearance.ui:14
 #, kde-format
 msgid "Appearance Page"
-msgstr ""
+msgstr "Köriniş sahifasi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbHeadline)
 #: src/printing/detailed/ds_appearance.ui:77
 #, kde-format
 msgid "Contact Headers"
-msgstr ""
+msgstr "Kontakt sarlavhalari"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, kcbHeaderBGColor)
 #: src/printing/detailed/ds_appearance.ui:119
 #, kde-format
 msgid "Select the headline text background color"
-msgstr ""
+msgstr "Sarlavha matni fon rangini tanlang"
 
 #. i18n: ectx: property (whatsThis), widget (KColorButton, kcbHeaderBGColor)
 #: src/printing/detailed/ds_appearance.ui:122
@@ -1236,25 +1182,26 @@ msgid ""
 "Click this button to start a color chooser that will allow you set to the "
 "color for the headline background color."
 msgstr ""
+"Sarlavha fon rangini belgilaş imkonini beruvçi rang tanlagiçni işga tuşiriş "
+"uçun uşbu tugmani bosing."
 
 #. i18n: ectx: property (text), widget (QLabel, tlBackgroundColor)
 #: src/printing/detailed/ds_appearance.ui:139
 #, kde-format
 msgid "Headline background color:"
-msgstr ""
+msgstr "Sarlavha fon rangi:"
 
 #. i18n: ectx: property (text), widget (QLabel, tlHeaderColor)
 #: src/printing/detailed/ds_appearance.ui:149
 #, kde-format
 msgid "Headline text color:"
-msgstr ""
+msgstr "Sarlavha matni rangi:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, kcbHeaderTextColor)
 #: src/printing/detailed/ds_appearance.ui:162
-#, fuzzy, kde-format
-#| msgid "%1 address book"
+#, kde-format
 msgid "Select the headline text color"
-msgstr "%1 manzillar daftari"
+msgstr "Sarlavha matni rangini tanlang"
 
 #. i18n: ectx: property (whatsThis), widget (KColorButton, kcbHeaderTextColor)
 #: src/printing/detailed/ds_appearance.ui:165
@@ -1263,44 +1210,45 @@ msgid ""
 "Click this button to start a color chooser that will allow you set to the "
 "color for the headline text."
 msgstr ""
+"Sarlavha matni rangini belgilaş imkonini beruvçi rang tanlagiçni işga "
+"tuşiriş uçun uşbu tugmani bosing."
 
 #: src/printing/mike/mikesstyle.cpp:143
 #, kde-format
 msgid "Mike's Printing Style"
-msgstr ""
+msgstr "Mike ning çop etiş uslubi"
 
 #: src/printing/printingwizard.cpp:49
 #, kde-format
 msgid "Which contacts do you want to print?"
-msgstr "Qaysi aloqalarni bosib chiqarishni istaysiz?"
+msgstr "Qaysi aloqalarni bosib çiqarişni istaysiz?"
 
 #: src/printing/printingwizard.cpp:51
 #, kde-format
 msgid "Choose Contacts to Print"
-msgstr "Bosib chiqarish uchun aloqalarni tanlash"
+msgstr "Bosib çiqariş uçun aloqalarni tanlaş"
 
 #: src/printing/printingwizard.cpp:57
 #, kde-format
 msgid "Choose Printing Style"
-msgstr "Bosib chiqarish uslubini tanlash"
+msgstr "Bosib çiqariş uslubini tanlaş"
 
 #: src/printing/printingwizard.cpp:204
 #, kde-format
 msgid "Print Progress"
-msgstr "Bosib chiqarish jarayoni"
+msgstr "Bosib çiqariş jarayoni"
 
 #: src/printing/printprogress.cpp:25
-#, fuzzy, kde-format
-#| msgid "Printing: Progress"
+#, kde-format
 msgctxt "@title:window"
 msgid "Printing: Progress"
-msgstr "Bosib chiqarilmoqda"
+msgstr "Çop etiş: Jarayon"
 
 #: src/printing/printprogress.cpp:32
 #, kde-format
 msgctxt "Percent value; %p is the value, % is the percent sign"
 msgid "%p%"
-msgstr ""
+msgstr "%p%"
 
 #: src/printing/printprogress.cpp:44
 #, kde-format
@@ -1311,151 +1259,148 @@ msgstr "Jarayon"
 #: src/printing/ringbinder/rbs_appearance.ui:35
 #, kde-format
 msgid "Print Contact's Information"
-msgstr ""
+msgstr "Kontakt maʼlumotlarini çop etiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbPhoneNumbers)
 #: src/printing/ringbinder/rbs_appearance.ui:41
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print contact phone numbers"
-msgstr "Telefon raqamni tahrirlash"
+msgstr "Kontakt telefon raqamlarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbPhoneNumbers)
 #: src/printing/ringbinder/rbs_appearance.ui:44
 #, kde-format
 msgid "Check this box if you want contact phone numbers to be printed."
 msgstr ""
+"Kontakt telefon raqamlari çop etilişini istasangiz, uşbu katakçani belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbPhoneNumbers)
 #: src/printing/ringbinder/rbs_appearance.ui:47
-#, fuzzy, kde-format
+#, kde-format
 msgid "Phone numbers"
-msgstr "Telefon raqamni tahrirlash"
+msgstr "Telefon raqamlari"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbEmails)
 #: src/printing/ringbinder/rbs_appearance.ui:57
-#, fuzzy, kde-format
-#| msgid "Postal Address"
+#, kde-format
 msgid "Print contact email addresses"
-msgstr "Manzilgoh"
+msgstr "Kontakt e-poçta manzillarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbEmails)
 #: src/printing/ringbinder/rbs_appearance.ui:60
 #, kde-format
 msgid "Check this box if you want contact email addresses to be printed."
 msgstr ""
+"Kontakt e-poçta manzillari çop etilişini istasangiz, uşbu katakçani "
+"belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbEmails)
 #: src/printing/ringbinder/rbs_appearance.ui:63
-#, fuzzy, kde-format
+#, kde-format
 msgid "Email addresses"
-msgstr "Elektron pochtalar:"
+msgstr "E-poçta manzillari"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbStreetAddresses)
 #: src/printing/ringbinder/rbs_appearance.ui:73
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print contact street addresses"
-msgstr "Manzillarni bosib chiqarish"
+msgstr "Kontakt köça manzillarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbStreetAddresses)
 #: src/printing/ringbinder/rbs_appearance.ui:76
 #, kde-format
 msgid "Check this box if you want contact street addresses to be printed."
 msgstr ""
+"Kontakt köça manzillari çop etilişini istasangiz, uşbu katakçani belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbStreetAddresses)
 #: src/printing/ringbinder/rbs_appearance.ui:79
-#, fuzzy, kde-format
-#| msgid "Postal Address"
+#, kde-format
 msgid "Postal addresses"
-msgstr "Manzilgoh"
+msgstr "Poçta manzillari"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbOrganization)
 #: src/printing/ringbinder/rbs_appearance.ui:89
-#, fuzzy, kde-format
-#| msgid "Edit Contact"
+#, kde-format
 msgid "Print contact organizations"
-msgstr "Aloqani tahrirlash"
+msgstr "Kontakt taşkilotlarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbOrganization)
 #: src/printing/ringbinder/rbs_appearance.ui:92
 #, kde-format
 msgid "Check this box if you want contact organizations to be printed."
 msgstr ""
+"Kontakt taşkilotlari çop etilişini istasangiz, uşbu katakçani belgilang."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbBirthday)
 #: src/printing/ringbinder/rbs_appearance.ui:102
-#, fuzzy, kde-format
-#| msgid "Edit Contact"
+#, kde-format
 msgid "Print contact birthdays"
-msgstr "Aloqani tahrirlash"
+msgstr "Kontakt tuğilgan kunlarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbBirthday)
 #: src/printing/ringbinder/rbs_appearance.ui:105
 #, kde-format
 msgid "Check this box if you want contact birthdays to be printed."
 msgstr ""
+"Kontakt tuğilgan kunlari çop etilişini istasangiz, uşbu katakçani belgilang."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbNote)
 #: src/printing/ringbinder/rbs_appearance.ui:115
-#, fuzzy, kde-format
-#| msgid "Edit Contact"
+#, kde-format
 msgid "Print contact notes"
-msgstr "Aloqani tahrirlash"
+msgstr "Kontakt eslatmalarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbNote)
 #: src/printing/ringbinder/rbs_appearance.ui:118
 #, kde-format
 msgid "Check this box if you want contact notes to be printed."
 msgstr ""
+"Kontakt eslatmalari çop etilişini istasangiz, uşbu katakçani belgilang."
 
 #: src/printing/ringbinder/ringbinderstyle.cpp:81
-#, fuzzy, kde-format
-#| msgid "Note:"
+#, kde-format
 msgid "Note: "
-msgstr "Izoh:"
+msgstr "Eslatma: "
 
 #: src/printing/ringbinder/ringbinderstyle.cpp:138
 #, kde-format
 msgid "Ring Binder Printing Style - Appearance"
-msgstr ""
+msgstr "Halqali papka çop etiş uslubi - Köriniş"
 
 #: src/printing/ringbinder/ringbinderstyle.cpp:154
-#, fuzzy, kde-format
-#| msgid "Setting up fonts and colors"
+#, kde-format
 msgid "Setting up fields"
-msgstr "Shrift va ranglarni moslash"
+msgstr "Maydonlar sozlanmoqda"
 
 #: src/printing/ringbinder/ringbinderstyle.cpp:222
 #, kde-format
 msgid "Printout for Ring Binders"
-msgstr ""
+msgstr "Halqali papkalar uçun çop etiş"
 
 #: src/printing/stylepage.cpp:37
-#, fuzzy, kde-format
-#| msgid "Ascending"
+#, kde-format
 msgctxt "@item:inlistbox Ascending sort order"
 msgid "Ascending"
-msgstr "Koʻpayish"
+msgstr "Ösiş tartibida"
 
 #: src/printing/stylepage.cpp:38
-#, fuzzy, kde-format
-#| msgid "Descending"
+#, kde-format
 msgctxt "@item:inlistbox Descending sort order"
 msgid "Descending"
-msgstr "Kamayish"
+msgstr "Kamayiş tartibida"
 
 #: src/printing/stylepage.cpp:48
 #, kde-format
 msgctxt "@label"
 msgid "(No preview available.)"
-msgstr ""
+msgstr "(Oldindan köriş mavjud emas.)"
 
 #: src/printing/stylepage.cpp:110
-#, fuzzy, kde-format
-#| msgid "Choose Printing Style"
+#, kde-format
 msgctxt "@title:window"
 msgid "Choose Printing Style"
-msgstr "Bosib chiqarish uslubini tanlash"
+msgstr "Çop etiş uslubini tanlaş"
 
 #: src/printing/stylepage.cpp:115
 #, kde-format
@@ -1465,26 +1410,28 @@ msgid ""
 "KAddressBook has several printing styles, designed for different purposes.\n"
 "Choose the style that suits your needs below."
 msgstr ""
+"Çop etilgan hujjat qanday körinişda bölişi kerak?\n"
+"KAddressBook da turli maqsadlar uçun möljallangan bir neçta çop etiş "
+"uslublari mavjud.\n"
+"Quyidan ehtiyojlaringizga mos keladigan uslubni tanlang."
 
 #: src/printing/stylepage.cpp:122
-#, fuzzy, kde-format
-#| msgid "Sorting"
+#, kde-format
 msgctxt "@title:group"
 msgid "Sorting"
-msgstr "Saralash"
+msgstr "Saralaş"
 
 #: src/printing/stylepage.cpp:127
-#, fuzzy, kde-format
-#| msgid "Organization"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Criterion:"
-msgstr "Tashkilot"
+msgstr "Mezon:"
 
 #: src/printing/stylepage.cpp:131
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the primary sort field"
-msgstr ""
+msgstr "Asosiy saralaş maydonini tanlang"
 
 #: src/printing/stylepage.cpp:133
 #, kde-format
@@ -1494,10 +1441,12 @@ msgid ""
 "the print output.  Use the sorting order option to determine if the sort "
 "will be in ascending or descending order."
 msgstr ""
+"Uşbu röyxatdan çop etişda kontaktlaringiz saralanadigan maydonni tanlaşingiz "
+"mumkin. Saralaş ösiş yoki kamayiş tartibida bölişini aniqlaş uçun saralaş "
+"tartibi parametridan foydalaning."
 
 #: src/printing/stylepage.cpp:138
-#, fuzzy, kde-format
-#| msgid "Order:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Order:"
 msgstr "Tartib:"
@@ -1506,7 +1455,7 @@ msgstr "Tartib:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the sorting order"
-msgstr ""
+msgstr "Saralaş tartibini tanlang"
 
 #: src/printing/stylepage.cpp:144
 #, kde-format
@@ -1516,20 +1465,21 @@ msgid ""
 "Use the sorting criterion option to specify on which contact field the "
 "sorting will be performed."
 msgstr ""
+"Kontaktlaringizni ösiş yoki kamayiş tartibida saralaşni istasangiz tanlang. "
+"Saralaş qaysi kontakt maydoni böyiça bajarilişini körsatiş uçun saralaş "
+"mezoni parametridan foydalaning."
 
 #: src/printing/stylepage.cpp:151
-#, fuzzy, kde-format
-#| msgid "Print Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Print Style"
-msgstr "Bosib chiqarish uslubi"
+msgstr "Çop etiş uslubi"
 
 #: src/printing/stylepage.cpp:156
-#, fuzzy, kde-format
-#| msgid "New Distribution List"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the print style"
-msgstr "Yangi tarqatish roʻyxati"
+msgstr "Çop etiş uslubini tanlang"
 
 #: src/printing/stylepage.cpp:157
 #, kde-format
@@ -1537,13 +1487,14 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Choose your desired printing style. See the preview image to help you decide."
 msgstr ""
+"Istagan çop etiş uslubingizni tanlang. Qaror qabul qilişga yordam berişi "
+"uçun oldindan köriş rasmiga qarang."
 
 #: src/widgets/quicksearchwidget.cpp:31
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Search contacts in list"
-msgstr "&Tanlangan aloqalar"
+msgstr "Röyxatdagi kontaktlarni qidiriş"
 
 #: src/widgets/quicksearchwidget.cpp:33
 #, kde-format
@@ -1553,6 +1504,9 @@ msgid ""
 "that string will be displayed.  This is a quick way of searching for "
 "contacts of interest."
 msgstr ""
+"Uşbu katakçaga qidiriş satrini yozişni boşlang va uşbu satrga mos keladigan "
+"kontaktlar röyxati körsatiladi. Bu qiziqtirgan kontaktlarni tez qidiriş "
+"usulidir."
 
 #~ msgid "&Import"
 #~ msgstr "&Import qilish"
