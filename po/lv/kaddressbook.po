@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -675,7 +675,7 @@ msgstr "Importēt doto datni"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Open the 'New Contact' dialog"
-msgstr "Atvērt „Jauns kontakts“ lodziņu"
+msgstr "Atvērt „Jauns kontakts“ dialoglodziņu"
 
 #: src/kaddressbook_options.h:21
 #, kde-format
@@ -863,7 +863,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "You will be presented with a dialog where you can configure the application-"
 "wide shortcuts."
-msgstr "Atvērsies lodziņš, kurā varēsiet konfigurēt programmas saīsnes."
+msgstr "Atvērsies dialoglodziņš, kurā varēsiet konfigurēt lietotnes saīsnes."
 
 #: src/mainwindow.cpp:244
 #, kde-format
@@ -1508,12 +1508,10 @@ msgstr ""
 #~ msgstr "Servera puses abonements…"
 
 #, fuzzy
-#~| msgid "Laurent Montel"
 #~ msgid "(c), 2016-2021 Laurent Montel"
 #~ msgstr "Laurent Montel"
 
 #, fuzzy
-#~| msgid "Laurent Montel"
 #~ msgid "(c), 2020-2021 Laurent Montel"
 #~ msgstr "Laurent Montel"
 
@@ -1539,7 +1537,6 @@ msgstr ""
 #~ msgstr "Imoprtēt kontaktus no LDIF faila."
 
 #, fuzzy
-#~| msgid "Import from LDAP server..."
 #~ msgid "Import From LDAP server..."
 #~ msgstr "Importēt no LDAP servera..."
 
@@ -1553,12 +1550,10 @@ msgstr ""
 #~ msgstr "Imoprtēt kontaktus no GMX adrešu grāmatas faila."
 
 #, fuzzy
-#~| msgid "Export vCard 3.0..."
 #~ msgid "Export vCard 4.0..."
 #~ msgstr "Eksportēt vCard 3.0..."
 
 #, fuzzy
-#~| msgid "Export contacts to a vCard 3.0 file."
 #~ msgid "Export contacts to a vCard 4.0 file."
 #~ msgstr "Eksportēt kontaktus uz vCard 3.0 failu."
 
@@ -1611,7 +1606,6 @@ msgstr ""
 #~ msgstr "Importējamais fails:"
 
 #, fuzzy
-#~| msgid "Select vCard to Import"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Select a csv file to import"
 #~ msgstr "Izvēlieties importējamo vKarti"
@@ -1625,7 +1619,6 @@ msgstr ""
 #~ msgstr "Komats"
 
 #, fuzzy
-#~| msgid "Select the field you want to remove:"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Set the field separator to a comma"
 #~ msgstr "Izvēlieties lauku, ko noņemt:"
@@ -1635,7 +1628,6 @@ msgstr ""
 #~ msgstr "Semikols"
 
 #, fuzzy
-#~| msgid "Select the field you want to remove:"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Set the field separator to a semicolon"
 #~ msgstr "Izvēlieties lauku, ko noņemt:"
@@ -1657,7 +1649,6 @@ msgstr ""
 #~ msgstr "Pēdiņas:"
 
 #, fuzzy
-#~| msgid "Select the key type:"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Select the quote character"
 #~ msgstr "Izvēlieties atslēgas tipu:"
@@ -1692,13 +1683,6 @@ msgstr ""
 #~ "item><item>D: diena ar 2 cipariem</item></list></para>"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid ""
-#~| "<para><list><item>y: year with 2 digits</item><item>Y: year with 4 "
-#~| "digits</item><item>m: month with 1 or 2 digits</item><item>M: month with "
-#~| "2 digits</item><item>d: day with 1 or 2 digits</item><item>D: day with 2 "
-#~| "digits</item><item>H: hours with 2 digits</item><item>I: minutes with 2 "
-#~| "digits</item><item>S: seconds with 2 digits</item></list></para>"
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "<para>Specify a format to use for dates included in your csv data. Use "
@@ -1721,7 +1705,6 @@ msgstr ""
 #~ msgstr "Teksta kodējums:"
 
 #, fuzzy
-#~| msgid "Select the key type:"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Select the text codec"
 #~ msgstr "Izvēlieties atslēgas tipu:"
@@ -1731,8 +1714,6 @@ msgstr ""
 #~ msgstr "Izlaist pirmo faila rindu:"
 
 #, fuzzy
-#~| msgctxt "@option:check"
-#~| msgid "Skip first row of file"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Skip first row of csv file when importing"
 #~ msgstr "Izlaist pirmo faila rindu:"
@@ -1762,20 +1743,16 @@ msgstr ""
 #~ msgstr "Microsoft Unikods"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "You have to assign at least one column."
 #~ msgctxt "@info:status"
 #~ msgid "You must assign at least one column."
 #~ msgstr "Jums jāpiešķir vismaz viena kolona."
 
 #, fuzzy
-#~| msgid "There are no templates available yet."
 #~ msgctxt "@label"
 #~ msgid "There are no templates available yet."
 #~ msgstr "Vēl nav pieejama neviena sagatave."
 
 #, fuzzy
-#~| msgid "No templates available"
 #~ msgctxt "@title:window"
 #~ msgid "No templates available"
 #~ msgstr "Nav pieejamas sagataves"
@@ -1793,7 +1770,6 @@ msgstr ""
 #~ msgstr "Nevar atvērt ievada failu."
 
 #, fuzzy
-#~| msgid "Do you really want to delete template '%1'?"
 #~ msgctxt "@label"
 #~ msgid "Do you really want to delete template '%1'?"
 #~ msgstr "Vai tiešām vēlaties dzēst šo sagatavi '%1'?"
@@ -1816,9 +1792,6 @@ msgstr ""
 #~ msgstr "%1 nav GMX adrešu grāmatas fails."
 
 #, fuzzy
-#~| msgid ""
-#~| "You have selected a list of contacts, shall they be exported to several "
-#~| "files?"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "You have selected a list of contacts, shall they be exported to several "
@@ -1827,25 +1800,21 @@ msgstr ""
 #~ "Jūs izvēlējāties vairākus kontaktus, vai tos eksportēt vairākos failos?"
 
 #, fuzzy
-#~| msgid "Export to One File"
 #~ msgctxt "@action:button"
 #~ msgid "Export to One File"
 #~ msgstr "Eksportēt vienā failā"
 
 #, fuzzy
-#~| msgid "Export to Several Files"
 #~ msgctxt "@action:button"
 #~ msgid "Export to Several Files"
 #~ msgstr "Eksportēt vairākos failos"
 
 #, fuzzy
-#~| msgid "Select vCard to Import"
 #~ msgctxt "@title:window"
 #~ msgid "Select vCard to Import"
 #~ msgstr "Izvēlieties importējamo vKarti"
 
 #, fuzzy
-#~| msgid "vCard Import Failed"
 #~ msgctxt "@title:window"
 #~ msgid "vCard Import Failed"
 #~ msgstr "vKartes imports neizdevās"
@@ -1855,31 +1824,26 @@ msgstr ""
 #~ msgstr "<para>Neizdevās piekļūt vKartei:</para><para>%1</para>"
 
 #, fuzzy
-#~| msgid "No contacts were imported, due to errors with the vCards."
 #~ msgctxt "@info"
 #~ msgid "No contacts were imported, due to errors with the vCards."
 #~ msgstr "Netika importēti kontakti, jo vKartēs bija kļūdas."
 
 #, fuzzy
-#~| msgid "The vCard does not contain any contacts."
 #~ msgctxt "@info"
 #~ msgid "The vCard does not contain any contacts."
 #~ msgstr "Šī vKarte nesatur nevienu kontaktu."
 
 #, fuzzy
-#~| msgid "Import vCard"
 #~ msgctxt "@title:window"
 #~ msgid "Import vCard"
 #~ msgstr "Importēt vKarti"
 
 #, fuzzy
-#~| msgid "Do you want to import this contact into your address book?"
 #~ msgctxt "@info"
 #~ msgid "Do you want to import this contact into your address book?"
 #~ msgstr "Vai vēlaties importēt šo kontaktu jūsu adrešu grāmatā?"
 
 #, fuzzy
-#~| msgid "Import All..."
 #~ msgctxt "@action:button"
 #~ msgid "Import All..."
 #~ msgstr "Importēt visu..."
@@ -1891,146 +1855,111 @@ msgstr ""
 #~ msgstr "Jūs neesat izvēlējies nevienu kontaktu eksportēšanai."
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Contacts"
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgid "Ungroup Letter"
 #~ msgid "Ungrouped"
 #~ msgstr "Atgrupēt burtu"
 
 #, fuzzy
-#~| msgid "Cut Group"
-#~| msgid_plural "Cut %1 Groups"
 #~ msgid "Group"
 #~ msgstr "Izgriezt %1 grupu"
 
 #, fuzzy
-#~| msgid "Email address:"
 #~ msgid "Email address"
 #~ msgstr "E-pasta adrese:"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Save Template..."
 #~ msgid "Save Image"
 #~ msgstr "Saglabāt sagatavi..."
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Save Template..."
 #~ msgid "Save Image URL"
 #~ msgstr "Saglabāt sagatavi..."
 
 #, fuzzy
-#~| msgctxt "Instant messaging"
-#~| msgid "Protocol"
 #~ msgid "Use HTTPS Protocol"
 #~ msgstr "Protokols"
 
 #, fuzzy
-#~| msgctxt "@action:button Start searching"
-#~| msgid "&Search"
 #~ msgid "Search"
 #~ msgstr "&Meklēt"
 
 #, fuzzy
-#~| msgid "Send a mail to all selected contacts."
 #~ msgid "No email found for this contact."
 #~ msgstr "Nosūtīt e-pastu visiem izvēlētajiem konktaktiem."
 
 #, fuzzy
-#~| msgid "Send &Contact..."
 #~ msgid "Send an email..."
 #~ msgstr "Sūtīt &kontaktu..."
 
 #, fuzzy
-#~| msgid "You have not selected any contacts to export."
 #~ msgid "You have not selected any contacts."
 #~ msgstr "Jūs neesat izvēlējies nevienu kontaktu eksportēšanai."
 
 #, fuzzy
-#~| msgid "Send a mail to all selected contacts."
 #~ msgid "No emails found in selected contacts."
 #~ msgstr "Nosūtīt e-pastu visiem izvēlētajiem konktaktiem."
 
 #, fuzzy
-#~| msgid "Import vCard..."
 #~ msgid "Send vCards..."
 #~ msgstr "Importēt vCard..."
 
 #, fuzzy
-#~| msgid "&Merge Contacts"
 #~ msgid "Merge Contacts..."
 #~ msgstr "A&pvienot kontaktus"
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgid "Search Duplicate Contacts..."
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgid "Select Contacts to merge"
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgid "Select contacts that you really want to merge:"
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgid "Print the complete address book or a selected number of contacts."
 #~ msgid "Select the addressbook in which to store merged contacts:"
 #~ msgstr "Izdrukāt visu adrešu gramatu vai izvēlētos kontaktus."
 
 #, fuzzy
-#~| msgid "Merge"
 #~ msgid "merge"
 #~ msgstr "Apvienot"
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgid "Duplicate contact %1"
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgid "Select Address Book"
 #~ msgid "Select AddressBook:"
 #~ msgstr "Izvēlēties adrešu grāmatu"
 
 #, fuzzy
-#~| msgid "Merge"
 #~ msgid "Merge"
 #~ msgstr "Apvienot"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "You have to assign at least one column."
 #~ msgid "You must select at least two elements."
 #~ msgstr "Jums jāpiešķir vismaz viena kolona."
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgid "No duplicated contact found."
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgctxt "@item Contact category"
-#~| msgid "Customer"
 #~ msgid "Customize"
 #~ msgstr "Klients"
 
 #, fuzzy
-#~| msgid "Print Contact's Information"
 #~ msgid "Missing Selected Information"
 #~ msgstr "Drukāt kontakta informāciju"
 
 #, fuzzy
-#~| msgctxt "@item Undefined import field type"
-#~| msgid "Undefined"
 #~ msgid "(Undefined)"
 #~ msgstr "Nedefinēts"
 
@@ -2043,34 +1972,27 @@ msgstr ""
 #~ "filename>:</para><para>%2</para>"
 
 #, fuzzy
-#~| msgid "&Merge Contacts"
 #~ msgid "Merged Contact"
 #~ msgstr "A&pvienot kontaktus"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Importing contacts"
 #~ msgid "Error while merging contacts."
 #~ msgstr "Importē kontaktus"
 
 #, fuzzy
-#~| msgid "&Merge Contacts"
 #~ msgid "Merge contact"
 #~ msgstr "A&pvienot kontaktus"
 
 #, fuzzy
-#~| msgid "Select vCard Fields"
 #~ msgctxt "@title:window"
 #~ msgid "Select vCard Fields"
 #~ msgstr "Izvēlieties vKartes laukus"
 
 #, fuzzy
-#~| msgid "Select Contacts"
 #~ msgid "Potential Duplicate Contacts"
 #~ msgstr "Izvēlētos kontaktus"
 
 #, fuzzy
-#~| msgid "Import Selected"
 #~ msgid "You selected %1"
 #~ msgstr "Importēt izvēlētos"
 
@@ -2078,7 +2000,6 @@ msgstr ""
 #~ msgstr "Integrācija ar Kontact"
 
 #, fuzzy
-#~| msgid "Choose Printing Style"
 #~ msgid "Grantlee Printing Style"
 #~ msgstr "Izvēlieties krukāšanas stilu"
 
@@ -2089,13 +2010,10 @@ msgstr ""
 #~ msgstr "Menedžera vārds"
 
 #, fuzzy
-#~| msgid "Assistant's name:"
 #~ msgid "Assistant's Name"
 #~ msgstr "Palīga vārds:"
 
 #, fuzzy
-#~| msgctxt "Wife/Husband/..."
-#~| msgid "Partner's Name"
 #~ msgid "Partner's Name"
 #~ msgstr "Partnera vārds"
 
@@ -2103,7 +2021,6 @@ msgstr ""
 #~ msgstr "IM adrese"
 
 #, fuzzy
-#~| msgid "Types"
 #~ msgctxt "Boolean value"
 #~ msgid "yes"
 #~ msgstr "Tipi"
@@ -2112,7 +2029,6 @@ msgstr ""
 #~ msgstr "Vai vēlaties pārrakstīt failu \"%1\""
 
 #, fuzzy
-#~| msgid "Do you want to overwrite file \"%1\""
 #~ msgctxt "@info"
 #~ msgid "Do you want to overwrite file \"%1\""
 #~ msgstr "Vai vēlaties pārrakstīt failu \"%1\""
@@ -2174,14 +2090,10 @@ msgstr ""
 #~ msgstr "Dzēst izvēlētās adrešu grāmatas mapes no adrešu grāmatas."
 
 #, fuzzy
-#~| msgid "Cut Address Book Folder"
-#~| msgid_plural "Cut %1 Address Book Folders"
 #~ msgid "Update Address Book Folder"
 #~ msgstr "Izgriezt %1 adrešu grāmatas mapi"
 
 #, fuzzy
-#~| msgid ""
-#~| "Open a dialog to edit the properties of the selected address book folder."
 #~ msgid "Update the content of the address book folder"
 #~ msgstr ""
 #~ "Atver logu, kurā var redigēt izvēlētās adrešu grāmatas mapes īpašības."
@@ -2460,32 +2372,26 @@ msgstr ""
 #~ msgstr "(c) 1997-2009, KDE PIM komanda"
 
 #, fuzzy
-#~| msgid "Address Books"
 #~ msgctxt "@title:column, address books overview"
 #~ msgid "Address Books"
 #~ msgstr "Adrešu grāmatas"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox Name of the contact"
-#~| msgid "Name"
 #~ msgctxt "@title:column, name of a person"
 #~ msgid "Name"
 #~ msgstr "Vārds"
 
 #, fuzzy
-#~| msgid "Phone numbers"
 #~ msgctxt "@title:column, phone numbers of a person"
 #~ msgid "Phone Numbers"
 #~ msgstr "Telefona numuri"
 
 #, fuzzy
-#~| msgid "Preferred Address"
 #~ msgctxt "@title:column, the preferred email addresses of a person"
 #~ msgid "Preferred EMail"
 #~ msgstr "Vēlamā adrese"
 
 #, fuzzy
-#~| msgid "All Fields"
 #~ msgctxt "@title:column, all email addresses of a person"
 #~ msgid "All EMails"
 #~ msgstr "Visi lauki"
@@ -4836,6 +4742,5 @@ msgstr ""
 #~ msgstr "INet"
 
 #, fuzzy
-#~| msgid "General"
 #~ msgid "&General"
 #~ msgstr "Pamata"
