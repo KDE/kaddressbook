@@ -209,6 +209,16 @@ install(
 ########### next target ###############
 
 add_executable(kaddressbook)
+if(APPLE)
+    set_target_properties(
+        kaddressbook
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "KAddressBook"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.kaddressbook"
+    )
+endif()
 
 # precompiled headers support
 if(ENABLE_PCH)
