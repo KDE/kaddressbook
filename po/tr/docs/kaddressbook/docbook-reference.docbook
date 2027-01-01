@@ -1,0 +1,1407 @@
+<appendix id="docbook-reference">
+
+<appendixinfo>
+
+<authorgroup>
+
+  <author
+><firstname
+>David</firstname
+> <othername
+>C.</othername
+> <surname
+>Bryant</surname
+> <affiliation
+><address
+><email
+>davidbryant@gvtc.com</email
+></address
+></affiliation>
+  </author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+
+</authorgroup>
+
+<copyright>
+  <year
+>2019</year>
+  <holder
+>David C. Bryant</holder>
+</copyright>
+
+<legalnotice
+>&CCBYSA4Notice;</legalnotice>
+
+<date
+>2019‒08‒26</date>
+<releaseinfo
+>5.10.3 (Uygulamalar 18.12.3)</releaseinfo>
+
+<abstract>
+  <para
+>&kaddressbook;, pek çok yerleşik özelliği olan çok karmaşık bir programdır. &kaddressbook; uygulamasının daha gelişmiş özelliklerinin bazıları, öncelikle ana belgenin pek büyüyüp kullanışsız duruma gelmesini önlemek için bu ekte belgelendirilmiştir. </para>
+</abstract>
+
+<!--TODO Note to self: add more keywords later. -->
+<keywordset>
+  <keyword
+>KDE</keyword>
+  <keyword
+>KAddressbook</keyword>
+  <keyword
+>kdepim</keyword>
+  <keyword
+>E-posta</keyword>
+</keywordset>
+
+</appendixinfo>
+
+<title
+>&kaddressbook; Gelişmiş Özellikler Başvuru Bölümü</title>
+
+<sect1 id="placeholder">
+<title
+></title>
+<para
+></para>
+</sect1
+>          <!-- Force a page break after Table of Contents.  dcb -->
+
+<sect1 id="file-new-group">
+<title
+>Yeni Grup İletişim Kutusu</title>
+
+  <para
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="user-group-new.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Yeni Grup</guibutton
+> işlevini çağırdığınızda aşağıda gösterildiği gibi bir iletişim kutusu açılır.</para>
+
+  <para>
+  <screenshot id="screenshot-new-group">
+      <screeninfo
+>&kaddressbook; <quote
+>Yeni Grup</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook101.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Yeni Grup</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni&nbsp; &nbsp;&gt;</guisubmenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="user-group-new.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Yeni Grup</guimenuitem
+></menuchoice
+> işlevi seçildikten sonra &kaddressbook; <quote
+>Yeni Grup</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yeni grubun ekleneceği adres defterini seçmek için <quote
+>Şuraya Ekle:</quote
+> açılır kutusunu kullanın. Yeni gruba bir ad vermek için <quote
+>Ad</quote
+> alanını kullanın. Mavi <quote
+>&plus;</quote
+> alanına e-posta adreslerini veya e-posta adreslerinin bölümlerini girin. Olası eşleşmelerin bir listesi görünür. Açılan listeden bir öge seçin; listeye yeni bir ad eklenir. Liste tamamlanana kadar tek tek kişi eklemeyi sürdürün, ardından bu grubu adres defterinize eklemek için <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine tıklayın. Listeden bir ad silmek isterseniz o adın sağındaki <inlinemediaobject
+><imageobject
+><imagedata fileref="list-remove.png" format="PNG"/></imageobject
+> </inlinemediaobject
+> simgesine tıklayın. Grupta sonradan değişiklik yapmanız gerekirse grubu seçip <quote
+>Düzen</quote
+> menüsünü veya araç çubuğundaki <quote
+>Kişiyi Düzenle</quote
+> düğmesini kullanarak istediğiniz değişiklikleri yapmanızı sağlayan büyük ölçüde benzer bir iletişim kutusu açabilirsiniz.</para>
+
+  <para
+>&kmail; programı, &kaddressbook; içinde yeni bir grup oluşturmak için alternatif bir yöntem sağlar. Bir e-posta iletisinin alıcıları olarak birkaç kişi belirledikten sonra, aşağıda gösterildiği gibi adres defterinize yeni bir grup ekleme seçeneği sunulur.</para>
+
+  <para>
+  <screenshot id="screenshot-new-group-via-kmail">
+      <screeninfo
+>&kmail; <quote
+>Yeni Grup</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook102.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kmail; <quote
+>Yeni Grup</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><guibutton
+>&nbsp;Listeyi Kaydet… &nbsp;</guibutton
+> işlevi seçildikten sonra &kmail; <quote
+>Yeni Grup</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Bir iletinin alıcıları olarak bir grup kişi belirledikten sonra, adres girdi alanının sağındaki <guibutton
+>&nbsp;Listeyi Kaydet…&nbsp;</guibutton
+> düğmesine tıklamak, gösterilen iletişim kutusunu açar. Listeye bir ad verin ve <guibutton
+>&nbsp;Listeyi Kaydet&nbsp;</guibutton
+> düğmesine sol tıklayın. Bir adres defteri seçmenizi isteyen başka bir iletişim kutusu açılır. Seçiminizi yapın; sizin için yeni bir grup oluşturulur.</para>
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="file-print-preview">
+<title
+>Baskı Ön İzleme İletişim Kutusu</title>
+
+  <para
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> işlevi, adres defteri verilerinizin basılı bir kopyasını neredeyse istediğiniz her biçimde uyarlamanızı sağlar.</para>
+
+  <para>
+  <screenshot id="screenshot-print-preview-a">
+      <screeninfo
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook120.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusu. Bir veya daha çok adres defterinin tamamını veya yalnızca birkaç kişiyi seçebilirsiniz.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>İlk adım, çıktıya katılacak kişileri seçmektir. Yalnızca birkaç kişiyi yazdırmak istiyorsanız <menuchoice
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-preview-archive.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Baskı Ön İzleme</guisubmenu
+></menuchoice
+> iletişim kutusunu çağırmadan önce yazdırılacak kişileri seçmelisiniz. Tüm kişilerinizi veya belirli bir adres defterindeki tüm kişileri seçmek istiyorsanız bunu burada yapabilirsiniz. Seçiminizi yaptığınızda <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="go-next.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Sonraki</guibutton
+> düğmesine tıklayın. Yeni bir ekran görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-print-preview-b">
+      <screeninfo
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook121.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun ikinci ekranı. Bir sıralama alanı ve sıralama yönü (yukarı veya aşağı) seçebilirsiniz. Yedi farklı yazdırma yerleşimi arasından da seçim yapabilirsiniz.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Burada bir sıralama alanı (kişi kaydındaki 47 adlandırılmış alandan herhangi biri), sıralama yönü ve yedi farklı rapor biçiminden herhangi birini seçebilirsiniz. <guibutton
+> <inlinemediaobject
+><imageobject
+><imagedata fileref="go-next.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Sonraki</guibutton
+> düğmesine tıkladığınızda kullanılacak renk şemasını uyarlama olanağı sunulur.</para>
+
+  <para>
+  <screenshot id="screenshot-print-preview-c">
+      <screeninfo
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun üçüncü bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook122.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun üçüncü bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun üçüncü ekranı. Burada bir renk şeması seçebilirsiniz.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Tamamlanan raporun bir resmi aşağıdadır. Artık yazdırılmaya hazırdır.</para>
+
+  <para>
+  <screenshot id="screenshot-print-preview-d">
+      <screeninfo
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook123.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Rapor oluşturulduktan sonra yazdırılmaya hazır &kaddressbook; <quote
+>Baskı Ön İzleme</quote
+> ekranı. Bu pencereden alternatif yazdırma yönlerini (yatay veya dikey) seçebilir ve yazdırma görevini başlatabilirsiniz.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="configure-ldap-server">
+<title
+>LDAP Yapılandırma İletişim Kutusu</title>
+
+  <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+>İçe Aktar&nbsp; &nbsp;&gt;</guisubmenu
+><guimenuitem
+>LDAP Sunucusundan İçe Aktar…</guimenuitem
+> </menuchoice
+> iletişim kutusundaki <guibutton
+>LDAP Sunucularını Yapılandır…</guibutton
+> düğmesini veya <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="configure.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kaddressbook; Uygulamasını Yapılandır…</guisubmenu
+></menuchoice
+> menü ögesini seçtiğinizde görünen ilk yapılandırma ekranının bir resmi aşağıdadır.</para>
+
+  <para>
+  <screenshot id="screenshot-ldap1">
+      <screeninfo
+>&kaddressbook; <quote
+>LDAP Sunucusunu Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook131.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>LDAP Sunucusunu Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp; &nbsp;&gt;</guisubmenu
+><guimenuitem
+>LDAP Sunucusundan İçe Aktar…</guimenuitem
+></menuchoice
+> işlevi seçilip <guibutton
+>LDAP Sunucularını Yapılandır…</guibutton
+> düğmesine sol tıklandıktan sonra &kaddressbook; <quote
+>LDAP Sunucusunu Yapılandır</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Hâlihazırda bir veya daha çok <acronym
+>LDAP</acronym
+> sunucusu yapılandırdıysanız bir ad veya e-posta adresi ararken sorgulanacak sunucuları seçmek için bu ekranı kullanın. Kullanılabilir <acronym
+>LDAP</acronym
+> ana bilgisayarları listesine yeni bir sunucu eklemek için <guibutton
+>Ana Bilgisayar Ekle…</guibutton
+> düğmesini kullanın. Hâlihazırda listede olan bir sunucuyu yeniden yapılandırmak için <guibutton
+>Ana Bilgisayarı Düzenle…</guibutton
+>, artık gereksinim duymadığınız bir girdiyi silmek için <guibutton
+>Ana Bilgisayarı Kaldır</guibutton
+> düğmesini kullanın. <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-undo.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Sıfırla</guibutton
+> düğmesi, son yapılan <quote
+>Ekle</quote
+> veya <quote
+>Kaldır</quote
+> eylemini geri almak için kullanılabilir. <quote
+>Varsayılanlar</quote
+> düğmesi 5.10.3 sürümünde çalışmaz. Diğer düğmeler (Tamam, Uygula, İptal) sırasıyla olağan işlevlerini yerine getirir: değişiklikleri uygula ve çık, değişiklikleri uygula ve burada kal, hiçbir değişiklik yapmadan iletişim kutusundan çık.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><guibutton
+>Ana Bilgisayar Ekle…</guibutton
+> veya <guibutton
+>Ana Bilgisayarı Düzenle…</guibutton
+> düğmesini seçtiğinizde aşağıdaki iletişim kutusu görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-ldap2">
+      <screeninfo
+>&kaddressbook; <quote
+>LDAP Sunucusunu Yapılandır</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook132.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>LDAP Sunucusunu Yapılandır</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><guibutton
+>Ana Bilgisayar Ekle…</guibutton
+> veya <guibutton
+>Ana Bilgisayarı Düzenle…</guibutton
+> düğmesine sol tıklandıktan sonra &kaddressbook; <quote
+>LDAP Sunucusunu Yapılandır</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>İlk dört alanın (<quote
+>Kullanıcı:</quote
+>, <quote
+>Bağlama DN’si:</quote
+>, <quote
+>Bölge:</quote
+> ve <quote
+>Parola:</quote
+>) tümü, kimlik doğrulama gerekmedikçe gri görünür. Bu kimlik bilgilerini LDAP sunucusunun yöneticisinden edinin. <quote
+>Ana bilgisayar:</quote
+> alanına uygun &URI;’yi girin. <quote
+>Kapı:</quote
+>, <quote
+>Boyut sınırı:</quote
+> &etc; için varsayılan değerler çoğu kullanıcı için sorunsuz çalışır. <quote
+>DN:</quote
+> alanını ayarlamak için <guibutton
+>Sunucuyu Sorgula</guibutton
+> düğmesini kullanabilirsiniz. <quote
+>Süzgeç:</quote
+> alanının ne işe yaradığı hakkında hiçbir fikrim yok. Bulursanız lütfen bana bildirin (davidbryant AT gvtc.com).</para>
+
+  <para
+>Kullanılacak şifreleme yöntemini belirtmek için <quote
+>Güvenlik</quote
+> bölümünü kullanın: şifrelenmemiş bir bağlantı için <quote
+>Hayır</quote
+>, Taşıma Katmanı Güvenliği için <glossterm linkend="gloss-tls"
+><acronym
+>TLS</acronym
+></glossterm
+> veya Güvenli Soket Katmanı için <glossterm linkend="gloss-ssl"
+><acronym
+>SSL</acronym
+></glossterm
+>. Sunucunun hangi düzeyde kimlik doğrulaması gerektirdiğini belirtmek için <quote
+>Kimlik Doğrulama</quote
+> seçeneklerini kullanın: hiç ad veya parola gerekmiyorsa <quote
+>Anonim</quote
+>, <quote
+>Bağlama DN’si</quote
+> ve <quote
+>Parola</quote
+> verilmesi gerekiyorsa <quote
+>Yalın</quote
+>, tümü (dört veri ögesi) için <glossterm linkend="gloss-sasl"
+><acronym
+>SASL</acronym
+></glossterm
+> (Yalın Kimlik Doğrulama ve Güvenlik Katmanı). <quote
+>SASL</quote
+> seçilirse bu ana bilgisayarın gelişmiş seçeneklerini ayarlamak için <guibutton
+>Sunucuyu Sorgula</guibutton
+> düğmesini kullanın.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="import-csv-data">
+<title
+>CSV Dosyası İçe Aktarma İşlevi</title>
+
+  <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp; &nbsp;&gt;</guisubmenu
+> <guimenuitem
+>CSV Dosyası İçe Aktar…</guimenuitem
+></menuchoice
+> işlevini seçtiğinizde bir iletişim kutusu sunulur. <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-open.png" format="PNG"/> </imageobject
+></inlinemediaobject
+></guibutton
+> düğmesine tıklayıp içe aktarılacak dosyayı seçtikten sonra ekran şöyle görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-import-csv">
+      <screeninfo
+>&kaddressbook; <quote
+>CSV Dosyası İçe Aktar</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook103.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>CSV Dosyası İçe Aktar</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp; &nbsp;&gt;</guisubmenu
+><guimenuitem
+>CSV Dosyası İçe Aktar…</guimenuitem
+></menuchoice
+> işlevi ve içe aktarılacak dosya seçildikten sonra &kaddressbook; <quote
+>CSV Dosyası İçe Aktar</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Seçilen girdi dosyasında hangi ayırıcı karakterin alan sonunu tanımladığını belirtmek için bu iletişim kutusunun <quote
+>Sınırlayıcı</quote
+> bölümünü kullanın. İçinde ayırıcı karakter bulunan alanları sınırlamak için tırnak imleri kullanılmışsa kullanılan biçemi (tek veya çift tırnak) <quote
+>Metin alıntısı:</quote
+> açılır kutusuyla belirtebilirsiniz. Girdi dosyası tarih içeriyorsa tarihlerin nasıl kodlandığını tanımlamak için <quote
+>Tarih biçimi:</quote
+> alanını kullanın. Varsayılan yyyy-aa-gg biçimidir. Bu yanlış biçimse imlecinizi <quote
+>Tarih biçimi:</quote
+> kutusunun üzerinde bekletin; kullanışlı biçimlendirme yönergeleri görüntülenir. Girdi dosyası UTF-8 ile kodlanmamışsa kullanılacak ikili kodlama düzenini belirtmek için <quote
+>Metin kodlayıcı-çözücüsü:</quote
+> açılır kutusunu kullanın. Dosyanın ilk satırı sütun başlıkları içeriyorsa sütun başlıklarının veri olarak içe aktarılmasını önlemek için <quote
+>Dosyanın ilk satırını atla</quote
+> kutusunu işaretleyin. Aşağıda gösterildiği gibi, hangi veri alanlarının içe aktarılacağını ve nerede depolanacağını belirtmek için her sütunun üstündeki <quote
+>Tanımsız</quote
+> kutularını kullanın.</para>
+
+  <para>
+  <screenshot id="screenshot-import-csv-2">
+      <screeninfo
+>&kaddressbook; <quote
+>CSV Dosyası İçe Aktar</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook104.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>CSV Dosyası İçe Aktar</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp; &nbsp;&gt;</guisubmenu
+><guimenuitem
+>CSV Dosyası İçe Aktar…</guimenuitem
+></menuchoice
+> işlevi ve içe aktarılacak dosya seçilip içe aktarılacak alanlar tanımlanmaya başlandıktan sonra &kaddressbook; <quote
+>CSV Dosyası İçe Aktar</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Geçerli sütunun içeriğinin içe aktarılmasını istiyorsanız mavi <quote
+>Tanımsız</quote
+> kutusunun altında görünen alan adları listesinden bir hedef seçin. Önceden tanımlı alanların listesi için <link linkend="export-csv-data"
+>sonraki bölüme</link
+> bakın. Girdi dosyasındaki tüm sütunları görüntülemek için iletişim kutusunun altına yakın yatay kaydırma çubuğunu kullanın. Seçimleriniz tamamlandığında <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine tıklayın. Birden çok adres defteri tanımladıysanız hangisinin kullanılacağını belirtmeniz istenir. &kaddressbook; ardından seçili verileri yeni kişiler olarak içe aktarır.</para>
+
+  <para
+>Gelecekte aynı biçimde ek veri kümeleri içe aktarmayı düşünüyorsanız yaptığınız seçimleri kaydetmek için <guibutton
+>Şablonu Kaydet…</guibutton
+> düğmesine tıklayabilirsiniz (bu bölümdeki ilk şekle bakın). Şablona bir ad vermeniz istenir. Daha sonra aynı yerleşimde başka bir dosyayı içe aktarırken <guibutton
+>Şablonu Uygula…</guibutton
+> düğmesine tıklayarak zaman kazanabilirsiniz.</para>
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="export-csv-data">
+<title
+>CSV Dosyası Dışa Aktarma İşlevi</title>
+
+  <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Dışa Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>CSV Dosyası Olarak Dışa Aktar…</guimenuitem
+></menuchoice
+> işlevini çağırdığınızda bir iletişim kutusu görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-export-csv">
+      <screeninfo
+>&kaddressbook; <quote
+>CSV Dosyası Dışa Aktar</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook100.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>CSV Dosyası Dışa Aktar</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Dışa Aktar&nbsp; &nbsp;&gt;</guisubmenu
+><guimenuitem
+>CSV Dosyası Olarak Dışa Aktar…</guimenuitem
+></menuchoice
+> işlevi seçildikten sonra &kaddressbook; <quote
+>CSV Dosyası Dışa Aktar</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Tüm kişi verilerinizi veya yalnızca bir bölümünü seçebilirsiniz. <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine bastığınızda oluşturulan dosyanın adını ve yazılacağı dizini seçebilirsiniz. Çıktı dosyası, soldan sağa bu sırayla aşağıdaki kırk yedi (47) çıktı alanını içerir. Bu alan adları listesi, dosyadaki ilk kayıt olarak bulunur.</para>
+
+  <para
+>Biçimlendirilmiş Ad | Saygı Ön Ekleri | Ad | Ek Adlar | Soyadı | Saygı Son Ekleri | Takma Ad | Doğum Günü | Yıl Dönümü | E-posta (tercih edilen) | E-posta (2) | E-posta (3) | E-posta (4) | Ev Adresi Sokağı | Ev Adresi Posta Kutusu | Ev Adresi Şehri | Ev Adresi Eyaleti | Ev Adresi Posta Kodu | Ev Adresi Ülkesi | Ev Adresi Etiketi | İş Adresi Sokağı | İş Adresi Posta Kutusu | İş Adresi Şehri | İş Adresi Eyaleti | İş Adresi Posta Kodu | İş Adresi Ülkesi | İş Adresi Etiketi | Ev Telefonu | İş Telefonu | Cep Telefonu | Ev Faksı | İş Faksı | Araba Telefonu | ISDN | Çağrı Aygıtı | Posta İstemcisi | Unvan | Rol | Kuruluş | Not | Ana Sayfa | Blog Beslemesi | Meslek | Ofis | Yönetici | Yardımcı | Eş</para>
+
+  <para
+>Tüm alanlar karakter sınıfı verisi olarak biçimlendirilir. Tarihler (varsa Doğum Günü ve Yıl Dönümü) yyyy-aa-gg (Yıl, Ay, Gün) olarak kodlanır.</para>
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+
+</sect1>
+
+<sect1 id="view-change-columns">
+<title
+>Sütun Sayısını Değiştirme İşlevi</title>
+
+  <para
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+></menuchoice
+> menüsünü açtığınızda aşağıdaki ekran görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-view-menu-appendix">
+      <screeninfo
+>&kaddressbook; <quote
+>Görünüm</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook82.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Görünüm</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Ana Menü çubuğundaki <menuchoice
+><guimenu
+>Görünüm</guimenu
+></menuchoice
+> menüsü seçildikten sonra &kaddressbook; <quote
+>Görünüm</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yukarıda görünen sıradan üç sütunlu yerleşimden memnun değil misiniz? Bu minimalist yaklaşımla ortamı biraz renklendirin.</para>
+
+  <para>
+  <screenshot id="screenshot-view-menu-appendix-2">
+      <screeninfo
+>&kaddressbook; tek panelli yerleşiminin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook110.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; tek panelli yerleşiminin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Yalın (bir sütun)</quote
+> yerleşimi. Yalnızca temel kişi verileri görünür.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Bu <quote
+>Yalın</quote
+> yerleşim etkinken hangi adres defterlerinin bulunduğu ve kullanımda olduğu bilgisinin görünmediğini unutmayın. Yalnızca bu görünüm seçilmeden önce seçili olan adres defterlerindeki kişiler görüntülenir.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><quote
+>Yalın</quote
+> yerleşim size çekici gelmiyorsa <quote
+>İki sütun</quote
+> biçemini denemek isteyebilirsiniz.</para>
+
+  <para>
+  <screenshot id="screenshot-view-menu-appendix-3">
+      <screeninfo
+>&kaddressbook; çift panelli yerleşiminin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook111.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; çift panelli yerleşiminin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>İki sütun</quote
+> yerleşimi. Adres defterleri listesi, alfabetik kişi listesinin üzerine yerleştirilir.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>&kde; olarak sloganımız “Özgür Olun!”dur. Yazılımlarımızı zevkinize göre uyarlama ve yapılandırma konusunda size en yüksek esnekliği sağlamayı amaçlıyoruz. &kaddressbook; uygulamasına daha da çok görünüm ekleme fikri üzerinde durduk (dört sütun, hatta beş!); ancak sonunda bu kadarının yeterli olduğuna karar verdik.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="settings-configure-shortcuts">
+<title
+>Kısayolları Yapılandır Seçeneği</title>
+
+  <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="input-keyboard.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kısayolları Yapılandır…</guisubmenu
+> </menuchoice
+> seçeneğini ilk seçtiğinizde bunu görürsünüz.</para>
+
+  <para>
+  <screenshot id="screenshot-config-shortcut1">
+      <screeninfo
+>&kaddressbook; <quote
+>Kısayolları Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook112.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Kısayolları Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Kısayolları Yapılandır</quote
+> iletişim kutusu. Yeni bir klavye kısayolu tanımlanacak eylemi bulmak için <quote
+>Ara</quote
+> alanını veya dikey kaydırma çubuğunu kullanın.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Hâlihazırda klavye kısayolu tanımlanmış &kaddressbook; eylemleri, <quote
+>Kısayol</quote
+> sütununda açıkça imlenmiştir. Bu tablodaki <quote
+>Alternatif</quote
+>, <quote
+>Global</quote
+> ve <quote
+>Global Alternatif</quote
+> sütunlarıyla ek kısayollar atayabilir veya henüz klavye kısayolu tanımlanmamış bir eyleme yeni bir kısayol atayabilirsiniz. Yukarıda gösterildiği gibi, adına tıklayarak yapılandırılacak eylemi seçin. </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Yok</guibutton
+> düğmesine sol tıkladığınızda adı <quote
+>Girdi…</quote
+> olarak değişir; ardından seçili eyleme atamak istediğiniz düğme birleşimini kaydedebilirsiniz. (Bu yordamla ilgili kullanışlı bir ipucu görüntülemek için imleci <guibutton
+> <inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yok</guibutton
+> düğmesinin üzerinde bekletin.) Program, bastığınız düğmeleri not eder ve aşağıda gösterildiği gibi yeni klavye kısayolunu kaydeder. Var olan bir kısayol atamasıyla çakışan bir birleşim seçerseniz bir hata iletisi görürsünüz ve farklı bir seçim yapmanız istenir. Seçiminizi silmek için <guibutton
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="edit-clear.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> düğmesini kullanabilirsiniz.</para>
+
+  <para>
+  <screenshot id="screenshot-config-shortcut2">
+      <screeninfo
+>&kaddressbook; <quote
+>Kısayolları Yapılandır</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook113.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Kısayolları Yapılandır</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Yeni bir klavye kısayolu girildikten sonra; ancak yeni yapılandırma kaydedilmeden önce &kaddressbook; <quote
+>Kısayolları Yapılandır</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Değişikliklerinizi kaydetmek için <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine tıklayın. Değişikliklerinizi kaydetmeden çıkmak için <guibutton
+>&nbsp;⦸&nbsp;İptal&nbsp;</guibutton
+> düğmesine tıklayın. &kaddressbook; uygulamasının varsayılan klavye kısayolları kümesini geri yüklemek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-revert.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Varsayılanlar</guibutton
+> düğmesine tıklayın. Özel atamalarınızı daha geniş bir kısayol ataması şemasıyla tümleştirmek için <guibutton
+>&nbsp;Şemaları Yönet&nbsp;&gt;&gt;&nbsp;</guibutton
+> düğmesini seçin; &kde; Temelleri el kitabının <ulink url="help:/fundamentals/config.html"
+>&kde; Yazılımlarını Özelleştirme</ulink
+> bölümüne bakın.</para>
+
+  <para
+>Klavye kısayolu atamalarının basılı bir kopyasını üretmek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-print.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yazdır</guibutton
+> düğmesini seçebilirsiniz. Yazdırılan tablodan bir örnek aşağıdadır.</para>
+
+  <para>
+  <screenshot id="screenshot-config-shortcut3">
+      <screeninfo
+>&kaddressbook; <quote
+>Yazdır</quote
+> çıktısının bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook114.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Yazdır</quote
+> çıktısının bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; uygulamasının yazdırılan klavye kısayolları listesinden bir alıntı.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="settings-configure-toolbars">
+<title
+>Araç Çubuklarını Yapılandır Seçeneği</title>
+
+  <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Araç Çubuklarını Yapılandır…</guisubmenu
+></menuchoice
+> menü ögesine tıkladığınızda görünen ekranın bir resmi aşağıdadır.</para>
+
+  <para>
+  <screenshot id="screenshot-config-toolbars">
+      <screeninfo
+>&kaddressbook; <quote
+>Araç Çubuklarını Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook130.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Araç Çubuklarını Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Araç Çubuklarını Yapılandır</quote
+> iletişim kutusu. Hâlihazırda Araç çubuğunda görüntülenen eylemler, sağdaki geniş pencerede görünür. Aşağıda açıklandığı gibi, soldaki penceredeki eylemler Araç çubuğuna eklenebilir.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>İlgili pencerede görüntülenen seçenekleri sınırlandırmak için <quote
+>Süzgeç</quote
+> alanlarından birini kullanın. Bir eylemi Araç çubuğuna eklemek istiyorsanız onu (yukarıda gösterildiği gibi) soldaki pencerede seçin. Ögeyi sağdaki pencerenin listesine (ve dolayısıyla &kaddressbook; Araç çubuğuna) eklemek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="go-next.png" format="PNG"/></imageobject
+></inlinemediaobject
+> </guibutton
+> düğmesine sol tıklayın. Araç çubuğundan bir ögeyi silmek istiyorsanız yordamı tersine çevirmeniz yeterlidir: Sağdaki pencerede silinecek ögeyi vurgulayın ve <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="go-previous.png" format="PNG"/></imageobject
+> </inlinemediaobject
+></guibutton
+> düğmesine tıklayın. Seçili öge Araç çubuğundan kaldırılır.</para>
+
+  <para
+>Sağdaki pencerede sürükleyip bırakarak seçili ögelerin Araç çubuğunda görünme sırasını uyarlayabilirsiniz. Ögelerin Araç çubuğunda soldan sağa sırası, penceredeki yukarıdan aşağıya sıraya karşılık gelir. Belirli bir eylemle ilişkili simgeyi değiştirmek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="change-icon.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Simgeyi Değiştir…</guibutton
+> düğmesini kullanarak Araç çubuğunun görünüşünde ek değişiklikler yapabilirsiniz. Benzer biçimde, <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Metni Değiştir…</guibutton
+> düğmesine tıklayarak Araç çubuğundaki her ögenin açıklamasını değiştirebilirsiniz.</para>
+
+  <para
+>Varsayılan Araç çubuğu ayarlarını geri yüklemek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-revert.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Varsayılanlar</guibutton
+> düğmesini kullanın. Değişikliklerinizi kaydedip iletişim kutusundan çıkmak için <quote
+>Tamam</quote
+>, iletişim kutusunu açık tutarken değişikliklerinizi uygulamak için <quote
+>Uygula</quote
+>, değişikliklerinizi kaydetmeden iletişim kutusundan çıkmak için <quote
+>İptal</quote
+> düğmesini seçin. (Bu yordamın daha ayrıntılı bir açıklaması için &kde; Temelleri el kitabının <ulink url="help:/fundamentals/config.html"
+>&kde; Yazılımlarını Özelleştirme</ulink
+> bölümüne bakın.)</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="settings-configure-kaddressbook">
+<title
+>&kaddressbook; Uygulamasını Yapılandır Seçeneği</title>
+
+  <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kaddressbook; Uygulamasını Yapılandır…</guisubmenu
+></menuchoice
+> seçeneği seçildiğinde bu ekran görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-config-general">
+      <screeninfo
+>&kaddressbook; <quote
+>&kaddressbook; Uygulamasını Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook133.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>&kaddressbook; Uygulamasını Yapılandır</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Kişi Eylemlerini Yapılandır</quote
+> iletişim kutusu. Bu özellikler hâlâ deneyseldir ve henüz tümüyle çalışmaz.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Görünen ilk iletişim kutusu, henüz tam olarak gerçekleştirilmemiş deneysel özellikleri destekler. <quote
+>Adresi Göster</quote
+>, <quote
+>Telefon Numarasını Ara</quote
+> veya <quote
+>SMS Gönder</quote
+> başlıkları altında birkaç farklı seçenek arasından seçim yapabilirsiniz; ancak seçtiğiniz seçeneklerle bir şey yapacak bir yazılım henüz yoktur.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+>Bir sonraki seçenek olan <quote
+>LDAP Sunucu Ayarları</quote
+>, önceki <link linkend="configure-ldap-server"
+><quote
+>LDAP Yapılandırma İletişim Kutusu</quote
+></link
+> bölümünde belgelendirilen iletişim kutusunun aynısıdır.</para>
+
+  <para>
+  <screenshot id="screenshot-config-ldap">
+      <screeninfo
+>&kaddressbook; <quote
+>&kaddressbook; Uygulamasını Yapılandır</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook134.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>&kaddressbook; Uygulamasını Yapılandır</quote
+> iletişim kutusunun ikinci bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>LDAP Sunucu Ayarları</quote
+> iletişim kutusu. Bu iletişim kutusu ve alt iletişim kutusu, bu ekin <link linkend="configure-ldap-server"
+>önceki bir bölümünde</link
+> belgelendirilmiştir.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>&kaddressbook; uygulamasını yapılandırmaya yönelik son seçenek kümesi, <quote
+>Eklentiler</quote
+> seçildiğinde görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-config-plugins">
+      <screeninfo
+>&kaddressbook; <quote
+>&kaddressbook; Uygulamasını Yapılandır</quote
+> iletişim kutusunun üçüncü bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook135.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>&kaddressbook; Uygulamasını Yapılandır</quote
+> iletişim kutusunun üçüncü bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Eklentiler</quote
+> iletişim kutusu. Toplam on eklenti vardır. Yukarıda gösterildiği gibi yedisi varsayılan olarak etkinleştirilmiştir.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yedi varsayılan <quote
+>Eklenti</quote
+> tarafından desteklenen eylemler, bu kılavuzun önceki bölümlerinde belgelendirilmiştir. <quote
+><glossterm linkend="gloss-gmx"
+><acronym
+>GMX</acronym
+></glossterm
+> İçe/Dışa Aktarma</quote
+> ve <quote
+><glossterm linkend="gloss-ldif"
+><acronym
+>LDIF</acronym
+></glossterm
+> İçe/Dışa Aktarma</quote
+> eylemleri, etkinleştirildiklerinde <menuchoice
+><guimenu
+>Dosya</guimenu
+></menuchoice
+> menüsünün bir parçası olarak görünür. <quote
+><glossterm linkend="gloss-gravatar"
+>Gravatar</glossterm
+> Denetle</quote
+> ögesi, etkinleştirildiğinde <menuchoice
+><guimenu
+>Araçlar</guimenu
+> </menuchoice
+> menüsünde görünür. <quote
+>Eklentiler</quote
+>’de yapılan değişikliklerin geçerli olması için &kaddressbook; uygulamasının durdurulup yeniden başlatılması gerektiğini unutmayın. </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+
+  <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+<sect1 id="credits-and-licenses">
+<title
+>Emeği Geçenler ve Lisanslar</title>
+
+  <para
+>&kaddressbook; </para>
+
+  <para
+>Telif Hakkı &copy; 2007–2019 KAddressBook yazarları <email
+>montel@kde.org</email
+> </para>
+
+  <para
+>Belgelendirme Telif Hakkı &copy; 2019 David C. Bryant <email
+>davidbryant@gvtc.com</email
+> </para>
+
+  <para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underCCBYSA4; <para
+><link linkend="docbook-reference"
+>Bu Ekin İçindekiler Tablosuna dönmek için buraya tıklayın.</link
+></para>
+
+</sect1>
+
+</appendix>

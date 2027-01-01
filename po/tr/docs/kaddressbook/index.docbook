@@ -1,0 +1,4314 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd"
+  [
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+  <!ENTITY docbook-reference SYSTEM "docbook-reference.docbook">
+  ]>
+
+<book id="kaddressbook" lang="&language;">
+
+<bookinfo>
+
+<title
+>&kaddressbook; El Kitabı</title>
+
+<authorgroup>
+
+  <author
+><firstname
+>David</firstname
+> <othername
+>C.</othername
+> <surname
+>Bryant</surname
+> <affiliation
+><address
+><email
+>davidbryant@gvtc.com</email
+></address
+></affiliation>
+  </author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+
+</authorgroup>
+
+<copyright>
+  <year
+>2019</year>
+  <holder
+>David C. Bryant</holder>
+</copyright>
+
+<legalnotice
+>&CCBYSA4Notice;</legalnotice>
+
+<date
+>2019‒07‒20</date>
+<releaseinfo
+>5.10.3 (Uygulamalar 18.12.3)</releaseinfo>
+
+<abstract>
+  <para
+>&kaddressbook;, &kde; kişisel bilgi yönetimi (<glossterm linkend="gloss-pim"
+>&PIM;</glossterm
+>) programları takımının bir parçasıdır. &kaddressbook; öncelikle bir e-posta adresi yöneticisidir; ancak arkadaşlarınızın ve tanıdıklarınızın telefon numaralarını, web sitelerini, sosyal medya bağlantılarını, posta adreslerini ve daha fazlasını takip etmenize de yardımcı olabilir. Tanıdığınız herkesi takip etmek için tek durağınızdır. </para>
+</abstract>
+
+<!--TODO Note to self: add more keywords later. -->
+<keywordset>
+  <keyword
+>KDE</keyword>
+  <keyword
+>KAddressbook</keyword>
+  <keyword
+>kdepim</keyword>
+  <keyword
+>E-posta</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+  <para
+>&kaddressbook;, &kde; kişisel bilgi yönetimi (&PIM;) programları takımının bir parçasıdır. &kaddressbook; öncelikle bir e-posta adresi yöneticisidir; ancak arkadaşlarınızın ve tanıdıklarınızın telefon numaralarını, web sitelerini, sosyal medya bağlantılarını, posta adreslerini ve daha fazlasını takip etmenize de yardımcı olabilir. Tanıdığınız herkesi takip etmek için tek durağınızdır! </para>
+
+  <screenshot id="screenshot-primary">
+  <screeninfo
+>&kaddressbook; birincil &GUI; arayüzünün bir ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook00.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; birincil &GUI; arayüzünün bir ekran görüntüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; birincil ekranı. En üstte menü çubuğu, onun altında araç çubuğu, en altta ise Metin Alanında veriler için üç panel vardır.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>&kaddressbook;, &kde; e-posta istemcisi <glossterm linkend="gloss-kmail"
+>&kmail;</glossterm
+> yapısıyla tümleştirilmiştir. Böylece bir kişinin adını &kaddressbook; uygulamasına ekledikten sonra, yalnızca adının bir bölümünü yazarak o kişiye bir e-posta iletisi gönderebilirsiniz. Veya yeni birinden bir e-posta iletisi alırsanız o kişiyi birkaç fare tıklamasıyla adres defterinize ekleyebilirsiniz. </para>
+
+  <para
+>&kaddressbook; ayrıca yerel sabit diskinizde veya bulutta bulunan bir kaynak üzerinden çok çeşitli yaygın adres listesi biçimlerinde birden çok ayrı kişi listesi tutmanızı sağlar. Kişi verilerini <glossterm linkend="gloss-csv"
+><filename class="extension"
+>.csv</filename
+></glossterm
+> (Virgülle Ayrılmış Değerler), <glossterm linkend="gloss-ldif"
+><filename class="extension"
+>.ldif</filename
+></glossterm
+> (<glossterm linkend="gloss-ldap"
+><acronym
+>LDAP</acronym
+></glossterm
+> Veri Değişim Biçimi) ve <glossterm linkend="gloss-vcf"
+><filename class="extension"
+>.vcf</filename
+></glossterm
+> (Sanal Kartvizit Biçimi) kayıt biçimlerinde içe ve dışa aktarmayı da destekler. </para>
+
+<!--TODO Insert additional information about problem reporting here -->
+</chapter>
+
+<chapter id="getting-started">
+<title
+>Başlangıç</title>
+
+  <para
+>Henüz hiçbir adres verisi girilmemişken birincil &kaddressbook; kullanıcı arayüzünün bir resmi aşağıdadır. Yapmak isteyebileceğiniz ilk şey bir adres defteri oluşturmaktır. <quote
+>Kişisel Bağlantılar</quote
+> adres defterinin varsayılan olarak bulunduğunu unutmayın. </para>
+
+  <screenshot id="screenshot-blank">
+      <screeninfo
+><quote
+>Boş</quote
+> &kaddressbook; &GUI; arayüzünün bir ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook10.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+><quote
+>Boş</quote
+> &kaddressbook; &GUI; arayüzünün bir ekran görüntüsü</phrase>
+    </textobject>
+    <caption>
+        <para
+>Ek adres defterleri oluşturulmadan önceki <quote
+>boş</quote
+> &kaddressbook; &GUI; arayüzü. &kaddressbook; ilk kurulduğunda <quote
+>Kişisel Bağlantılar</quote
+> adres defteri bulunur.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <sect1 id="how-to-add-a-new-address-book">
+  <title
+>Yeni Bir Adres Defteri Ekleme</title>
+
+  <procedure id="procedure-add-a-new-addressbook">
+
+  <step id="new-addressbook-dialog-step"
+><para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+>Yeni&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="folder-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Ekle…</guimenuitem
+></menuchoice
+> seçeneğiyle &kaddressbook; Adres Defteri Ekle iletişim kutusunu açın. Bir iletişim kutusu görünür. </para>
+
+  <para>
+  <screenshot id="screenshot-add-an-address-book">
+  <screeninfo
+>&kaddressbook; Adres Defteri Ekle iletişim kutusunun bir ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook20.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; Adres Defteri Ekle iletişim kutusunun bir ekran görüntüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; Adres Defteri Ekle iletişim kutusu. Beş bulut hizmeti ve üç yerel depolama seçeneği desteklenir.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  </step>
+
+  <step id="select-a-format-step"
+><para
+>İletişim kutusunda görünen seçeneklerden birini seçin. Bu seçeneklerin birkaçı, bulutta bulunan veri koleksiyonlarına bağlanır: <glossterm linkend="gloss-dav"
+><acronym
+>DAV</acronym
+></glossterm
+> grup yazılımı (Dağıtık Yazarlık ve Sürümleme, RFC4918), Google Kişiler (gmail.com hesabınız), <glossterm linkend="gloss-kolab"
+>Kolab</glossterm
+> &nbsp;grup yazılımı sunucusu (<glossterm linkend="gloss-imap"
+>&IMAP;</glossterm
+> üzerinden iş birliği), &Microsoft; Exchange Server <glossterm linkend="gloss-ews"
+>EWS</glossterm
+> &nbsp;(MS yazılımı çalıştıran sunucularda Exchange Web Services) ve <glossterm linkend="gloss-group"
+>Open-Xchange &nbsp;Grup Yazılımı &nbsp;Sunucusu</glossterm
+> &nbsp;&nbsp;(MS EWS için açık kaynaklı bir alternatif). Bu bulut tabanlı kaynaklardan birine veya daha çoğuna hâlihazırda erişiminiz varsa yalnızca seçeneği seçip oturum açma bilgilerinizi girerek o verileri &nbsp;&kaddressbook; ile tümleştirebilirsiniz.</para>
+
+  <para
+>İletişim kutusundaki diğer seçeneklerin (Kişisel Bağlantılar, vCard Dizini ve vCard Dosyası) tümü, yerel bir depolama aygıtına kaydedilen veri kümeleri oluşturur. Bu seçeneklerin her biri aynı veri biçimini (<filename class="extension"
+>.vcf</filename
+> veya Sanal Kart Biçimi) kullanır; tek fark, verilerin hangi dizine kaydedildiğidir. <quote
+>Kişisel Bağlantılar</quote
+> ve <quote
+>vCard Dizini</quote
+> seçenekleri, kaydettiğiniz her kişi için ayrı bir dosya oluşturur; <quote
+>vCard Dosyası</quote
+> seçeneği ise tüm verileri tek bir dosyaya koyar. Önceden tanımlı <quote
+>Kişisel Bağlantılar</quote
+> adres defteriyle başlamak büyük olasılıkla en kolayıdır. Ayrı tutmak istediğiniz geniş kişi listeleriniz olmadığı sürece daha çok adres defterine gereksiniminiz olmaz. </para
+></step>
+
+  <step id="add-a-cloud-based-service-step"
+><para
+>Seçiminizi yaptıktan sonra Tamam düğmesine tıklayın. <glossterm linkend="gloss-cloud"
+>Bulut tabanlı bir hizmet</glossterm
+> seçtiyseniz <glossterm linkend="gloss-akonadi"
+>&akonadi;</glossterm
+> (&PIM; masaüstleri arası depolama hizmeti) ile seçilen bulut sunucusu arasında iletişim kurmak için kısa bir iletişim kutusu görünür. Bir Google (gmail.com) hesabı için iletişim kutusu şöyle görünür. Diğer bulut tabanlı hizmetler biraz farklı; ancak benzerdir. </para>
+
+  <para>
+  <screenshot id="screenshot-add-a-cloud-based-service">
+  <screeninfo
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun bir ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook30.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun bir ekran görüntüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; gmail’e bağlanma iletişim kutusu. <quote
+>Ekle</quote
+> düğmesine tıklayarak başlayın. Yeni bir iletişim kutusu görünür. Kimlik bilgileriniz kabul edildikten sonra bu ekran yeniden görünür; &nbsp;<guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine tıklarsınız. &kaddressbook; uygulamasının, kişi listenizin yerel olarak ön belleğe alınmış kopyasını kendiliğinden yenilemesini istiyorsanız bunu &nbsp;<guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine tıklamadan önce burada yapın.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para>
+  <screenshot id="screenshot-add-a-cloud-based-service-step2">
+  <screeninfo
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun ikinci bir ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook31.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun ikinci bir ekran görüntüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun başka bir resmi. gmail.com adresinizi girin ve <guibutton
+>&nbsp;Sonraki&nbsp;</guibutton
+> düğmesine tıklayın. gmail parolanızı girmeniz istenir.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para>
+  <screenshot id="screenshot-add-a-cloud-based-service-step3">
+  <screeninfo
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun üçüncü bir ekran görüntüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook32.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun üçüncü bir ekran görüntüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; gmail’e bağlanma iletişim kutusunun bir başka resmi. Hesap adınız ve parolanız Google sunucusu tarafından kabul edildi. Gizlilik bildirimini okuyun ve <guibutton
+>&nbsp;İzin Ver&nbsp;</guibutton
+> düğmesine, ardından başladığınız <quote
+>&nbsp;Ekle&nbsp;</quote
+> iletişim kutusunda <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine basın.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Oturum açma bilgilerinizi yukarıda gösterildiği gibi girin ve Tamam deyin. İşte bu kadar! Bulut tabanlı kişi listeniz artık &kaddressbook; ile tümleştirilmiştir. </para>
+  <para
+>&nbsp;</para
+> <!-- add more white space before next screenshot @dcb -->
+
+  <para>
+  <screenshot id="screenshot-add-a-cloud-based-service-completed">
+  <screeninfo
+>Bir gmail.com hesabı eklendikten sonra &kaddressbook; penceresi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook33.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Bir gmail.com hesabı eklendikten sonra &kaddressbook; penceresi.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Bir gmail.com hesabı eklendikten sonra &nbsp;&kaddressbook; penceresinin başka bir resmi. Artık isterseniz gmail kişilerinizi &kaddressbook; üzerinden yönetebilirsiniz.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yukarıdaki ekran görüntüsünde görüldüğü gibi, &kaddressbook; uygulamasını güvenilen bir kaynak olarak kaydettikten sonra gmail kişilerinizi &kaddressbook; ile görüntüleyip düzenleyebilirsiniz. Elbette isterseniz kişilerinizi bir web tarayıcısıyla yönetmeyi de sürdürebilirsiniz. </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  </step>
+
+  <step id="add-a-local-addressbook-step"
+><para
+>Yukarıdaki <link linkend="select-a-format-step"
+>2. adımda</link
+> yerel adres defteri seçeneklerinden birini seçtiyseniz farklı bir iletişim kutusu görünür. </para>
+
+  <para>
+  <screenshot id="screenshot-add-a-personal-addressbook">
+      <screeninfo
+>&kaddressbook; <quote
+>Kişisel Bağlantılar</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook34.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Kişisel Bağlantılar</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Kişisel Bağlantılar</quote
+> iletişim kutusu. Verilerinizin hangi dizinde bulunacağını ve bu kaynağa yazma erişiminiz olup olmadığını belirtebilirsiniz. Çoğu kişi için (yukarıda gösterilen) varsayılan seçimler sorunsuz çalışır.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><quote
+>Kişisel Bağlantılar</quote
+> iletişim kutusunda gerekli gördüğünüz değişiklikleri yapın ve <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine tıklayın. Aşağıda gösterildiği gibi, ana &kaddressbook; arayüz penceresinde yeni bir adres defteri görünür. </para>
+
+  <para>
+  <screenshot id="screenshot-personal-addressbook-has-been-added">
+      <screeninfo
+>Boş bir <quote
+>Kişisel Bağlantılar</quote
+> adres defteriyle &kaddressbook; ana penceresinin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook35.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Boş bir <quote
+>Kişisel Bağlantılar</quote
+> adres defteriyle &kaddressbook; ana penceresinin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişisel Bağlantılar</quote
+> adres defteri yeniden oluşturulduktan sonra &kaddressbook; ana penceresi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  </step>
+
+  </procedure>
+  </sect1>
+
+  <sect1 id="how-to-add-a-new-contact">
+  <title
+>Yeni Bir Kişi Ekleme</title>
+
+  <procedure id="procedure-add-a-new-contact">
+
+  <step id="new-contact-dialog-step-1"
+><para
+>Araç çubuğundaki <guibutton
+>&nbsp;&plus;&nbsp;Yeni Kişi&nbsp;</guibutton
+> düğmesine tıklayarak &kaddressbook; Yeni Kişi iletişim kutusunu açın. Bir iletişim kutusu görünür.</para>
+
+  <para>
+  <screenshot id="screenshot-new-contact-dialog">
+      <screeninfo
+>&kaddressbook; <quote
+>Yeni Kişi</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook40.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Yeni Kişi</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+    <para
+>Araç çubuğundaki <guibutton
+>&nbsp;&plus;&nbsp;Yeni Kişi&nbsp;</guibutton
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Yeni Kişi</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  </step>
+
+  <step id="procedure-new-contact-data-items"
+><para
+>Yukarıdaki ekran görüntüsünden görebileceğiniz gibi <quote
+>Yeni Kişi</quote
+> iletişim kutusu, birkaç farklı veri ögesi girmeyi sağlar. Aşağıda <link linkend="editing-contact-data"
+>4. bölümde</link
+> daha ayrıntılı açıklandığı gibi <quote
+>Konum</quote
+>, <quote
+>İş</quote
+>, <quote
+>Kişisel</quote
+>, <quote
+>Notlar</quote
+>, <quote
+>Özel Alanlar</quote
+> ve <quote
+>Şifreleme Ayarları</quote
+> alt iletişim kutularıyla ek veriler girilebilir. Şimdilik yukarıdaki örnekte görünen <quote
+>Kişi</quote
+> veri ögelerini eklemeye odaklanalım.</para>
+  </step>
+
+  <step id="procedure-entering-basic-new-contact-data"
+><para
+>Birden çok adres defteri oluşturduysanız yeni kişinin ekleneceği veri kümesini seçmek için <quote
+>Şuraya ekle:</quote
+> etiketli açılır listeyi kullanın. Ardından yeni kişinin adını <quote
+>Ad</quote
+> etiketli girdi alanına, e-posta adresini &nbsp;<quote
+>E-posta</quote
+> etiketli girdi alanına girin. Bu kişinin ad verisi için özel biçimlendirme seçenekleri belirtmek istiyorsanız <quote
+>Ad</quote
+> girdi alanının sağındaki <guibutton
+>&nbsp;...&nbsp;</guibutton
+> düğmesine tıklayın ve istemleri izleyin. Bu kişi için daha çok e-posta adresi eklemek isterseniz <quote
+>E-posta</quote
+> girdi alanının sağındaki <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> düğmesine tıklayın; başka bir E-posta girdi alanı oluşturulur. Bir e-posta adresini silmek için ilgili <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmesine tıklayın. </para
+></step>
+
+  <step id="procedure-additional-new-contact-data"
+><para
+><link linkend="editing-contact-data"
+>4. bölümde</link
+> açıklandığı gibi, adres defterindeki her kişiyle bir takma ad, bir veya daha çok telefon numarası, birden çok anlık iletişim hizmeti ve birkaç web sitesi de ilişkilendirebilirsiniz. &kmail; uygulamasının her kişiden aldığınız e-postaları işleme biçimine ince ayar yapmak için <quote
+>İletileri göster…</quote
+> ve <quote
+>Uzak içeriğe izin ver…</quote
+> seçeneklerini de kullanabilirsiniz. Daha tam bir açıklama için bkz. <link linkend="integration-with-other-kde-programs"
+>3. bölüm</link
+>. </para
+></step>
+
+  <!--TODO Note to myself: need to add an explanation of overriding KMail defaults -->
+
+  </procedure>
+  </sect1>
+
+</chapter>
+
+<chapter id="integration-with-other-kde-programs">
+<title
+>Diğer &kde; Programlarıyla Tümleştirme</title>
+
+  <sect1 id="integration-overview">
+  <title
+>Tümleştirmeye Genel Bakış — &kmail;</title>
+
+  <para
+>&kaddressbook; —&kde; Kişisel Bilgi Yönetimi programları takımı &PIM; için vazgeçilmez bir parça— tüm kişileriniz hakkındaki bilgilerin merkezî deposu olduğundan &nbsp;&kmail; ve &korganizer; ile tümleştirilmiştir. &kaddressbook; ile bu iki program arasındaki arayüze hızlı bir bakış aşağıdadır. </para>
+
+  <sect2 id="starting-kaddressbook-from-kmail-tools">
+  <title
+>&kaddressbook; Uygulamasını &kmail; Araçlar Menüsünden Başlatma</title>
+
+  <para>
+  <screenshot id="screenshot-kmail-tools-menu">
+      <screeninfo
+>&kmail; <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Adres Defteri</guimenuitem
+></menuchoice
+> seçeneğinin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook50.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kmail; <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Adres Defteri</guimenuitem
+></menuchoice
+> seçeneğinin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>&kaddressbook; uygulamasını &kmail; <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="address-book-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri</guimenuitem
+></menuchoice
+> menü seçeneğinden başlatma.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Bu arayüz, yalınlığın en güzel örneğidir. &kmail; ile bir e-posta iletisini okurken veya yazarken kişilerinizden birinin girdisine bakmanız veya onu güncellemeniz mi gerekiyor? <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="address-book-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri</guimenuitem
+> </menuchoice
+> ögesine sol tıklayın; &kaddressbook; uygulaması kendiliğinden başlatılarak görüntülemek veya değiştirmek istediğiniz kişi verilerine hızlı erişim sağlar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space before next section @dcb -->
+
+  </sect2>
+
+  <sect2 id="autocompletion-feature-on-new-email">
+  <title
+>&kmail; İleti Oluşturma Penceresinden &kaddressbook; Uygulamasını Sorgulama</title>
+
+  <para>
+  <screenshot id="screenshot-autocompletion-feature">
+      <screeninfo
+>&kmail; ileti oluşturma penceresindeki kendiliğinden tamamlamanın bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook51.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kmail; ileti oluşturma penceresindeki kendiliğinden tamamlamanın bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>&kaddressbook; kendiliğinden tamamlama özelliğini &kmail; ileti oluşturma penceresinde kullanma.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yeni bir e-posta iletisi yazarken &kmail;, yukarıda gösterildiği gibi &kaddressbook; içeriğinden ve e-posta arşivlerinizden alınan olası eşleşmelerin bir listesini sunarak alıcının tam e-posta adresini bulmanıza yardımcı olur. O e-posta adresini kullanmak için listedeki bir ögeye sol tıklamanız yeterlidir.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space before next section @dcb -->
+
+  </sect2>
+
+  <sect2  id="recipient-selection-dialog">
+  <title
+>&kmail; Alıcı Seçimi İletişim Kutusu</title>
+
+  <para>
+  <screenshot id="screenshot-recipient-selection">
+      <screeninfo
+>&kmail; ileti oluşturma penceresindeki alıcı seçimi iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook52.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kmail; ileti oluşturma penceresindeki alıcı seçimi iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>&nbsp;&kmail; ileti oluşturma penceresindeki alıcı seçimi iletişim kutusuyla birden çok alıcı seçme.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yeni bir e-posta iletisini birden çok alıcıya gönderirken &kmail;, &kaddressbook; ile kaydettiğiniz kişiler arasından birden çok alıcı seçmek için kullanışlı bir yöntem sağlar. Seçili adres defterlerindeki tüm kişileri listeleyen bir açılır kutuyu açmak için <guibutton
+>&nbsp;Seç…&nbsp;</guibutton
+> düğmesine sol tıklamanız yeterlidir. Ardından listeyi kaydırın (veya kullanışlı <quote
+>Ara:</quote
+> kutusunu kullanın), istediğiniz alıcıyı seçin ve bu kişiyi yeni iletinizin e-posta alıcıları listesine eklemek için &nbsp;<guibutton
+>&nbsp;Alıcı Olarak Ekle&nbsp;</guibutton
+>, <guibutton
+>&nbsp;Kopya Olarak Ekle&nbsp;</guibutton
+> veya <guibutton
+>&nbsp;Gizli Kopya Olarak Ekle&nbsp;</guibutton
+> düğmesine sol tıklayın. Bu adresi iletinize bir <quote
+>Yanıt Adresi</quote
+> olarak eklemek için <guibutton
+>&nbsp;Yanıt Adresi Olarak Ekle&nbsp;</guibutton
+> düğmesini seçin.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space before next section @dcb -->
+
+  </sect2>
+
+  <sect2 id="new-contact-creation-interface">
+  <title
+>&kmail; Yeni Kişi Oluşturma Arayüzü</title>
+
+  <para>
+  <screenshot id="screenshot-new-contact-creation">
+      <screeninfo
+>&kmail; ileti görüntüleme penceresindeki yeni kişi oluşturma arayüzünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook53.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kmail; ileti görüntüleme penceresindeki yeni kişi oluşturma arayüzünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>Yeni kişi oluşturma iletişim kutusunu &kmail; ileti görüntüleme penceresinden çağırma.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  <para
+>Henüz adres defterinizde olmayan birinden bir e-posta iletisi aldığınızda &kmail;, yeni bir kişi oluşturmayı çok kolaylaştırır. İmlecinizi kaydetmek istediğiniz e-posta adresinin üzerine getirip &RMB; ile tıklamanız yeterlidir; bir bağlam menüsü görünür (yukarıya bakın). Seçili e-posta adresini adres defterlerinizden birine eklemek için <guimenuitem
+>&nbsp;&plus; Adres Defterine Ekle&nbsp;</guimenuitem
+> ögesini seçin. Bu kişinin hâlihazırda adres defterinizde bulunduğunu ve yeni bir e-posta adresi kullandığını fark ederseniz bunun yerine <guimenuitem
+>&nbsp;&plus; Var Olan Kişiye Ekle&nbsp;</guimenuitem
+> ögesine tıklayabilirsiniz — bu, &nbsp;&kaddressbook; uygulamasını yeni e-posta adresini eklemek istediğiniz yere yönlendiren bir iletişim kutusu açar.</para>
+  <para
+>&nbsp;</para
+> <!-- add more white space before next picture @dcb -->
+
+  <para>
+  <screenshot id="screenshot-new-contact-creation-step2">
+      <screeninfo
+>Ardından gelen yeni kişi oluşturma iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook54.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Ardından gelen yeni kişi oluşturma iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>Yeni kişinin oluşturulacağı adres defterini seçme.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  <para
+>&kmail;, yeni kişinin ekleneceği adres defterini seçmenizi ister.</para>
+  <para
+>&nbsp;</para
+> <!-- add more white space before next picture @dcb -->
+
+  <para>
+  <screenshot id="screenshot-new-contact-creation-step3">
+      <screeninfo
+>Ardından gelen yeni kişi oluşturma iletişim kutusunun başka bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook55.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Ardından gelen yeni kişi oluşturma iletişim kutusunun başka bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>Yeni oluşturulan kişiyi şimdi mi yoksa sonra mı düzenlemek istediğinize karar verme.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  <para
+>&kmail;, az önce eklenen <link linkend="editing-contact-data"
+> yeni kişiyi düzenlemek</link
+> &nbsp;isteyip istemediğinizi de sorar. Yeni girdiye hemen daha çok veri eklemek istiyorsanız <guibutton
+>&nbsp;✔&nbsp;Evet&nbsp;</guibutton
+> deyin.</para>
+  <para
+>&nbsp;</para
+> <!-- add more white space before next section @dcb -->
+
+  </sect2>
+
+  </sect1>
+
+  <sect1 id="korganizer-overview">
+  <title
+>&kaddressbook; Uygulamasının &korganizer; ile Arayüzü</title>
+
+  <para
+>&kde; zamanlama ve takvim yönetimi programı &korganizer;, bir toplantıya çağırmak istediğiniz kişilere e-posta iletileri göndermenizi sağlar ve bu bağlamda &kaddressbook; ile iki arayüz sunar.</para>
+  <para
+>&nbsp;</para
+> <!-- add more white space before next section @dcb -->
+
+  <para>
+  <screenshot id="screenshot-inviting-one-attendee">
+      <screeninfo
+>&korganizer; katılımcılar sekmesinin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook60.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&korganizer; katılımcılar sekmesinin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+        <para
+>&nbsp;&korganizer; içinde zamanlanmış bir toplantıya tek bir katılımcı ekleme.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  <para
+>İlk arayüz, &kmail; tarafından sağlanan <link linkend="autocompletion-feature-on-new-email"
+>kendiliğinden tamamlama özelliği</link
+> gibidir: Çağırmak istediğiniz kişinin adını yazmaya başlamanız yeterlidir; yukarıda gösterildiği gibi olası eşleşmelerin bir listesi sunulur.</para>
+  <para
+>&nbsp;</para
+> <!-- add more white space before next section @dcb -->
+
+  <para>
+  <screenshot id="screenshot-inviting-multiple-attendees">
+      <screeninfo
+>&korganizer; katılımcılar sekmesinin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook61.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&korganizer; katılımcılar sekmesi.</phrase>
+    </textobject>
+    <caption>
+        <para
+>&nbsp;&korganizer; içinde zamanlanmış bir toplantıya birden çok katılımcı ekleme.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+  <para
+>İkinci arayüz, &kmail; tarafından sağlanan <link linkend="recipient-selection-dialog"
+>alıcı seçimi iletişim kutusu</link
+> &nbsp;gibidir: <guibutton
+>&nbsp;Katılımcıları Seç…&nbsp;</guibutton
+> düğmesine sol tıkladığınızda, yukarıdaki ekran görüntüsünde gösterildiği gibi, tüm adres defterlerinizdeki kişilerin aranabilir bir listesi görünür.</para>
+
+  </sect1>
+
+</chapter>
+
+<chapter id="editing-contact-data">
+<title
+>Kişi Verisi Ekleme veya Düzenleme</title>
+
+  <sect1 id="edit-basic-info">
+  <title
+>Temeller</title>
+
+  <para
+>&kaddressbook; Araç çubuğundaki <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişi Ekle&nbsp;&nbsp;</guibutton
+> düğmesine ilk tıkladığınızda bu ekran görünür. (<guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Düzenle&nbsp;&nbsp;</guibutton
+> düğmesine tıklarsanız benzer bir ekran görünür; tek fark, <quote
+>Şuraya ekle:</quote
+> etiketli açılır kutunun <quote
+>Düzenle</quote
+> iletişim kutusunda görünmemesidir. Her iki işlevin de bu bölümde ele alınmasının nedeni budur: Neredeyse aynıdırlar.)</para>
+
+  <para>
+  <screenshot id="screenshot-new-contact-dialog-2">
+      <screeninfo
+>&kaddressbook; <quote
+>Yeni Kişi</quote
+> iletişim kutusunun bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook40.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Yeni Kişi</quote
+> iletişim kutusunun bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Araç çubuğundaki <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Kişi Ekle&nbsp;&nbsp;</guibutton
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Kişi Ekle</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <sect2 id="edit-contact-tab">
+  <title
+>Kişi Sekmesi</title>
+
+  <para
+>Yeni bir kişi kaydı oluşturulurken Ad ve E-posta gibi temel verilerin nasıl girildiğini (<link linkend="how-to-add-a-new-contact"
+>Yeni Bir Kişi Ekleme</link
+>&nbsp; bölümünde) görmüştük. <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Kişi Ekle&nbsp;&nbsp;</guibutton
+> iletişim kutusunun <quote
+>Kişi</quote
+> sekmesinden erişilebilen diğer veri alanlarını kullanmanın pek çok yolu aşağıda açıklanmıştır.</para>
+
+  <variablelist>
+
+    <varlistentry
+><term
+>Telefon</term
+><listitem
+><para
+>Bu kişiyle bir veya daha çok telefon numarası ilişkilendirebilirsiniz. Telefon numarası alanları eklemek veya silmek için <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> ve <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmelerini kullanın. <guibutton
+>&nbsp;Ev<inlinemediaobject
+><imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> açılır kutusu, on beş telefon numarası kategorisi (Ev, İş, Cep, Araba,<glossterm linkend="gloss-isdn"
+> <acronym
+>ISDN</acronym
+></glossterm
+>, <glossterm linkend="gloss-pcs"
+><acronym
+>PCS</acronym
+></glossterm
+> &etc;) belirtmenizi sağlar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>İletileşme</term
+><listitem
+><para
+>Bu kişiyle bir veya daha çok anlık iletişim hizmeti kimliği ilişkilendirebilirsiniz. İletileşme hizmeti alanları eklemek veya silmek için <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> ve <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmelerini kullanın. <guibutton
+>&nbsp;Seç…<inlinemediaobject
+><imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> açılır kutusu, on üç anlık iletişim hizmeti kategorisi belirtmenizi sağlar: <glossterm linkend="gloss-aim"
+>AIM,</glossterm
+> Facebook, <glossterm linkend="gloss-gadu-gadu"
+>Gadu-Gadu</glossterm
+>, Google Talk, <glossterm linkend="gloss-gpws"
+>GroupWise</glossterm
+>, <glossterm linkend="gloss-icq"
+><acronym
+>ICQ</acronym
+></glossterm
+>, <glossterm linkend="gloss-irc"
+>&irc;</glossterm
+>, <glossterm linkend="gloss-jabber"
+>Jabber</glossterm
+>, <glossterm linkend="gloss-mnwhl"
+>Meanwhile</glossterm
+>, <glossterm linkend="gloss-sms"
+><acronym
+>SMS</acronym
+></glossterm
+>, Skype, Twitter ve Yahoo. (MSN Messenger, 5.10.3 sürümünde hâlâ anlık iletişim hizmetleri listesindedir; 2014’ten beri kullanımda değildir.)</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Web</term
+><listitem
+><para
+>Bu kişiyle bir veya daha çok web sitesi &URL;’si ilişkilendirebilirsiniz. Web adresi alanları eklemek veya silmek için <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> ve <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmelerini kullanın. <guibutton
+>&nbsp;Seç…<inlinemediaobject
+><imageobject
+> <imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> açılır kutusu, üç farklı türde web adresi belirtmenizi sağlar: Ev, İş ve Diğer.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Künyeler</term
+><listitem
+><para
+>Bu kişiyle kendi belirlediğiniz bir veya daha çok künye ilişkilendirebilirsiniz. Aşağıda gösterilen künye oluşturma ve yapılandırma iletişim kutusuna girmek için <guibutton
+>&nbsp;...&nbsp;</guibutton
+> düğmesini kullanın.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para>
+  <screenshot id="screenshot-add-tags-dialog">
+      <screeninfo
+>&kaddressbook; <quote
+>Künyeler</quote
+> iletişim kutusu.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook71.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Künyeler</quote
+> iletişim kutusu.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Künyeler</quote
+> yanındaki <guibutton
+>&nbsp;…&nbsp;</guibutton
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Künyeleri Yönet</quote
+> iletişim kutusu.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <variablelist>
+    <varlistentry
+><term
+>Künyeler (devamı)</term
+><listitem
+><para
+>Özelleştirilmiş künye listenizi oluşturmak için <guibutton
+>&nbsp;Yeni künye oluştur&nbsp;</guibutton
+> düğmesini ve solundaki veri girişi alanını kullanın. Yapılandırma penceresinde görünen listeden bu kişiyle ilişkili künyeleri seçin. Seçili künyeleri bu kişiye eklemek için <guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+> düğmesine basın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Günlük beslemesi</term
+><listitem
+><para
+>Bu kişinin web günlüğüyle (blog) ilişkili &URL;’yi kaydetmek için bu alanı kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>İletileri göster…</term
+><listitem
+><para
+>&kmail; uygulamasının <guibutton
+>&nbsp;Gizlilik ve Güvenlik&nbsp;</guibutton
+> yapılandırma menüsündeki ilgili ileti görüntüleme seçeneğini geçersiz kılmak için bu açılır kutuyu kullanın. Kararı &kmail; uygulamasına bırakmak için <quote
+>Varsayılan</quote
+> ögesini seçin. Bu kişiden bir ileti aldığınızda &kmail; uygulamasının varsayılan davranışını geçersiz kılmak istiyorsanız <quote
+>Düz Metin</quote
+> veya <quote
+>HTML</quote
+> ögesini seçin.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Uzak içeriğe izin ver…</term
+><listitem
+><para
+>Bu kişiden bir ileti aldığınızda &kmail; uygulamasının <guibutton
+>&nbsp;Gizlilik ve Güvenlik&nbsp;</guibutton
+> yapılandırma menüsündeki ilgili ileti görüntüleme seçeneğini geçersiz kılmak istiyorsanız bu seçeneği seçin.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+><guibutton
+>&nbsp;✔&nbsp;Tamam&nbsp;</guibutton
+></term
+><listitem
+><para
+>Yaptığınız değişiklikleri kaydetmek için bu seçeneği seçin. Bu düğme, <guibutton
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="list-add.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişi Ekle&nbsp;&nbsp;</guibutton
+> iletişim kutusunda görünen yedi sekmenin tümünde aynı işlevi yerine getirir.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+><guibutton
+>&nbsp;⦸&nbsp;İptal&nbsp;</guibutton
+></term
+><listitem
+><para
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Kişi Ekle&nbsp;&nbsp;</guibutton
+> iletişim kutusundan değişikliklerinizi kaydetmeden ayrılmak için bu seçeneği seçin. Bu düğme, <quote
+>Kişi Ekle</quote
+> iletişim kutusunda görünen yedi sekmenin tümünde aynı işlevi yerine getirir.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+  <para
+>&nbsp;</para
+> <!-- add more white space after variablelist @dcb -->
+
+  </sect2>
+
+  <sect2 id="edit-location-tab">
+  <title
+>Konum Sekmesi</title>
+
+  <para
+>Bu kişiyle bir veya daha çok posta adresi ilişkilendirmek için aşağıda gösterilen <quote
+>Konum</quote
+> sekmesindeki veri girişi alanlarını kullanın.</para>
+
+  <para>
+  <screenshot id="screenshot-location-tab">
+      <screeninfo
+>&kaddressbook; <quote
+>Konum</quote
+> sekmesi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook72.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Konum</quote
+> sekmesi.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusunun parçası olan &kaddressbook; <quote
+>Konum</quote
+> sekmesi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <variablelist>
+    <varlistentry
+><term
+>(etiketsiz) açılır kutu</term
+><listitem
+><para
+>Bu kişinin her posta adresini tanımlamak için bu kategori listesini kullanın. Kullanılabilir seçenekler arasında &nbsp;<quote
+>Ev</quote
+>, <quote
+>İş</quote
+>, <quote
+>Posta</quote
+> &etc; bulunur.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Sokak/Posta Kutusu/Posta Kodu/Yerleşim Yeri/Bölge</term
+><listitem
+><para
+>Posta adresi verilerini girmek için bu serbest biçimli veri alanlarını kullanın: ABD’deki adresler için sırasıyla sokak adresi, posta kutusu, posta kodu, şehir ve eyalet.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Ülke</term
+><listitem
+><para
+>Afganistan’dan Zimbabve’ye bir ülke seçmek için bu açılır kutuyu kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Bu, tercih edilen adrestir</term
+><listitem
+><para
+>Tercih edilen, yani varsayılan posta adresini belirlemek için bu kutuyu işaretleyin.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+><guibutton
+>&nbsp;Adres Ekle&nbsp;</guibutton
+></term
+><listitem
+><para
+>Adres verilerini girmeyi bitirdiğinizde sağdaki geniş görüntüleme penceresinde görünen kayıtlı adresler kümesine yeni bir adres eklemek için bu düğmeye sol tıklayın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Geniş görüntüleme penceresindeki <inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png" format="PNG"/></imageobject
+></inlinemediaobject
+> simgesi</term>
+    <listitem
+><para
+>İlişkili adres verilerini düzenlemek için bu simgeye sol tıklayın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Geniş görüntüleme penceresindeki <inlinemediaobject
+><imageobject
+><imagedata fileref="edit-delete.png" format="PNG"/></imageobject
+></inlinemediaobject
+> simgesi</term>
+    <listitem
+><para
+>İlişkili adres verilerini silmek için bu simgeye sol tıklayın.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+  <para
+>&nbsp;</para
+> <!-- add more white space after variablelist @dcb -->
+  </sect2>
+
+  <sect2 id="edit-business-tab">
+  <title
+>İş, Kişisel ve Notlar Sekmeleri</title>
+
+  <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusundaki sonraki üç sekme, <quote
+>Konum</quote
+> sekmesinden bile daha yalındır. Sırasıyla bu kişinin iş ve meslek ilişkileri hakkında bazı bilgileri, birkaç kişisel ayrıntıyı ve çeşitli serbest biçimli notları kaydetmenizi sağlarlar.</para>
+
+  <para>
+  <screenshot id="screenshot-business-tab">
+      <screeninfo
+>&kaddressbook; <quote
+>İş</quote
+> sekmesi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook73.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>İş</quote
+> sekmesi.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusunun parçası olan &kaddressbook; <quote
+>İş</quote
+> sekmesi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Yukarıda gösterilen <quote
+>İş</quote
+> sekmesi, bu kişinin meslek ve iş ilişkileri hakkında bazı ek ayrıntıları kaydetmenizi sağlar. Tüm girdi alanları serbest biçimlidir; her alana her tür metin verisini girebilirsiniz. Küçük <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-open.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> düğmesi bir dosya arama iletişim kutusu açar; böylece isterseniz bu kişinin <quote
+>Boş/Meşgul</quote
+> çizelgesiyle bir dosya adını kolayca ilişkilendirebilirsiniz.</para>
+
+  <para
+>İş ilişkinizin telefonunu <quote
+><link linkend="edit-contact-tab"
+>Kişi</link
+></quote
+> sekmesinde bir telefon numarası olarak girmeniz gerektiğini unutmayın. Benzer biçimde, iş yeri adresi de <link linkend="edit-location-tab"
+>önceki bölümde</link
+> açıklandığı gibi <quote
+>Konum</quote
+> sekmesinden girilir.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space before next screenshot @dcb -->
+  <para>
+  <screenshot id="screenshot-personal-tab">
+      <screeninfo
+>&kaddressbook; <quote
+>Kişisel</quote
+> sekmesi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook74.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Kişisel</quote
+> sekmesi.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusunun parçası olan &kaddressbook; <quote
+>Kişisel</quote
+> sekmesi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Birkaç kişisel ayrıntıyı depolamak için bu sekmeyi kullanın: bu kişinin doğum günü, evlilik yıl dönümü ve eşinin veya hayat arkadaşının adı. Doğum tarihini veya evlilik yıl dönümünü girmek için düğmelerden birine (&eg; <guibutton
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="view-calendar-birthday.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+>&nbsp;) tıklayın. </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space before next screenshot @dcb -->
+  <para>
+  <screenshot id="screenshot-notes-tab">
+      <screeninfo
+>&kaddressbook; <quote
+>Notlar</quote
+> sekmesi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook75.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Notlar</quote
+> sekmesi.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusunun parçası olan &kaddressbook; <quote
+>Notlar</quote
+> sekmesi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><quote
+>Notlar</quote
+> sekmesi, bu kişiyle ilişkilendirmek istediğiniz her tür veriyi girebileceğiniz tümüyle serbest biçimli bir girdi alanı sağlar.</para>
+
+  </sect2>
+
+  </sect1>
+
+  <sect1 id="edit-advanced-info">
+  <title
+>Zor Konular</title>
+
+  <para
+>&kaddressbook;, önceki bölümde açıklanan yalın işlevlere ek olarak birkaç daha karmaşık veri depolama özelliği sağlar.</para>
+
+  <sect2 id="edit-custom-tab">
+  <title
+>Özel Alanlar Sekmesi</title>
+
+  <para
+>&kaddressbook; uygulamasının sizin için hazır sunduğu çok çeşitli veri ögeleri size yetmiyor mu? O hâlde şanslısınız. Bir gün —belki de yakında— aşağıda gösterilen <quote
+>Özel Alanlar</quote
+> iletişim kutusunu kullanarak dilediğiniz kadar ek veri alanı tanımlayıp doldurabilirsiniz.</para>
+
+  <para>
+  <screenshot id="screenshot-custom-tab">
+      <screeninfo
+>&kaddressbook; <quote
+>Özel Alanlar</quote
+> sekmesi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook76.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Özel Alanlar</quote
+> sekmesi.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusunun parçası olan &kaddressbook; <quote
+>Özel Alanlar</quote
+> sekmesi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Bu, henüz sözünü etmeye değer bir şey yapmayan deneysel bir özelliktir. Bu nedenle hakkında başka bir şey söylemeyeceğim.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="edit-crypto-tab">
+  <title
+>Şifreleme Ayarları Sekmesi</title>
+
+  <para
+>Meraklı gözlerin okumaması gereken gizli bir e-posta iletisi mi göndermeniz gerekiyor? &kaddressbook;, posta listenizdeki her kişiyle şifreleme anahtarları ilişkilendirmeniz için kolay bir yol sağlar.</para>
+
+  <para>
+  <screenshot id="screenshot-crypto-tab">
+      <screeninfo
+>&kaddressbook; <quote
+>Şifreleme Ayarları</quote
+> sekmesi.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook77.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kaddressbook; <quote
+>Şifreleme Ayarları</quote
+> sekmesi.</phrase>
+    </textobject>
+    <caption>
+      <para
+><quote
+>Kişi Ekle</quote
+> iletişim kutusunun parçası olan &kaddressbook; <quote
+>Şifreleme Ayarları</quote
+> sekmesi.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+<variablelist>
+    <varlistentry
+><term
+>İzin Verilen Protokoller</term
+><listitem
+><para
+>Bu kişiye ileti gönderirken hangi şifreleme kipini kullanmak istediğinizi seçin: <glossterm linkend="gloss-inline-pgp"
+>Satır içi OpenPGP</glossterm
+>, <glossterm linkend="gloss-open-pgp"
+>OpenPGP/&MIME;</glossterm
+>, <glossterm linkend="gloss-mime"
+><acronym
+>S/MIME</acronym
+> </glossterm
+> veya <glossterm linkend="gloss-opaque"
+><acronym
+>S/MIME</acronym
+> Opak</glossterm
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Tercih edilen OpenPGP şifreleme anahtarı</term
+><listitem
+><para
+>OpenPGP şifrelemesini seçtiyseniz kullanılabilir Open<glossterm linkend="gloss-pgp"
+>PGP</glossterm
+> anahtarları listesinden seçim yapmak için <guibutton
+>&nbsp;Değiştir…&nbsp;</guibutton
+> düğmesini kullanın. Önceden seçilmiş bir anahtarı temizlemek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-clear.png" format="PNG"/></imageobject
+> </inlinemediaobject
+></guibutton
+> düğmesini kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>Tercih edilen <acronym
+>S/MIME</acronym
+> şifreleme sertifikası:</term>
+    <listitem
+><para
+>Doğrulanmış bir anahtar kullanıyorsanız kullanılabilir sertifikalar listesinden seçim yapmak için <guibutton
+>&nbsp;Değiştir…&nbsp;</guibutton
+> düğmesini kullanın. Önceden seçilmiş bir anahtarı temizlemek için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-clear.png" format="PNG"/> </imageobject
+></inlinemediaobject
+></guibutton
+> düğmesini kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>İleti Tercihi/İmzala:</term
+><listitem
+><para
+>Bu kişiye gönderilen iletilerin ne zaman şifreleme imzanızı taşıyacağını belirtmek için bu açılır kutuyu kullanın: Hiçbir Zaman/Her Zaman/Olanaklıysa/Sor.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry
+><term
+>İleti Tercihi/Şifrele:</term
+><listitem
+><para
+>Bu kişiye gönderilen iletilerin ne zaman seçili protokol ve anahtar kullanılarak şifreleneceğini belirtmek için bu açılır kutuyu kullanın: Hiçbir Zaman/Her Zaman/Olanaklıysa/Sor.</para
+></listitem>
+    </varlistentry>
+
+</variablelist>
+
+  </sect2>
+
+  </sect1>
+
+</chapter>
+
+<chapter id="commands">
+<title
+>Komut Başvurusu</title>
+
+  <sect1 id="menu-bar-items">
+  <title
+>Menü Çubuğu</title>
+
+  <para
+>&kaddressbook; Menü çubuğunda görünen yedi menünün dökümü aşağıdadır.</para>
+
+
+  <sect2 id="the-file-menu">
+  <title
+>Dosya Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-file-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Dosya</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook80.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Dosya</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Dosya</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Dosya</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+></menuchoice
+> menüsü, üçünün birkaç seçeneği olan altı ana işleve erişmenizi sağlar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></shortcut
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+>Yeni&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yeni Kişi</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu, Araç çubuğundaki <guibutton
+>&nbsp; &plus;&nbsp;Yeni Kişi&nbsp;</guibutton
+> düğmesine tıklamakla tam olarak aynı etkiyi yapar. Tüm ayrıntılar için bkz. <link linkend="how-to-add-a-new-contact"
+>yukarıdaki 2. bölüm</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>G</keycap
+></keycombo
+></shortcut
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+>Yeni&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="user-group-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yeni Grup</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Yeni bir grup, yani posta listesi tanımlayabileceğiniz bir iletişim kutusu açar. Bu işlevin ayrıntılı bir açıklaması için bkz. &nbsp;<link linkend="file-new-group"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="folder-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Ekle</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu, &nbsp;<link linkend="how-to-add-a-new-address-book"
+>yukarıdaki 2. bölümde</link
+> tümüyle belgelendirilen <quote
+>Adres Defteri Ekle</quote
+> iletişim kutusunu açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>LDAP Sunucusundan İçe Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, bir <acronym
+>LDAP</acronym
+> sunucusundan veri aktarmanızı sağlar. Bu işlevi kullanabilmeniz için önce sunucunun yapılandırılması gerekir. Tüm ayrıntılar için bkz. <link linkend="configure-ldap-server"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>CSV Dosyası İçe Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, virgülle ayrılmış değerler (<acronym
+>csv</acronym
+>) dosyasından kişi verileri aktarmanızı sağlar. Ardından, girdi dosyasındaki her alanı &kaddressbook; iç depolama kaydındaki adlandırılmış bir alanla ilişkilendirebileceğiniz bir iletişim kutusu gelir. Daha ayrıntılı bir açıklama için bkz. <link linkend="import-csv-data"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>İçe Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>vCard İçe Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, <acronym
+>vcf</acronym
+> (vCard) verilerinin içe aktarılmasını sağlar. vCard’ın üç sürümü de desteklenir. vCard biçimleri hakkında daha çok bilgiyi <ulink url="https://en.wikipedia.org/wiki/VCard"
+>bu web sitesinde</ulink
+> bulabilirsiniz.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Dışa Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>CSV Dosyası Olarak Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, seçili kişi verilerini virgülle ayrılmış değerler (<acronym
+>csv</acronym
+>) dosyası olarak dışa aktarmanızı sağlar. Çıktı kaydında 47 alan vardır. Bu veri alanlarının listesi için lütfen <link linkend="export-csv-data"
+>eke</link
+> bakın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Dışa Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>vCard 4.0 Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, seçili kişi verilerini <acronym
+>vCard 4.0</acronym
+> biçiminde bir dosya olarak dışa aktarmanızı sağlar. Daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/VCard"
+>bu Vikipedi maddesine</ulink
+> bakın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Dışa Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>vCard 3.0 Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, seçili kişi verilerini <acronym
+>vCard 3.0</acronym
+> biçiminde bir dosya olarak dışa aktarmanızı sağlar. Bu biçim, <acronym
+>vCard 4.0</acronym
+> biçimine benzer.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Dışa Aktar&nbsp;&nbsp;&gt;</guisubmenu
+><guimenuitem
+>vCard 2.1 Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu işlev, seçili kişi verilerini <acronym
+>vCard 2.1</acronym
+> biçiminde bir dosya olarak dışa aktarmanızı sağlar. Bu biçim, <acronym
+>vCard 3.0</acronym
+> biçimine benzer.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>P</keycap
+></keycombo
+></shortcut
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-print.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Yazdır</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bir yazıcı seçimi iletişim kutusu açar. Bu işlevi seçmeden önce ad aralığını ve yazdırma biçimini ayarlamak için aşağıdaki <menuchoice
+><guisubmenu
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-preview-archive.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Baskı Ön İzleme</guisubmenu
+></menuchoice
+> iletişim kutusunu kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-preview-archive.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Baskı Ön İzleme</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Raporu biçimlendirmenizi, hangi ögelerin katılacağını seçmenizi ve sıralama düzeni &etc; belirtmenizi de sağlayan bir baskı ön izleme iletişim kutusu açar. Daha çok ayrıntı için bkz. &nbsp;<link linkend="file-print-preview"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+></shortcut
+><guimenu
+>Dosya</guimenu
+> <guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="application-exit.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Çık</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>&kaddressbook; uygulamasını kapatır.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-edit-menu">
+  <title
+>Düzen Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-edit-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Düzen</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook81.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Düzen</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Düzen</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Düzen</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Düzen</guimenu
+></menuchoice
+> menüsü, ikisinin birden çok seçeneği olan sekiz ana işleve erişmenizi sağlar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Düzenle…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu, Araç çubuğundaki <guibutton
+>&nbsp;&plus;&nbsp;Yeni Kişi&nbsp;</guibutton
+> düğmesine tıklamakla neredeyse aynı etkiyi yapar. Aradaki fark, bu menü ögesinin yepyeni bir kişi kaydı oluşturmak yerine hâlihazırda var olan bir kaydı düzenlemenizi sağlamasıdır. Tüm ayrıntılar için bkz. <link linkend="how-to-add-a-new-contact"
+>yukarıdaki 2. bölüm</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>X</keycap
+></keycombo
+></shortcut
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="edit-cut.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Kes…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Seçili kişide bir <quote
+>Kesme</quote
+> işlemi yapar. Bu kişinin <glossterm linkend="gloss-vcf"
+><acronym
+>vCard 3.0</acronym
+></glossterm
+> biçimindeki bir kopyası panoya yerleştirilir. Bu kişiyi bir yere <quote
+>yapıştırdığınızda</quote
+> <quote
+>kesme</quote
+> tamamlanır.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-copy.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Kopyala…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Başka bir yere yapıştırabilmeniz için bu kişinin bir kopyasını panoya yerleştirir.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>V</keycap
+></keycombo
+></shortcut
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="edit-paste.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yapıştır</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Kesilen veya kopyalanan kişiyi geçerli konuma <quote
+>yapıştırır</quote
+>. Bu, <quote
+>kesme</quote
+> veya <quote
+>kopyalama</quote
+> yaptığınız adres defteri veya başka bir adres defteri olabilir. Önceki işlemler, kişi bilgilerini sistemin panosuna yerleştirdiğinden bunları &kaddressbook; dışında başka bir yere de yapıştırabilirsiniz (&eg; bir metin düzenleyicisine veya ev klasörünüzde bir <acronym
+>vCard 3.0</acronym
+> dosyası olarak).</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-copy.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Kişiyi Şuraya Kopyala &nbsp; &gt;</guisubmenu
+><guimenuitem
+>(değişken bir liste)</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+><quote
+>Kopyala</quote
+> ve <quote
+>Yapıştır</quote
+> işlemlerini tek bir &LMB; tıklamasında birleştirir. Görüntülenen hedef listesi, kaç adres defteri oluşturduğunuza bağlıdır.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="go-jump.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>Kişiyi Şuraya Taşı &nbsp; &gt;</guisubmenu
+><guimenuitem
+>(değişken bir liste)</guimenuitem
+></menuchoice
+></term>
+    <listitem
+><para
+>Yukarıda açıklanan <quote
+>Kişiyi Şuraya Kopyala</quote
+> işlemi gibi çalışır; ancak <quote
+>Kes</quote
+> ve <quote
+>Yapıştır</quote
+> işlemlerini tek bir &LMB; tıklamasında birleştirir.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="press"
+>&Del;</keycombo
+></shortcut
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="edit-delete.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Sil</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Seçili kişiyi geçerli adres defterinden siler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-delete.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defterini Sil</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Geçerli adres defterini siler. Bu komutta dikkatli olun; bazı verileri kaybedebilirsiniz! Kuramsal olarak bu işlev, yalnızca &kaddressbook; ile ilişkili <acronym
+>vCard</acronym
+> dosyası veya dizini arasındaki sembolik bağı (veya bir <glossterm linkend="gloss-cloud"
+>bulut tabanlı hizmete</glossterm
+> olan bağlantıyı) kaldırır ve gerçek veriler değiştirilmez. Yine de bu adres defterini silmeden önce bir yerde yedek kopyasını oluşturmak büyük olasılıkla en akıllıca yoldur.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-view-menu">
+  <title
+>Görünüm Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-view-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Görünüm</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook82.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Görünüm</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Görünüm</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Görünüm</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+></menuchoice
+> menüsü, dört ana işleve ve henüz gerçekten bir şey yapmayan bir deneysel özelliğe erişmenizi sağlar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Temalar &nbsp; &gt;</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu menü ögesi gerçekte hiçbir şey yapmaz. Bir <quote
+>Temalar</quote
+> iletişim kutusu açar; ancak bu iletişim kutusu 5.10.3 sürümünde bozuktur.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>1</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="draw-circle.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yalın (bir sütun)</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Varsayılan üç panelli yerleşimi tek sütuna dönüştürür. Daha çok ayrıntı için bkz. &nbsp;<link linkend="view-change-columns"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>2</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="draw-circle.png" format="PNG"/></imageobject
+></inlinemediaobject
+>İki sütun</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Varsayılan üç panelli yerleşimi iki panele dönüştürür. Daha çok ayrıntı için bkz. &nbsp;<link linkend="view-change-columns"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>3</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="draw-circle.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Üç sütun</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Varsayılan üç panelli yerleşime geri döner.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="draw-rectangle.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Karekodları Göster</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Kişi bilgilerini karekod olarak görüntülemek için bu kutuyu işaretleyin. Karekodları gizlemek için işaretini kaldırın.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-action-menu">
+  <title
+>Eylem Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-action-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Eylem</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook83.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Eylem</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Eylem</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Eylem</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Eylem</guimenu
+></menuchoice
+> menüsü, iki veri iletim işlevine erişmenizi sağlar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Eylem</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-message-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>vCard’ları Gönder…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, aşağıdaki <quote
+>Bir e-posta gönder…</quote
+> seçeneğine benzer; ancak &Ctrl; ve farenizle bazı kişileri seçtikten sonra ileti oluşturma penceresi, boş bir alıcı listesiyle ve dosyalar (vCard 3.0 biçiminde seçili kişiler) iliştirilmiş olarak açılır. Bu, seçili &kaddressbook; bilgilerini arkadaşlarınızla ve iş ilişkilerinizle paylaşmayı kolaylaştırır.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Eylem</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-message-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Bir e-posta gönder…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, yeni bir e-posta iletisinin alıcı listesini ayarlamak için alternatif bir yöntem sağlar. &Ctrl; (veya &Shift;) düğmesine basın ve yeni iletiyi göndermek istediğiniz kişileri &LMB; ile seçin. Ardından <quote
+>Bir e-posta gönder…</quote
+> ögesine tıklayın; bu, bir &kmail; oluşturucu penceresi açar. Seçili tüm kişiler <quote
+>Kime</quote
+> alıcıları olarak listelenir.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-tools-menu">
+  <title
+>Araçlar Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-tools-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Araçlar</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook84.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Araçlar</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Araçlar</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Araçlar</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+></menuchoice
+> menüsü, iki veri yönetimi işlevine erişmenizi sağlar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guisubmenu
+>Kişileri Birleştir…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu araç, iki veya daha çok &kaddressbook; kaydının içeriğini birleştirmenizi sağlar. Etkinleştirmek için önce iki veya daha çok kişi seçmelisiniz (seçiminizi yapmak için &Ctrl; veya &Shift; düğmesini basılı tutun ve kişilere sol tıklayın). Hangi kişileri birleştirmek istediğinizi doğrulamanızı ve birleştirilen kaydın nereye kaydedileceğini soran bir iletişim kutusu görünür. İşlemi tamamlamak için <quote
+>birleştir</quote
+> düğmesine tıklayın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guisubmenu
+>Yinelenen Kişileri Ara…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu araç, bir veya daha çok adres defterinde yinelenen girdileri arar ve bulduğu yinelenen kayıtları birleştirme seçeneği sunar.</para
+></listitem>
+    </varlistentry>
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-settings-menu">
+  <title
+>Ayarlar Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-settings-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Ayarlar</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook85.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Ayarlar</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Ayarlar</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Ayarlar</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+></menuchoice
+> menüsü, &kaddressbook; uygulamasının çalışma biçimine ince ayar yapmak için beş seçenek sunar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="draw-rectangle.png" format="PNG"/></imageobject
+></inlinemediaobject
+><inlinemediaobject
+><imageobject
+><imagedata fileref="show-menu.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Menü Çubuğunu Göster</guisubmenu
+></menuchoice
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>M</keycap
+></keycombo
+></term>
+    <listitem
+><para
+>Bu seçenek, Menü çubuğunu göstermenizi veya gizlemenizi sağlar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="draw-rectangle.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Araç Çubuğunu Göster</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, Araç çubuğunu göstermenizi veya gizlemenizi sağlar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="input-keyboard.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kısayolları Yapılandır…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, &kaddressbook; içinde kullanılabilen klavye kısayollarını özelleştirmenizi sağlar. Daha çok ayrıntı için bkz. <link linkend="settings-configure-shortcuts"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Araç Çubuklarını Yapılandır…</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, &kaddressbook; Araç çubuğunun içeriğini özelleştirmenizi sağlar. Daha çok ayrıntı için bkz. <link linkend="settings-configure-toolbars"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kaddressbook; Uygulamasını Yapılandır…</guisubmenu
+></menuchoice
+> <keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>,</keycap
+></keycombo
+></term>
+    <listitem
+><para
+>Bu seçenek, birkaç gelişmiş &kaddressbook; seçeneğini yapılandırmanızı sağlar. Daha çok ayrıntı için bkz. <link linkend="settings-configure-kaddressbook"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-help-menu">
+  <title
+>Yardım Menüsü</title>
+
+  <para>
+  <screenshot id="screenshot-help-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Yardım</quote
+> menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook86.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Yardım</quote
+> menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Menü çubuğundaki <menuchoice
+><guimenu
+>Yardım</guimenu
+></menuchoice
+> düğmesine tıklandıktan sonra &kaddressbook; <quote
+>Yardım</quote
+> menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+><menuchoice
+><guimenu
+>Yardım</guimenu
+></menuchoice
+> menüsü yedi seçenek sunar.</para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space @dcb -->
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="system-help.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kaddressbook; El Kitabı</guisubmenu
+></menuchoice
+> <keycombo action="press"
+><keycap
+>F1</keycap
+></keycombo
+></term>
+    <listitem
+><para
+>Bu seçenek, &khelpcenter; izlencesiyle <quote
+>&kaddressbook; El Kitabı</quote
+>’nın bir kopyasını görüntüler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="help-about.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Bu Nedir?</guisubmenu
+></menuchoice
+><keycombo action="simul"
+>&Shift; <keycap
+>F1</keycap
+></keycombo
+></term>
+    <listitem
+><para
+>Bu, &kaddressbook; uygulamasının yerleşik yardım aracıdır. Bu seçeneğe sol tıklayın, ardından imlecinizi taşıyıp Araç çubuğundaki ilk dört ögeden herhangi birine tıklayın. O aracın işlevinin kısa bir açıklaması görüntülenir.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="tools-report-bug.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Hata Bildir</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, &kde; ana hata izleme sayfası <ulink url="https://bugs.kde.org/"
+>bugs.kde.org</ulink
+> adresinde bir hata bildirimi oluşturmanıza yardımcı olan bir iletişim kutusu açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="application-x-ms-shortcut.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Bağış Yap</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu, tarayıcınızda &kde; projesini desteklemek için para bağışlayabileceğiniz bir <ulink url="https://kde.org/community/donations/?app=kaddressbook"
+>web sayfası</ulink
+> açar. Avro, dolar, ruble, sterlin, yen, yuan, peso &etc; kabul ediyoruz.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="change-language.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Uygulama Dilini Değiştir</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, çeşitli menü ögelerinde ve yerleşik yardım ekranlarında kullanılan dili değiştirmenizi sağlar. Yeni dilin geçerli olması için &kaddressbook; uygulamasından çıkıp onu yeniden başlatmalısınız.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="kaddressbook.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kaddressbook; Hakkında</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Hangi &kaddressbook; sürümünü çalıştırdığınızı, yürütülebilir kodu derlemek/yapmak için hangi kitaplıkların kullanıldığını ve baş &kde; programcısının kim olduğunu öğrenmek için bu ögeye tıklayın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="KDE_logo.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kde; Hakkında</guisubmenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu seçenek, &kde; hakkında bilgi görüntüler. Özgür olun!</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  </sect2>
+
+  </sect1>
+
+  <sect1 id="tool-bar-items">
+  <title
+>Araç Çubuğu</title>
+
+  <para
+>&kaddressbook; Araç çubuğunda beş ayrı araç vardır: <quote
+>Yeni Kişi</quote
+>, <quote
+>Yeni Grup</quote
+>, <quote
+>Kişiyi Düzenle</quote
+>, <quote
+>Ara…</quote
+> ve bir kategori süzgeci. Bir resmi aşağıdadır. (Yalnızca &kaddressbook; Araç çubuğunun varsayılan biçimini belgelendirdiğimi unutmayın. Dilerseniz <link linkend="the-settings-menu"
+> <quote
+>Ayarlar</quote
+></link
+> menüsünü kullanarak Araç çubuğu yerleşimini değiştirebilirsiniz.)</para>
+
+  <para>
+  <screenshot id="screenshot-tool-bar">
+      <screeninfo
+>&kaddressbook; Araç çubuğunun yakından görünümü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook87.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; Araç çubuğunun yakından görünümü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>Standart &kaddressbook; Araç çubuğu, yakından.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <variablelist>
+
+    <varlistentry>
+    <term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Yeni Kişi</guibutton
+></term>
+    <listitem
+><para
+>Bu Araç çubuğu düğmesi, yukarıda <link linkend="edit-basic-info"
+>4. bölümde</link
+> belgelendirilen <quote
+>Yeni Kişi Ekle</quote
+> iletişim kutusunu açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="user-group-new.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Yeni Grup</guibutton
+></term>
+    <listitem
+><para
+>Bu Araç çubuğu düğmesi, <link linkend="file-new-group"
+>ekte</link
+> belgelendirilen <quote
+>Yeni Grup Ekle</quote
+> iletişim kutusunu açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Düzenle</guibutton
+></term>
+    <listitem
+><para
+>Bu Araç çubuğu düğmesi, yukarıda <link linkend="edit-basic-info"
+>4. bölümde</link
+> belgelendirilen <quote
+>Kişiyi Düzenle</quote
+> iletişim kutusunu açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+>[ Ara…&nbsp;<keycombo action="simul"
+>&Alt;<keycap
+>Q</keycap
+></keycombo
+> ]</term>
+    <listitem
+><para
+>Bu araç, siz yazarken seçili adres defterlerindeki tüm kişilerde arama yapar. <keycombo
+>&Alt;<keycap
+>Q</keycap
+></keycombo
+> düğmelerine basmak, yalnızca imleci <quote
+>Ara…</quote
+> kutusunun içine konumlandırır. Bu işlevin her kişi kaydının tamamında arama yaptığını unutmayın; <quote
+>and</quote
+> araması yalnızca Andy Brown ve Andrew Jones’u değil, (Brown and Root Construction Company için çalışan) Bill Smith’i de döndürebilir.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para>
+  <screenshot id="toolbar-search">
+      <screeninfo
+>&kaddressbook; <quote
+>Ara</quote
+> işlevinin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook91.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Ara</quote
+> işlevinin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Ara</quote
+> işlevi iş başında.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <variablelist>
+
+    <varlistentry>
+    <term
+>[ (Tümü)&nbsp;<inlinemediaobject
+><imageobject
+><imagedata fileref="edit-clear.png" format="PNG"/></imageobject
+></inlinemediaobject
+> <inlinemediaobject
+><imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+>]</term>
+    <listitem
+><para
+>Bu araç, kategorilere dayalı bir süzme işlevi yerine getirir. İki varsayılan kategori <quote
+>Künyelenmemiş</quote
+> ve <quote
+>Gruplar</quote
+>’dır. Kendi belirlediğiniz <quote
+>Künyeleri</quote
+> belirli kişi kayıtlarıyla ilişkilendirerek yeni kategoriler oluşturabilirsiniz (yukarıda 4. bölümdeki <link linkend="edit-basic-info"
+>Yeni Kişi Ekle</link
+> kısmına bakın). Herhangi bir <guibutton
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="edit-clear.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> düğmesine tıklamak, seçili kategorileri <quote
+>Hiçbiri</quote
+> olarak ayarlar; <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="view-refresh.png" format="PNG"/> </imageobject
+></inlinemediaobject
+></guibutton
+> düğmesi ise seçim ölçütlerini <quote
+>Tümü</quote
+> olarak sıfırlar.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para>
+  <screenshot id="toolbar-filter">
+      <screeninfo
+>&kaddressbook; <quote
+>Süzgeç</quote
+> işlevinin bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook92.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Süzgeç</quote
+> işlevinin bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Süzgeç</quote
+> işlevi iş başında.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  </sect1>
+
+  <sect1 id="context-menus">
+  <title
+>Bağlam Menüleri</title>
+
+  <para
+>Ana Metin Alanının içinde herhangi bir yere &RMB; ile tıkladığınızda aşağıda gösterildiği gibi bir bağlam menüsü görünür. Hangi menünün görüneceği, hem sağ tıklamanın yapıldığı panele hem de varsa seçili veri ögesine bağlıdır.</para>
+
+  <sect2 id="the-addressbook-panel">
+  <title
+>Adres Defteri Bağlam Menüsü</title>
+
+  <para>
+  <screenshot id="addressbook-context-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Adres Defteri</quote
+> bağlam menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook93.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Adres Defteri</quote
+> bağlam menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Adres Defteri</quote
+> bağlam menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="folder-new.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Klasörü Ekle…</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, 5.10.3 sürümünde yararlı bir işlev yerine getirmez.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-delete.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Klasörünü Sil</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, 5.10.3 sürümünde yararlı bir işlev yerine getirmez.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="folder-new.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Ekle…</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, yukarıda <link linkend="how-to-add-a-new-address-book"
+>2. bölümde</link
+> belgelendirilen <quote
+>Adres Defteri Ekle</quote
+> iletişim kutusunu açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-delete.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defterini Sil</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneğini seçmek, seçili adres defterini siler. Dikkatli olun!</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="press"
+><keycap
+>F5</keycap
+></keycombo
+></shortcut
+><guimenu
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="view-refresh.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Klasörünü Güncelle</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, &kaddressbook; uygulamasını seçili adres defteriyle ilişkili kişi verilerini yeniden yüklemeye zorlar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Klasör Özellikleri…</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, seçili adres defteri hakkında özet bilgi görüntüler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configure.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Adres Defteri Özellikleri…</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, seçili adres defteri hakkında özet bilgi görüntüler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-open.png"
+    format="PNG"/></imageobject
+></inlinemediaobject
+>Sunucu Tarafı Abonelik…</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği 5.10.3 sürümünde yararlı bir işlev yerine getiriyor olabilir de olmayabilir de; görebildiğim kadarıyla sürekli gri görünüyor. Ne yaptığını biliyorsanız lütfen bana bildirin (davidbryant AT gvtc.com).</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-contactslist-panel">
+  <title
+>Kişi Listesi Bağlam Menüsü</title>
+
+  <para>
+  <screenshot id="contactlist-context-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Kişi Listesi</quote
+> bağlam menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook94.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Kişi Listesi</quote
+> bağlam menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Kişi Listesi</quote
+> bağlam menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <variablelist>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></shortcut
+> <guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="list-add.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Yeni Kişi</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneğini seçmek, Araç çubuğundaki <guibutton
+>&nbsp;&plus;&nbsp;Yeni Kişi&nbsp;</guibutton
+> düğmesine tıklamakla tam olarak aynı etkiyi yapar. Tüm ayrıntılar için bkz. <link linkend="how-to-add-a-new-contact"
+>yukarıdaki 2. bölüm</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>G</keycap
+></keycombo
+></shortcut
+> <guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="user-group-new.png" format="PNG"/> </imageobject
+></inlinemediaobject
+>Yeni Grup</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneğini seçmek, yeni bir grup, yani posta listesi tanımlayabileceğiniz bir iletişim kutusu açar. Ayrıntılı bir açıklama için bkz. &nbsp;<link linkend="file-new-group"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png" format="PNG"/>
+    </imageobject
+></inlinemediaobject
+>Kişiyi Düzenle…</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneğini seçmek, Araç çubuğundaki <guibutton
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="document-edit.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Düzenle…</guibutton
+> düğmesine tıklamakla tam olarak aynı etkiyi yapar. Tüm ayrıntılar için bkz. <link linkend="how-to-add-a-new-contact"
+>yukarıdaki 2. bölüm</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+>Dışa Aktar&nbsp;&nbsp;&gt;</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü işlevi, seçili kişi verilerini <acronym
+>vCard</acronym
+> veya <acronym
+>csv</acronym
+> biçiminde dışa aktarmanızı sağlar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-copy.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Şuraya Kopyala &nbsp; &gt;</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, seçili kişileri değişken bir hedefe kopyalamanızı sağlar. Bu seçenek seçildiğinde görüntülenen hedef listesi, kaç adres defteri oluşturduğunuza bağlıdır.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="go-jump.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Şuraya Taşı &nbsp; &gt;</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Yukarıda açıklanan <quote
+>Kişiyi Şuraya Kopyala</quote
+> işlemi gibi çalışır; ancak kaynak verilerin fazladan bir kopyasını oluşturmak yerine onları siler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>P</keycap
+></keycombo
+></shortcut
+><guimenu
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="document-print.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Yazdır</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü ögesini seçmek, bir yazıcı seçimi iletişim kutusu açar. Bu işlevi seçmeden önce ad aralığını ve yazdırma biçimini ayarlamak için aşağıdaki <menuchoice
+><guisubmenu
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="document-preview-archive.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Baskı Ön İzleme</guisubmenu
+> </menuchoice
+> iletişim kutusunu kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-preview-archive.png" format="PNG"/>
+    </imageobject
+></inlinemediaobject
+>Baskı Ön İzleme</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Bu bağlam menüsü seçeneği, raporu biçimlendirmenizi, hangi ögelerin katılacağını seçmenizi ve sıralama düzeni &etc; belirtmenizi de sağlayan bir baskı ön izleme iletişim kutusu açar. Daha çok ayrıntı için bkz. &nbsp;<link linkend="file-print-preview"
+>ek</link
+>.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+    <term
+><menuchoice
+><shortcut
+><keycombo action="press"
+>&Del;</keycombo
+></shortcut
+><guimenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-delete.png" format="PNG"/></imageobject
+></inlinemediaobject
+>Kişiyi Sil</guimenu
+></menuchoice
+></term>
+    <listitem
+><para
+>Seçili kişileri geçerli adres defterinden siler.</para
+></listitem>
+    </varlistentry>
+
+  </variablelist>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space between sections @dcb -->
+
+  </sect2>
+
+  <sect2 id="the-individualcontact-panel">
+  <title
+>Tek Kişi Bağlam Menüsü</title>
+
+  <para>
+  <screenshot id="individualcontact-context-menu">
+      <screeninfo
+>&kaddressbook; <quote
+>Tek Kişi</quote
+> bağlam menüsünün bir ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="addressbook95.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+        <phrase
+>&kaddressbook; <quote
+>Tek Kişi</quote
+> bağlam menüsünün bir ekran görüntüsü.</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kaddressbook; <quote
+>Tek Kişi</quote
+> bağlam menüsü.</para>
+    </caption>
+  </mediaobject>
+  </screenshot>
+  </para>
+
+  <para
+>&nbsp;</para
+> <!-- add more white space after screenshot @dcb -->
+
+  <para
+>Hangi veri ögesini seçtiğinize bağlı olarak bu bağlam menüsündeki yazı değişebilir. Ancak her durumda işlev aynıdır: Seçili veri ögesi panoya kopyalanır.</para>
+
+  </sect2>
+
+  </sect1>
+
+</chapter>
+
+<glossary>
+
+<!-- Note to proofreaders: I'm still building the glossary. @dcb2019223 -->
+
+  <glossentry id="gloss-aim">
+  <glossterm
+><acronym
+>AIM</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>AIM</acronym
+>, America Online Instant Messaging (America Online Anlık İletişim) ifadesinin kısaltmasıdır. AIM, rekabetçi anlık iletişim pazarının ilk liderlerindendi; ancak AOL’nin kendisi gözden düştükçe o da gözden düştü. Özgün hizmet 2017’de sonlandırıldı; ancak hayranları onu <ulink url="http://iwarg.ddns.net/aim/"
+>bu web sitesinde</ulink
+> çalıştırmayı sürdürüyor.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-akonadi">
+  <glossterm
+>&akonadi;</glossterm>
+  <glossdef
+><para
+>&PIM; verileri ve üst verileri için eş zamanlı okuma, yazma ve sorgu erişimi sağlayan, genişletilebilir bir masaüstleri arası depolama hizmeti. &nbsp;&nbsp;&nbsp;&akonadi;, akonadictl komutuyla yönetilebilir: Daha çok bilgi için bir konsol penceresine <quote
+>akonadictl --help</quote
+> yazın.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-cloud">
+  <glossterm
+>Bulut tabanlı hizmet</glossterm>
+  <glossdef
+><para
+>İnternet üzerinden erişilebilen bir sunucu <quote
+>bulutunda</quote
+> bulunan veri depolama ve veri işleme kaynaklarını sağlayan herhangi bir sağlayıcı.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-csv">
+  <glossterm
+>.csv</glossterm>
+  <glossdef
+><para
+>Virgülle Ayrılmış Değerler (veya <filename class="extension"
+>.csv</filename
+>) dosyası, her satırın (kaydın) belirli bir ayırıcı karakterle, genellikle bir virgülle alanlara bölündüğü bir düz metin belgesidir. <filename class="extension"
+>.csv</filename
+> biçimi, bilgisayarların ilk günlerine dayanır. Kavramsal olarak çok yalın olduğundan hâlâ yaygın olarak kullanılmaktadır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-dav">
+  <glossterm
+><acronym
+>DAV</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>DAV</acronym
+>, Distributed Authoring and Versioning (Dağıtık Yazarlık ve Sürümleme) ifadesinin kısaltmasıdır; WebDAV (İnternet’te sayfa oluşturmak için), GroupDAV (grup yazılımı, yani bir grup katkıcının yazdığı açık kaynaklı yazılım için) ve CalDAV (gruplar için takvim yönetimi) gibi birkaç <quote
+>türü</quote
+> vardır; her biri açık kaynaklı istemcileri açık kaynaklı sunuculara bağlamaya yardımcı olur.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-digest">
+  <glossterm
+><acronym
+>DIGEST-MD5</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>DIGEST-MD5</acronym
+>, bir istemciyle bir internet hizmeti arasında güvenli iletişim kurmak için kullanılan bir kimlik doğrulama tekniğidir. Adını, istemcinin kimlik bilgilerini kodlamak için kullanılan MD5 sağlama işlevinden alır. Hakkında daha çok bilgi için <ulink url="https://en.wikipedia.org/wiki/Digest_access_authentication"
+>bu Vikipedi maddesine</ulink
+> bakın.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-ews">
+  <glossterm
+><acronym
+>EWS</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>EWS</acronym
+>, Exchange Web Services ifadesinin kısaltmasıdır; internet sunucuları ile son kullanıcılar (istemciler) arasında kişisel veri alışverişi için &nbsp;&Microsoft; tarafından geliştirilmiş sahipli protokoller kümesidir. &nbsp;&nbsp;<glossterm linkend="gloss-kolab"
+>Kolab</glossterm
+> benzer işlevler sağlar.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-gadu-gadu">
+  <glossterm
+>Gadu-Gadu</glossterm>
+  <glossdef
+><para
+>Gadu-Gadu (diğer adıyla GG), Polonya’daki en yaygın anlık iletişim uygulamasıdır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-gmx">
+  <glossterm
+><acronym
+>GMX</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>GMX</acronym
+>, Global Mail eXchange (Almanya’da Global Message eXchange) ifadesinin kısaltmasıdır; reklam destekli ücretsiz bir e-posta hizmetidir. Hakkında daha çok bilgi için <ulink url="https://www.gmx.net/"
+>bu web sitesini</ulink
+> veya <ulink url="https://www.gmx.com/"
+>şu web sitesini</ulink
+> ziyaret edin.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-gravatar">
+  <glossterm
+>Gravatar</glossterm>
+  <glossdef
+><para
+>Gravatar (Globally Recognized Avatar, Küresel Olarak Tanınan Avatar), bir WordPress kullanıcısının e-posta adresiyle ilişkilendirilmiş bir görseldir. Genellikle 80 × 80 piksel boyutunda bir görsel olarak görüntülenir. Pek çok blog yazarı WordPress yazılımını kullandığından Gravatar oldukça yaygındır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-gpws">
+  <glossterm
+>GroupWise</glossterm>
+  <glossdef
+><para
+>GroupWise Messenger, İngiltere’nin Berkshire bölgesindeki Newbury’de bulunan Micro Focus International plc adlı yazılım şirketinin desteklediği bir anlık iletişim hizmetidir. Messenger yazılımının bir kopyasını <ulink url="https://mail.dcbe.org:8300/"
+>bu web sitesinden</ulink
+> alabilirsiniz.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-gssapi">
+  <glossterm
+><acronym
+>GSSAPI</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>GSSAPI</acronym
+>, Generic Security Service Application Program Interface (Genel Güvenlik Hizmeti Uygulama Programı Arayüzü) ifadesinin kısaltmasıdır; İnternet’te kullanılan pek çok güvenlik protokolü için bir tür <quote
+>sözlüktür</quote
+>. Bir internet istemcisinin, bir internet hizmetinin hangi güvenlik protokolünü kullandığını belirlemesini ve kullanıcının kimlik bilgilerini uygun biçimde kodlayıp çözmesini sağlayan bir program kitaplığından ve standart alt yordam çağrılarından oluşur.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-icq">
+  <glossterm
+><acronym
+>ICQ</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>ICQ</acronym
+> tam olarak bir kısaltma değildir: <quote
+>I Seek You</quote
+> (Seni arıyorum) gibi okunması amaçlanan bir sözcük oyunudur. 1996’da kullanıma açılan ilk anlık iletişim platformlarından biridir. Yazılım <ulink url="https://icq.com/linux/en"
+>buradan</ulink
+> indirilebilir.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-imap">
+  <glossterm
+>&IMAP;</glossterm>
+  <glossdef
+><para
+>&IMAP;, Internet Message Access Protocol (İnternet İleti Erişim Protokolü) ifadesinin kısaltmasıdır; e-posta iletilerini yönetmek için yaygın olarak kullanılabilen bir yöntemdir. &IMAP;, bir ileti kümesinin yerel ve uzak kopyalarını tutar ve eşzamanlar; başka bir deyişle, bir &IMAP; hesabının yerelde depolanan verileri, sunucudaki iletilerin birebir yansımasıdır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-inline-pgp">
+  <glossterm
+>Satır içi OpenPGP</glossterm>
+  <glossdef
+><para
+>Satır içi OpenPGP, PGP imzalarının doğrudan e-posta iletisinin gövdesine gömüldüğü bir şifreleme protokolüdür. Düz metin e-posta iletilerinde ASCII olmayan karakterlerin gelişigüzel kullanımının neden olduğu teknik zorluklar nedeniyle bu protokol kullanımdan kalkmıştır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-irc">
+  <glossterm
+>&irc;</glossterm>
+  <glossdef
+><para
+>&irc;, Internet Relay Chat (İnternet Aktarmalı Sohbet) ifadesinin kısaltmasıdır; kökleri, World Wide Web’in Finlandiyalı öncülü OuluBox’a (1988) dayanan bir anlık iletişim hizmetidir. Facebook gibi sosyal medya platformları yaygınlaştıkça &irc; uzun yıllardır düzenli olarak kullanıcı kaybetmektedir. Kalan büyük ağlardan biri Libera Chat’tir; ona <ulink url="https://web.libera.chat/"
+>bu web sitesinden</ulink
+> erişilebilir.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-isdn">
+  <glossterm
+><acronym
+>ISDN</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>ISDN</acronym
+>, Integrated Services Data Network (Tümleşik Hizmetler Veri Ağı) ifadesinin kısaltmasıdır; analog ses sinyallerinin ve sayısal veri sinyallerinin bakır tellerden oluşan anahtarlamalı bir ağ (&ie; eski tarz telefon sistemi) üzerinden eş zamanlı iletilmesine izin veren ilk telekomünikasyon standartları kümesidir. <acronym
+>ISDN</acronym
+>, İnternet’in ilk günlerinde kaçınılmazdı; ancak son zamanlarda yerini fiber optik kablolar, uydular ve çok yüksek frekanslı mikrodalga vericileri/alıcıları kullanan ağlar üzerinden anahtarlamasız bağlantılara izin veren daha sağlam teknolojilere bıraktı. Doğrudan noktadan noktaya bağlantının gerekli olduğu birkaç endüstriyel uygulamada hâlâ yaygın olarak kullanılmaktadır; ancak geniş tüketici pazarında yok olmaya yüz tutmuştur.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-jabber">
+  <glossterm
+>Jabber</glossterm>
+  <glossdef
+><para
+>Jabber, <glossterm linkend="gloss-xmpp"
+><acronym
+>XMPP</acronym
+> </glossterm
+> protokolüne dayanan bir anlık iletişim hizmetidir. Özgün <quote
+>Jabber</quote
+> web sitesi artık yeni kayıt kabul etmiyor; ancak <acronym
+>XMPP</acronym
+> protokolü yaygın olarak kullanılmaktadır. Daha fazla bilgi için <ulink url="https://xmpp.org/about/"
+>bu web sitesine</ulink
+> bakın.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-kmail">
+  <glossterm
+>&kmail;</glossterm>
+  <glossdef
+><para
+>&kde; e-posta yönetim programı. Bir (veya daha çok) e-posta hesabından e-posta iletileri gönderip almak, istediğiniz kadar e-posta kimliği tutmak, eski e-posta iletilerinizi düzenleyip arşivlemek ve kişisel e-posta şifreleme anahtarlarınızı yönetmek için tam tümleşik bir ortam sağlar.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-kolab">
+  <glossterm
+>Kolab</glossterm>
+  <glossdef
+><para
+>Kolab Systems AG, merkezi İsviçre’nin Zürih kentinde bulunan ve internet üzerinden veri, ileti ve takvim/zamanlama kaynakları paylaşan gruplar arasında iş birliğini kolaylaştırmak için hem sahipli hem de açık kaynaklı yazılım araçları sağlayan bir şirkettir. &nbsp;<glossterm linkend="gloss-ews"
+>EWS</glossterm
+> &nbsp;tümüyle sahipli olmakla birlikte benzer yazılım paketleri sağlar.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-ldap">
+  <glossterm
+><acronym
+>LDAP</acronym
+></glossterm>
+  <glossdef
+><para
+>Lightweight Directory Access Protocol (Hafif Dizin Erişim Protokolü veya &nbsp;<acronym
+>ldap</acronym
+>), belirli bilgi sınıflarını İnternet’i oluşturan pek çok sunucu bilgisayar arasında paylaşmak için kullanılan standart bir protokol, yani yöntemdir.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-ldif">
+  <glossterm
+>.ldif</glossterm>
+  <glossdef
+><para
+><glossterm linkend="gloss-ldap"
+><acronym
+>LDAP</acronym
+></glossterm
+> Veri Değişim Biçimi (veya <filename class="extension"
+>.ldif</filename
+>) dosyası, dağıtık bir ağdaki çeşitli sunucular arasında dizin bilgisi alışverişi için tasarlanmış bir düz metin dosyası türüdür.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-mnwhl">
+  <glossterm
+>Meanwhile</glossterm>
+  <glossdef
+><para
+><quote
+>Meanwhile</quote
+>, IBM’in <ulink url="https://en.wikipedia.org/wiki/IBM_Sametime"
+><quote
+>Sametime</quote
+></ulink
+> anlık iletişim yazılımıyla iletişim kurmak için tasarlanmış açık kaynaklı bir yazılımdır. Hakkında daha çok bilgi edinmek isterseniz <ulink url="https://github.com/obriencj/meanwhile"
+>bu web sitesine</ulink
+> bakın.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-acro-mime">
+  <glossterm
+>&MIME;</glossterm>
+  <glossdef
+><para
+>&MIME;, Multipurpose Internet Mail Extensions (Çok Amaçlı İnternet Posta Uzantıları) ifadesinin kısaltmasıdır; genişletilmiş karakter kümeleri, gömülü görseller, <quote
+>zengin metin</quote
+> kodlaması &etc; gibi özellikleri etkinleştirerek e-posta iletilerini daha esnek kılmak için tasarlanmış bir kodlama kuralları kümesidir. Özgün e-posta kodlama kuralları, 7 bitlik ASCII koduyla yazılmış düz metin (veya şifrelenmiş) iletiler dışında hiçbir şeyi desteklemiyordu. Günümüzdeki e-posta iletilerinin neredeyse tümü &MIME; ile kodlanmıştır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-open-pgp">
+  <glossterm
+>OpenPGP/&MIME;</glossterm>
+  <glossdef
+><para
+>OpenPGP/&MIME;, <glossterm linkend="gloss-acro-mime"
+>&MIME;</glossterm
+> ile kodlanmış e-posta iletileri için bir şifreleme kuralıdır. PGP imzasının çevresine özel bir &MIME; üst bilgi kümesi sarılır; bu, e-posta istemcisi programının ileti görüntülenirken imzayı gizlemesini sağlar.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-group">
+  <glossterm
+>Open-Xchange Grup Yazılımı Sunucusu</glossterm>
+  <glossdef
+><para
+>Open-Xchange AG, merkezi Almanya’nın Köln kentinde bulunan ve internet üzerinden veri, ileti ve takvim/zamanlama kaynakları paylaşan gruplar arasında iş birliğini kolaylaştırmak için hem sahipli hem de açık kaynaklı yazılım araçları sağlayan bir şirkettir. &nbsp;<glossterm linkend="gloss-ews"
+>EWS</glossterm
+> &nbsp;ve &nbsp;<glossterm linkend="gloss-kolab"
+>Kolab</glossterm
+> benzer yazılım paketleri sağlar.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-pcs">
+  <glossterm
+><acronym
+>PCS</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>PCS</acronym
+>, Personal Communication Service (Kişisel İletişim Hizmeti) ifadesinin kısaltmasıdır; temelde bazı ek işlevleri olan bir cep telefonudur. <acronym
+>PCS</acronym
+> telefonları, geleneksel cep telefonlarından daha yüksek bir frekans bandında çalışır; bu da daha eski cep telefonlarından daha çok bant genişliği sağlayabilecekleri anlamına gelir.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-pgp">
+  <glossterm
+><acronym
+>PGP</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>PGP</acronym
+>, Pretty Good Privacy (Oldukça İyi Gizlilik) ifadesinin kısaltmasıdır; 1991’de Philip Zimmerman tarafından yayımlanan bir veri şifreleme programıdır. Bugün kullanılan e-posta şifreleme yazılımlarının çoğu; e-posta iletilerini şifrelemek, şifrelerini çözmek ve şifreleme yoluyla imzalamak için PGP’nin bir türevini kullanır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-pim">
+  <glossterm
+>&PIM;</glossterm>
+  <glossdef
+><para
+>&kde; Kişisel Bilgi Yönetimi sistemi; kişilerinizi ve zaman çizelgenizi yönetmenize yardımcı olan bir program takımıdır. &PIM;; &kontact;, &nbsp;&kmail;, &nbsp;&kaddressbook;, &nbsp;&korganizer;, &nbsp;&akregator; ve &nbsp;&akonadi; uygulamalarını içerir. Daha genel olarak adlar, adresler, telefon numaraları &etc; gibi kişisel bilgileri yönetmeye yarayan herhangi bir sistemi tanımlamak için de kullanılır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-qrcode">
+  <glossterm
+>Karekod</glossterm>
+  <glossdef
+><para
+>Karekod (QR Code), Quick Response Code (Hızlı Yanıt Kodu) ifadesinin kısaltmasıdır; sayısal verileri temsil etmek için kullanılan iki boyutlu bir barkoddur. 1994’te Japonya’da otomobil üreticilerinin kullanımı için icat edilmiş; ancak çok yaygınlaşarak bugün her yerde görülür olmuştur.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-sasl">
+  <glossterm
+><acronym
+>SASL</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>SASL</acronym
+>, Simple Authentication and Security Layer (Yalın Kimlik Doğrulama ve Güvenlik Katmanı) ifadesinin kısaltmasıdır; istemci kimlik doğrulaması (parolalar ve kullanıcı adları) ve veri güvenliği (şifrelenmiş bağlantılar) için bir çerçevedir. Bir düzineden çok farklı protokolü destekler.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-mime">
+  <glossterm
+><acronym
+>S/MIME</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>S/MIME</acronym
+>, Secure/Multipurpose Internet Mail Extensions (Güvenli/Çok Amaçlı İnternet Posta Uzantıları) ifadesinin kısaltmasıdır; e-posta iletilerini imzalamak, şifrelemek ve şifrelerini çözmek için standart bir şifreleme yöntemidir. Özel anahtarlar kullanan <glossterm linkend="gloss-pgp"
+><acronym
+>PGP</acronym
+></glossterm
+>’nin aksine <acronym
+>S/MIME</acronym
+>, <ulink url="https://www.verisign.com/"
+>Verisign</ulink
+> gibi bir Sertifika Yetkilisi tarafından onaylanmış, herkese açık yayımlanan şifreleme anahtarları kullanır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-opaque">
+  <glossterm
+><acronym
+>S/MIME</acronym
+> Opak</glossterm>
+  <glossdef
+><para
+><acronym
+>S/MIME</acronym
+> Opak, Güvenli/Çok Amaçlı İnternet Posta Uzantıları’nın <quote
+>opak</quote
+> biçimidir. Yukarıda tanımlanan <quote
+>S/MIME</quote
+> biçimine benzer; ancak iletinin tüm içeriği tek bir &MIME; nesnesinde toplanır. (&MIME; ile kodlanmış e-posta iletilerinin çoğu, iki veya daha çok ayrı &MIME; nesnesinden oluşur.)</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-sms">
+  <glossterm
+><acronym
+>SMS</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>SMS</acronym
+>, Short Message Service (Kısa Mesaj Hizmeti) ifadesinin kısaltmasıdır; çoğu telefon, internet ve mobil aygıt iletişim ağında yerleşik olan bir metin iletişim hizmetidir. 161 bayttan kısa metin iletilerinin alışverişini sağlar.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-ssl">
+  <glossterm
+><acronym
+>SSL</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>SSL</acronym
+>, Secure Socket Layer (Güvenli Soket Katmanı) ifadesinin kısaltmasıdır; yerini büyük ölçüde <acronym
+>TLS</acronym
+> protokolüne bırakmış, kullanımdan kalkmış bir şifreleme protokolüdür.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-tls">
+  <glossterm
+><acronym
+>TLS</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>TLS</acronym
+>, Transport Layer Security (Taşıma Katmanı Güvenliği) ifadesinin kısaltmasıdır; internet iletişimini güvence altına almak için yaygın olarak kullanılan bir şifreleme protokolüdür. Birincil işlevi, bir istemci ile sunucunun internet oturumunun geri kalanında kullanılacak bir şifreleme/şifre çözme anahtarı çifti oluşturabilmeleri için güvenli biçimde yeterli bilgi alışverişi yapmalarını sağlamaktır. <acronym
+>TLS</acronym
+>, bir istemci programını güvenli (şifrelenmiş) bir internet hizmetine bağlayan zincirin en zayıf halkasıdır. Birkaç bilgisayar korsanlığı saldırısının hedefi olmuş ve bu saldırılara yanıt olarak birkaç kez gözden geçirilmiştir.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-vcf">
+  <glossterm
+>.vcf</glossterm>
+  <glossdef
+><para
+>Sanal Kart (Kartvizit) Biçimi (veya <filename class="extension"
+>.vcf</filename
+>), &nbsp;<emphasis
+>yaklaşık</emphasis
+> 1990’daki tanıtımından beri birkaç yinelemeden (2.0, 2.1, 3.0 &nbsp;&etc;) geçmiş, anahtar sözcük yönelimli bir veri değişim biçimidir. En son sürümü vCard 4.0’dır.</para
+></glossdef>
+  </glossentry>
+
+  <glossentry id="gloss-xmpp">
+  <glossterm
+><acronym
+>XMPP</acronym
+></glossterm>
+  <glossdef
+><para
+><acronym
+>XMPP</acronym
+>, Extensible Messaging and Presence Protocol (Genişletilebilir İletileşme ve Bulunurluk Protokolü) ifadesinin kısaltmasıdır; <quote
+>Jabber</quote
+> anlık iletişim hizmetinin temel teknolojik altyapısıdır.</para
+></glossdef>
+  </glossentry>
+
+  </glossary>
+
+&docbook-reference;
+
+</book>
